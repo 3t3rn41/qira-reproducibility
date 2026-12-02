@@ -1,0 +1,1157 @@
+{
+  "origin": "formal/qwen_same_method/dense/target",
+  "rows": [
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00352",
+      "view": "R",
+      "printed_logits": [
+        28.75,
+        38.25,
+        23.125,
+        23.75
+      ],
+      "semantic_logits": [
+        28.75,
+        38.25,
+        23.125,
+        23.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        1
+      ],
+      "forward_seconds": 0.08904428128153086,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.17347412835806608,
+      "cpu_prepare_seconds": 0.07054828386753798
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00353",
+      "view": "R",
+      "printed_logits": [
+        33.75,
+        28.25,
+        38.75,
+        27.125
+      ],
+      "semantic_logits": [
+        33.75,
+        28.25,
+        38.75,
+        27.125
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.07497364562004805,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11948353424668312,
+      "cpu_prepare_seconds": 0.04210258927196264
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00354",
+      "view": "R",
+      "printed_logits": [
+        29.25,
+        25.875,
+        42.75,
+        25.5
+      ],
+      "semantic_logits": [
+        29.25,
+        25.875,
+        42.75,
+        25.5
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.07527996506541967,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.13496470544487238,
+      "cpu_prepare_seconds": 0.058297859504818916
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00355",
+      "view": "R",
+      "printed_logits": [
+        35.75,
+        27.75,
+        27.125,
+        32.5
+      ],
+      "semantic_logits": [
+        35.75,
+        27.75,
+        27.125,
+        32.5
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.07532932236790657,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.10639624949544668,
+      "cpu_prepare_seconds": 0.029631192795932293
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00356",
+      "view": "R",
+      "printed_logits": [
+        38.75,
+        27.25,
+        32.5,
+        26.125
+      ],
+      "semantic_logits": [
+        38.75,
+        27.25,
+        32.5,
+        26.125
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.07700726389884949,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11451529059559107,
+      "cpu_prepare_seconds": 0.0358373774215579
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00357",
+      "view": "R",
+      "printed_logits": [
+        23.0,
+        31.125,
+        32.25,
+        24.875
+      ],
+      "semantic_logits": [
+        23.0,
+        31.125,
+        32.25,
+        24.875
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.07478776481002569,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11107747908681631,
+      "cpu_prepare_seconds": 0.034445024095475674
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00358",
+      "view": "R",
+      "printed_logits": [
+        33.5,
+        25.75,
+        36.5,
+        25.125
+      ],
+      "semantic_logits": [
+        33.5,
+        25.75,
+        36.5,
+        25.125
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.07542071864008904,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12082623410969973,
+      "cpu_prepare_seconds": 0.04409749433398247
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00359",
+      "view": "R",
+      "printed_logits": [
+        38.25,
+        27.125,
+        23.75,
+        23.125
+      ],
+      "semantic_logits": [
+        38.25,
+        27.125,
+        23.75,
+        23.125
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.075743293389678,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11076440196484327,
+      "cpu_prepare_seconds": 0.03333945479243994
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00360",
+      "view": "R",
+      "printed_logits": [
+        26.75,
+        26.25,
+        34.0,
+        30.75
+      ],
+      "semantic_logits": [
+        26.75,
+        26.25,
+        34.0,
+        30.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.07492737844586372,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12520384322851896,
+      "cpu_prepare_seconds": 0.040362280793488026
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00361",
+      "view": "R",
+      "printed_logits": [
+        33.5,
+        26.25,
+        31.0,
+        34.0
+      ],
+      "semantic_logits": [
+        33.5,
+        26.25,
+        31.0,
+        34.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.07195921335369349,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.14106706157326698,
+      "cpu_prepare_seconds": 0.06680146232247353
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00362",
+      "view": "R",
+      "printed_logits": [
+        30.75,
+        26.25,
+        33.0,
+        24.625
+      ],
+      "semantic_logits": [
+        30.75,
+        26.25,
+        33.0,
+        24.625
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.0940138753503561,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.23610541503876448,
+      "cpu_prepare_seconds": 0.13973076548427343
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00363",
+      "view": "R",
+      "printed_logits": [
+        33.25,
+        35.25,
+        28.625,
+        24.125
+      ],
+      "semantic_logits": [
+        33.25,
+        35.25,
+        28.625,
+        24.125
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        1
+      ],
+      "forward_seconds": 0.07714012451469898,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.09113582037389278,
+      "cpu_prepare_seconds": 0.01201129611581564
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00364",
+      "view": "R",
+      "printed_logits": [
+        25.25,
+        27.75,
+        39.5,
+        25.875
+      ],
+      "semantic_logits": [
+        25.25,
+        27.75,
+        39.5,
+        25.875
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.07626889366656542,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11971915047615767,
+      "cpu_prepare_seconds": 0.040708040818572044
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00365",
+      "view": "R",
+      "printed_logits": [
+        26.375,
+        27.75,
+        35.0,
+        23.75
+      ],
+      "semantic_logits": [
+        26.375,
+        27.75,
+        35.0,
+        23.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.06470010988414288,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.0914846258237958,
+      "cpu_prepare_seconds": 0.01954117976129055
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00366",
+      "view": "R",
+      "printed_logits": [
+        33.25,
+        27.875,
+        26.625,
+        35.25
+      ],
+      "semantic_logits": [
+        33.25,
+        27.875,
+        26.625,
+        35.25
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.07442616298794746,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.13471239618957043,
+      "cpu_prepare_seconds": 0.058850101195275784
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00367",
+      "view": "R",
+      "printed_logits": [
+        34.5,
+        25.375,
+        29.75,
+        27.5
+      ],
+      "semantic_logits": [
+        34.5,
+        25.375,
+        29.75,
+        27.5
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.07572377379983664,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12377444561570883,
+      "cpu_prepare_seconds": 0.04660219978541136
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00368",
+      "view": "R",
+      "printed_logits": [
+        24.875,
+        33.25,
+        34.75,
+        26.625
+      ],
+      "semantic_logits": [
+        24.875,
+        33.25,
+        34.75,
+        26.625
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.07705696579068899,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.10709203872829676,
+      "cpu_prepare_seconds": 0.02843909990042448
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00369",
+      "view": "R",
+      "printed_logits": [
+        22.5,
+        28.0,
+        37.0,
+        25.0
+      ],
+      "semantic_logits": [
+        22.5,
+        28.0,
+        37.0,
+        25.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.06697709020227194,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.08870129846036434,
+      "cpu_prepare_seconds": 0.019919419661164284
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00370",
+      "view": "R",
+      "printed_logits": [
+        32.5,
+        30.5,
+        29.125,
+        26.625
+      ],
+      "semantic_logits": [
+        32.5,
+        30.5,
+        29.125,
+        26.625
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.07611038535833359,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11527303978800774,
+      "cpu_prepare_seconds": 0.03804063890129328
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00371",
+      "view": "R",
+      "printed_logits": [
+        24.875,
+        31.5,
+        33.25,
+        24.5
+      ],
+      "semantic_logits": [
+        24.875,
+        31.5,
+        33.25,
+        24.5
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.06616665702313185,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.08674067724496126,
+      "cpu_prepare_seconds": 0.017617587000131607
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00372",
+      "view": "R",
+      "printed_logits": [
+        33.5,
+        28.875,
+        33.25,
+        29.125
+      ],
+      "semantic_logits": [
+        33.5,
+        28.875,
+        33.25,
+        29.125
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.07531970087438822,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.13696506712585688,
+      "cpu_prepare_seconds": 0.06024228502064943
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00373",
+      "view": "R",
+      "printed_logits": [
+        25.375,
+        29.0,
+        24.5,
+        41.5
+      ],
+      "semantic_logits": [
+        25.375,
+        29.0,
+        24.5,
+        41.5
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.0754543635994196,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.10781461093574762,
+      "cpu_prepare_seconds": 0.030132587999105453
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00374",
+      "view": "R",
+      "printed_logits": [
+        38.5,
+        25.375,
+        34.25,
+        27.375
+      ],
+      "semantic_logits": [
+        38.5,
+        25.375,
+        34.25,
+        27.375
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.07572166994214058,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12335835490375757,
+      "cpu_prepare_seconds": 0.04617095924913883
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00375",
+      "view": "R",
+      "printed_logits": [
+        31.375,
+        29.5,
+        29.5,
+        24.375
+      ],
+      "semantic_logits": [
+        31.375,
+        29.5,
+        29.5,
+        24.375
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.07603786513209343,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.10960751585662365,
+      "cpu_prepare_seconds": 0.031864041462540627
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00376",
+      "view": "R",
+      "printed_logits": [
+        29.625,
+        40.0,
+        24.75,
+        25.375
+      ],
+      "semantic_logits": [
+        29.625,
+        40.0,
+        24.75,
+        25.375
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        1
+      ],
+      "forward_seconds": 0.07617265824228525,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12150947377085686,
+      "cpu_prepare_seconds": 0.04377183225005865
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00377",
+      "view": "R",
+      "printed_logits": [
+        26.25,
+        24.5,
+        24.25,
+        41.0
+      ],
+      "semantic_logits": [
+        26.25,
+        24.5,
+        24.25,
+        41.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.07439895812422037,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.1118389442563057,
+      "cpu_prepare_seconds": 0.03549582604318857
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00378",
+      "view": "R",
+      "printed_logits": [
+        22.125,
+        38.0,
+        31.375,
+        23.75
+      ],
+      "semantic_logits": [
+        22.125,
+        38.0,
+        31.375,
+        23.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        1
+      ],
+      "forward_seconds": 0.07477855030447245,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12787029147148132,
+      "cpu_prepare_seconds": 0.051610054448246956
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00379",
+      "view": "R",
+      "printed_logits": [
+        23.875,
+        23.375,
+        35.75,
+        31.875
+      ],
+      "semantic_logits": [
+        23.875,
+        23.375,
+        35.75,
+        31.875
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.07518212962895632,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.1194780608639121,
+      "cpu_prepare_seconds": 0.04315578192472458
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00380",
+      "view": "R",
+      "printed_logits": [
+        34.25,
+        31.5,
+        27.25,
+        23.0
+      ],
+      "semantic_logits": [
+        34.25,
+        31.5,
+        27.25,
+        23.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.07505207043141127,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.10100094508379698,
+      "cpu_prepare_seconds": 0.0240774629637599
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00381",
+      "view": "R",
+      "printed_logits": [
+        25.75,
+        28.0,
+        24.125,
+        34.75
+      ],
+      "semantic_logits": [
+        25.75,
+        28.0,
+        24.125,
+        34.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.07556097954511642,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12074585352092981,
+      "cpu_prepare_seconds": 0.04372497275471687
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00382",
+      "view": "R",
+      "printed_logits": [
+        26.0,
+        38.5,
+        25.75,
+        28.25
+      ],
+      "semantic_logits": [
+        26.0,
+        38.5,
+        25.75,
+        28.25
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        1
+      ],
+      "forward_seconds": 0.07476448453962803,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11546531599014997,
+      "cpu_prepare_seconds": 0.039135634899139404
+    },
+    {
+      "sample_id": "vizwiz_common_formal_reserve_00383",
+      "view": "R",
+      "printed_logits": [
+        25.75,
+        41.0,
+        25.625,
+        32.25
+      ],
+      "semantic_logits": [
+        25.75,
+        41.0,
+        25.625,
+        32.25
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        1
+      ],
+      "forward_seconds": 0.07213550619781017,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.114819192327559,
+      "cpu_prepare_seconds": 0.04056977108120918
+    }
+  ]
+}

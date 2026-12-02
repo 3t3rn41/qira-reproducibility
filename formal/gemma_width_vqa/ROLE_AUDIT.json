@@ -1,0 +1,79 @@
+{
+  "archive_names": [
+    "rank",
+    "rank_v2",
+    "rank_v3",
+    "rank_v4",
+    "rank_v5",
+    "rank_v51",
+    "rank_v52",
+    "rank_v53",
+    "rank_v54",
+    "rank_v55",
+    "rank_v6",
+    "rank_v61",
+    "rank_v62",
+    "rank_v63",
+    "rank_v64",
+    "rank_v65",
+    "rank_v66",
+    "rank_v67",
+    "rank_v68",
+    "rank_v69",
+    "qwen_same_method"
+  ],
+  "historical_scored_ids": 13124,
+  "historical_ids_with_aliases": 13124,
+  "unresolved_vqa_v2_score_ids": [],
+  "historical_target_id_overlap": [],
+  "historical_upstream_alias_overlap": [],
+  "excluded_role_checks": {
+    "vqa_v2_common_calibration": {
+      "samples": 40,
+      "sample_id_overlap": 0,
+      "upstream_alias_overlap": 0
+    },
+    "vizwiz_common_calibration": {
+      "samples": 40,
+      "sample_id_overlap": 0,
+      "upstream_alias_overlap": 0
+    },
+    "ai2d_common_calibration": {
+      "samples": 40,
+      "sample_id_overlap": 0,
+      "upstream_alias_overlap": 0
+    },
+    "chartqa_common_calibration": {
+      "samples": 40,
+      "sample_id_overlap": 0,
+      "upstream_alias_overlap": 0
+    },
+    "recipe_vqa_v2_qual1": {
+      "samples": 16,
+      "sample_id_overlap": 0,
+      "upstream_alias_overlap": 0
+    },
+    "recipe_vqa_v2_qual2": {
+      "samples": 16,
+      "sample_id_overlap": 0,
+      "upstream_alias_overlap": 0
+    },
+    "recipe_vqa_v2_natural": {
+      "samples": 32,
+      "sample_id_overlap": 0,
+      "upstream_alias_overlap": 0
+    },
+    "recipe_vqa_v2_pilot": {
+      "samples": 128,
+      "sample_id_overlap": 0,
+      "upstream_alias_overlap": 0
+    },
+    "qwen_width_vqa_v2": {
+      "samples": 256,
+      "sample_id_overlap": 0,
+      "upstream_alias_overlap": 0
+    }
+  },
+  "original_e2_target_keys_read": 0,
+  "target_components": 256
+}

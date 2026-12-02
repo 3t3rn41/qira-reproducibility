@@ -1,0 +1,23 @@
+{
+  "stage": "target",
+  "arm": "AWQ4",
+  "path": "dense",
+  "sources": {
+    "vqa_v2": {
+      "rows": 256
+    },
+    "vizwiz": {
+      "rows": 256
+    },
+    "textvqa": {
+      "rows": 256
+    },
+    "chartqa": {
+      "rows": 256
+    }
+  },
+  "seconds": 103.49609917309135,
+  "peak_gpu_bytes": 18447776768,
+  "score_batch": 1,
+  "forwards": 1024
+}

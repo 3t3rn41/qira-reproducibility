@@ -1,0 +1,152 @@
+{
+  "status": "HOLD_POWER",
+  "model": {
+    "training_sources": [
+      "vqa_v2",
+      "chartqa"
+    ],
+    "features": [
+      "log_BF16_margin",
+      "donor_energy",
+      "donor_pair_variance",
+      "BF16_margin_shift",
+      "B_A_logit_delta"
+    ],
+    "adjustment_coefficients": [
+      -0.21372724503146995,
+      0.03981090917492614,
+      -0.08128230238230688,
+      -0.02466658500012417,
+      -0.009868809157710077,
+      0.08598349619249426
+    ],
+    "training_feature_mean": [
+      1.2792438184026207,
+      1.9563123027663984,
+      1.5637407157712881,
+      0.6917371297227514,
+      -0.13851882812477978
+    ],
+    "training_feature_scale": [
+      0.7097339141798061,
+      0.11081571907342294,
+      0.21000373897252533,
+      0.43844931126466075,
+      0.4893272863088333
+    ],
+    "trained_on_held_task_labels": 0
+  },
+  "development": {
+    "textvqa": {
+      "development_model_order": [
+        "B",
+        "B_calibrated"
+      ],
+      "images": 64,
+      "effective_images": 64,
+      "B_and_calibrated_loss": [
+        0.29804805271578527,
+        0.2955240977638891
+      ],
+      "B_minus_calibrated": 0.002523954951896168,
+      "relative_gain": 0.008468281972984331
+    },
+    "vizwiz": {
+      "development_model_order": [
+        "B",
+        "B_calibrated"
+      ],
+      "images": 64,
+      "effective_images": 64,
+      "B_and_calibrated_loss": [
+        0.15601464571181875,
+        0.15612446038219996
+      ],
+      "B_minus_calibrated": -0.00010981467038120862,
+      "relative_gain": -0.0007038741131012273
+    }
+  },
+  "mean_shrunken_absolute_design_gain": 0.0009053026055680933,
+  "capacity": {
+    "textvqa": 412,
+    "vizwiz": 768
+  },
+  "power_grid": {
+    "256": {
+      "per_source": 128,
+      "batches": [
+        {
+          "power": 0.0515,
+          "unshrunk_power": 0.0763,
+          "critical": 0.003355773288277704
+        },
+        {
+          "power": 0.0574,
+          "unshrunk_power": 0.0843,
+          "critical": 0.0033038546651578244
+        }
+      ],
+      "gate_power": 0.0515,
+      "capacity_pass": true
+    },
+    "384": {
+      "per_source": 192,
+      "batches": [
+        {
+          "power": 0.0812,
+          "unshrunk_power": 0.123,
+          "critical": 0.0026209706240058824
+        },
+        {
+          "power": 0.0801,
+          "unshrunk_power": 0.1252,
+          "critical": 0.0026076949526658046
+        }
+      ],
+      "gate_power": 0.0801,
+      "capacity_pass": true
+    },
+    "512": {
+      "per_source": 256,
+      "batches": [
+        {
+          "power": 0.0907,
+          "unshrunk_power": 0.147,
+          "critical": 0.00234763009609229
+        },
+        {
+          "power": 0.0785,
+          "unshrunk_power": 0.1326,
+          "critical": 0.0024010550625589303
+        }
+      ],
+      "gate_power": 0.0785,
+      "capacity_pass": true
+    },
+    "768": {
+      "per_source": 384,
+      "batches": [
+        {
+          "power": 0.1097,
+          "unshrunk_power": 0.1885,
+          "critical": 0.001965741822928562
+        },
+        {
+          "power": 0.1109,
+          "unshrunk_power": 0.191,
+          "critical": 0.0019820750960591427
+        }
+      ],
+      "gate_power": 0.1097,
+      "capacity_pass": true
+    }
+  },
+  "selected_total": null,
+  "per_batch": 10000,
+  "target_images_read": 0,
+  "target_keys_read": 0,
+  "target_scores_read": 0,
+  "role_audit": "v6.9 audited official validation reserve, independent from fit, donor and development IDs",
+  "power_scope": "Conditional on fitted calibration and fixed donor libraries",
+  "candidate_count_effect": "HOLD_QUALIFICATION_MATCHED_DONOR_AND_UNREVEALED_TARGET_K_VARIATION"
+}

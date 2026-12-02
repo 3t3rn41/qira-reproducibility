@@ -1,0 +1,218 @@
+{
+  "status": "HOLD_POWER",
+  "target_scores": 0,
+  "power": {
+    "routes": {
+      "vqa_v2": {
+        "unshrunk_pilot_point": 0.00980392156862745,
+        "assumed_point": 0.007352941176470588,
+        "power_batches": [
+          0.0,
+          0.0
+        ],
+        "capacity_pass": true,
+        "pilot": {
+          "images": 128,
+          "stable_effective": {
+            "n": 102,
+            "rates": [
+              0.08169934640522873,
+              0.0718954248366013
+            ]
+          },
+          "common_unique_first": 102,
+          "conditional_first_correct": {
+            "n": 51,
+            "rates": [
+              0.12418300653594769,
+              0.1176470588235294
+            ]
+          },
+          "conditional_first_wrong": {
+            "n": 51,
+            "rates": [
+              0.039215686274509796,
+              0.0261437908496732
+            ]
+          },
+          "all_images_reversals": [
+            0.10807291666666673,
+            0.10286458333333336
+          ],
+          "full_stable_contribution": [
+            0.06510416666666664,
+            0.05729166666666666
+          ],
+          "old_ties": 6,
+          "new_ties": [
+            5,
+            7
+          ],
+          "wrong_comparable_pairs": 378,
+          "pairwise_unique_first_agreement": [
+            0.8828125,
+            0.859375
+          ],
+          "wrong_pair_gap_bins": {
+            "all_images": [
+              {
+                "pairs": 6,
+                "strict_flips": [
+                  0,
+                  0
+                ],
+                "including_tie_changes": [
+                  6,
+                  6
+                ]
+              },
+              {
+                "pairs": 5,
+                "strict_flips": [
+                  2,
+                  3
+                ],
+                "including_tie_changes": [
+                  4,
+                  3
+                ]
+              },
+              {
+                "pairs": 24,
+                "strict_flips": [
+                  10,
+                  7
+                ],
+                "including_tie_changes": [
+                  12,
+                  8
+                ]
+              },
+              {
+                "pairs": 39,
+                "strict_flips": [
+                  11,
+                  6
+                ],
+                "including_tie_changes": [
+                  11,
+                  7
+                ]
+              },
+              {
+                "pairs": 60,
+                "strict_flips": [
+                  6,
+                  11
+                ],
+                "including_tie_changes": [
+                  6,
+                  14
+                ]
+              },
+              {
+                "pairs": 250,
+                "strict_flips": [
+                  11,
+                  12
+                ],
+                "including_tie_changes": [
+                  12,
+                  14
+                ]
+              }
+            ],
+            "common_stable": [
+              {
+                "pairs": 3,
+                "strict_flips": [
+                  0,
+                  0
+                ],
+                "including_tie_changes": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "pairs": 5,
+                "strict_flips": [
+                  2,
+                  3
+                ],
+                "including_tie_changes": [
+                  4,
+                  3
+                ]
+              },
+              {
+                "pairs": 22,
+                "strict_flips": [
+                  10,
+                  6
+                ],
+                "including_tie_changes": [
+                  11,
+                  7
+                ]
+              },
+              {
+                "pairs": 28,
+                "strict_flips": [
+                  7,
+                  2
+                ],
+                "including_tie_changes": [
+                  7,
+                  3
+                ]
+              },
+              {
+                "pairs": 58,
+                "strict_flips": [
+                  6,
+                  10
+                ],
+                "including_tie_changes": [
+                  6,
+                  13
+                ]
+              },
+              {
+                "pairs": 190,
+                "strict_flips": [
+                  0,
+                  1
+                ],
+                "including_tie_changes": [
+                  0,
+                  2
+                ]
+              }
+            ]
+          },
+          "gap_bin_labels": [
+            "zero",
+            "below_0.25",
+            "0.25_to_0.5",
+            "0.5_to_1",
+            "1_to_2",
+            "2_or_more"
+          ],
+          "arm_reversal_rates": {
+            "GPTQ4": 0.08169934640522873,
+            "AWQ4": 0.0718954248366013
+          }
+        },
+        "status": "HOLD_POWER"
+      }
+    },
+    "repetitions_per_batch": 10000,
+    "max_t_critical": [
+      2.530644106589058,
+      2.5439443657514715
+    ],
+    "minimum_effective_images": 64,
+    "target_keys_read": 0
+  }
+}

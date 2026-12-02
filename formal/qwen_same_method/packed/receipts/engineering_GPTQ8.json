@@ -1,0 +1,23 @@
+{
+  "stage": "engineering",
+  "arm": "GPTQ8",
+  "path": "packed",
+  "sources": {
+    "vqa_v2": {
+      "rows": 32
+    },
+    "vizwiz": {
+      "rows": 32
+    },
+    "textvqa": {
+      "rows": 32
+    },
+    "chartqa": {
+      "rows": 32
+    }
+  },
+  "seconds": 94.08258378040045,
+  "peak_gpu_bytes": 17736387584,
+  "score_batch": 1,
+  "forwards": 132
+}

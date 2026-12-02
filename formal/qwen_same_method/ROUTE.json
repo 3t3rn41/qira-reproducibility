@@ -1,0 +1,105 @@
+{
+  "path": "dense",
+  "target_arms": [
+    "GPTQ4",
+    "GPTQ8",
+    "AWQ4",
+    "AWQ8"
+  ],
+  "planned_target_forwards": 4096,
+  "archival_exact_rows": {
+    "BF16": 16,
+    "GPTQ4": 128,
+    "AWQ4": 128
+  },
+  "archival_rows": {
+    "BF16": 16,
+    "GPTQ4": 128,
+    "AWQ4": 128
+  },
+  "packed_vs_same_code_dense": {
+    "GPTQ8": {
+      "vqa_v2": {
+        "images": 32,
+        "exact_logits": 0,
+        "top_sets_agree": 30,
+        "all_pair_signs_agree": 29,
+        "all_strict_flips_agree": 32,
+        "all_ties_agree": 29,
+        "max_absolute_logit_delta": 0.75
+      },
+      "vizwiz": {
+        "images": 32,
+        "exact_logits": 1,
+        "top_sets_agree": 30,
+        "all_pair_signs_agree": 28,
+        "all_strict_flips_agree": 32,
+        "all_ties_agree": 29,
+        "max_absolute_logit_delta": 0.75
+      },
+      "textvqa": {
+        "images": 32,
+        "exact_logits": 0,
+        "top_sets_agree": 32,
+        "all_pair_signs_agree": 29,
+        "all_strict_flips_agree": 32,
+        "all_ties_agree": 29,
+        "max_absolute_logit_delta": 1.0
+      },
+      "chartqa": {
+        "images": 32,
+        "exact_logits": 0,
+        "top_sets_agree": 32,
+        "all_pair_signs_agree": 32,
+        "all_strict_flips_agree": 32,
+        "all_ties_agree": 32,
+        "max_absolute_logit_delta": 1.5
+      }
+    },
+    "AWQ8": {
+      "vqa_v2": {
+        "images": 32,
+        "exact_logits": 1,
+        "top_sets_agree": 32,
+        "all_pair_signs_agree": 29,
+        "all_strict_flips_agree": 31,
+        "all_ties_agree": 29,
+        "max_absolute_logit_delta": 0.75
+      },
+      "vizwiz": {
+        "images": 32,
+        "exact_logits": 0,
+        "top_sets_agree": 31,
+        "all_pair_signs_agree": 28,
+        "all_strict_flips_agree": 29,
+        "all_ties_agree": 30,
+        "max_absolute_logit_delta": 1.0
+      },
+      "textvqa": {
+        "images": 32,
+        "exact_logits": 0,
+        "top_sets_agree": 31,
+        "all_pair_signs_agree": 27,
+        "all_strict_flips_agree": 30,
+        "all_ties_agree": 28,
+        "max_absolute_logit_delta": 0.75
+      },
+      "chartqa": {
+        "images": 32,
+        "exact_logits": 0,
+        "top_sets_agree": 32,
+        "all_pair_signs_agree": 30,
+        "all_strict_flips_agree": 32,
+        "all_ties_agree": 30,
+        "max_absolute_logit_delta": 1.0
+      }
+    }
+  },
+  "pilot_budget_seconds": 424.6623306641581,
+  "pilot_budget_seconds_by_arm": {
+    "GPTQ4": 108.50137292305854,
+    "GPTQ8": 103.4163412629542,
+    "AWQ4": 108.1581707882949,
+    "AWQ8": 104.58644568985046
+  }
+}

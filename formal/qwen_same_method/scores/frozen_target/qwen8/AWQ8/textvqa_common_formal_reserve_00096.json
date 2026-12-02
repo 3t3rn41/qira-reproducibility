@@ -1,0 +1,1157 @@
+{
+  "origin": "formal/qwen_same_method/dense/target",
+  "rows": [
+    {
+      "sample_id": "textvqa_common_formal_reserve_01120",
+      "view": "R",
+      "printed_logits": [
+        28.875,
+        25.25,
+        34.25,
+        28.5
+      ],
+      "semantic_logits": [
+        28.875,
+        25.25,
+        34.25,
+        28.5
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.0908536808565259,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12830018252134323,
+      "cpu_prepare_seconds": 0.03544790018349886
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01121",
+      "view": "R",
+      "printed_logits": [
+        20.375,
+        26.625,
+        19.75,
+        35.25
+      ],
+      "semantic_logits": [
+        20.375,
+        26.625,
+        19.75,
+        35.25
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.08048111386597157,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.10233917273581028,
+      "cpu_prepare_seconds": 0.020344379357993603
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01122",
+      "view": "R",
+      "printed_logits": [
+        29.625,
+        32.0,
+        27.125,
+        34.75
+      ],
+      "semantic_logits": [
+        29.625,
+        32.0,
+        27.125,
+        34.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.08116288855671883,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11641494557261467,
+      "cpu_prepare_seconds": 0.03364217281341553
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01123",
+      "view": "R",
+      "printed_logits": [
+        21.25,
+        27.25,
+        35.0,
+        22.5
+      ],
+      "semantic_logits": [
+        21.25,
+        27.25,
+        35.0,
+        22.5
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.08176207263022661,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11684906482696533,
+      "cpu_prepare_seconds": 0.03356502391397953
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01124",
+      "view": "R",
+      "printed_logits": [
+        21.625,
+        34.25,
+        28.875,
+        23.125
+      ],
+      "semantic_logits": [
+        21.625,
+        34.25,
+        28.875,
+        23.125
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        1
+      ],
+      "forward_seconds": 0.08039090130478144,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11401163041591644,
+      "cpu_prepare_seconds": 0.03201302234083414
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01125",
+      "view": "R",
+      "printed_logits": [
+        25.875,
+        25.375,
+        28.375,
+        36.0
+      ],
+      "semantic_logits": [
+        25.875,
+        25.375,
+        28.375,
+        36.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.08238970953971148,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12210651580244303,
+      "cpu_prepare_seconds": 0.03824496269226074
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01126",
+      "view": "R",
+      "printed_logits": [
+        21.375,
+        21.5,
+        20.0,
+        37.25
+      ],
+      "semantic_logits": [
+        21.375,
+        21.5,
+        20.0,
+        37.25
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.08368393965065479,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11598697770386934,
+      "cpu_prepare_seconds": 0.03059143479913473
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01127",
+      "view": "R",
+      "printed_logits": [
+        34.0,
+        25.375,
+        22.375,
+        36.0
+      ],
+      "semantic_logits": [
+        34.0,
+        25.375,
+        22.375,
+        36.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.08251420687884092,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12303048465400934,
+      "cpu_prepare_seconds": 0.038914602249860764
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01128",
+      "view": "R",
+      "printed_logits": [
+        29.125,
+        24.875,
+        30.125,
+        33.75
+      ],
+      "semantic_logits": [
+        29.125,
+        24.875,
+        30.125,
+        33.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.08109072409570217,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.115991136059165,
+      "cpu_prepare_seconds": 0.03321557957679033
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01129",
+      "view": "R",
+      "printed_logits": [
+        35.0,
+        24.0,
+        27.75,
+        35.75
+      ],
+      "semantic_logits": [
+        35.0,
+        24.0,
+        27.75,
+        35.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.0817260267212987,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11879384983330965,
+      "cpu_prepare_seconds": 0.03544435650110245
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01130",
+      "view": "R",
+      "printed_logits": [
+        35.5,
+        33.25,
+        24.5,
+        34.75
+      ],
+      "semantic_logits": [
+        35.5,
+        33.25,
+        24.5,
+        34.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.08105380833148956,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.1190654207020998,
+      "cpu_prepare_seconds": 0.03651275299489498
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01131",
+      "view": "R",
+      "printed_logits": [
+        34.75,
+        28.75,
+        32.75,
+        29.875
+      ],
+      "semantic_logits": [
+        34.75,
+        28.75,
+        32.75,
+        29.875
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.08489098213613033,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12145951110869646,
+      "cpu_prepare_seconds": 0.03490941692143679
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01132",
+      "view": "R",
+      "printed_logits": [
+        21.375,
+        32.0,
+        26.875,
+        31.5
+      ],
+      "semantic_logits": [
+        21.375,
+        32.0,
+        26.875,
+        31.5
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        1
+      ],
+      "forward_seconds": 0.0866431426256895,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12557114381343126,
+      "cpu_prepare_seconds": 0.03732181154191494
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01133",
+      "view": "R",
+      "printed_logits": [
+        21.875,
+        31.75,
+        29.125,
+        34.25
+      ],
+      "semantic_logits": [
+        21.875,
+        31.75,
+        29.125,
+        34.25
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.08259581495076418,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11325719952583313,
+      "cpu_prepare_seconds": 0.02903391607105732
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01134",
+      "view": "R",
+      "printed_logits": [
+        23.875,
+        36.0,
+        22.125,
+        31.125
+      ],
+      "semantic_logits": [
+        23.875,
+        36.0,
+        22.125,
+        31.125
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        1
+      ],
+      "forward_seconds": 0.08145683817565441,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12059736158698797,
+      "cpu_prepare_seconds": 0.03750973381102085
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01135",
+      "view": "R",
+      "printed_logits": [
+        20.625,
+        21.625,
+        36.0,
+        21.0
+      ],
+      "semantic_logits": [
+        20.625,
+        21.625,
+        36.0,
+        21.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.08428321871906519,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.1290569854900241,
+      "cpu_prepare_seconds": 0.043182920664548874
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01136",
+      "view": "R",
+      "printed_logits": [
+        20.5,
+        25.625,
+        36.25,
+        22.0
+      ],
+      "semantic_logits": [
+        20.5,
+        25.625,
+        36.25,
+        22.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.08514614682644606,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12271880637854338,
+      "cpu_prepare_seconds": 0.035993621684610844
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01137",
+      "view": "R",
+      "printed_logits": [
+        21.5,
+        28.625,
+        35.0,
+        29.375
+      ],
+      "semantic_logits": [
+        21.5,
+        28.625,
+        35.0,
+        29.375
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.08334263786673546,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12093876581639051,
+      "cpu_prepare_seconds": 0.03590965364128351
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01138",
+      "view": "R",
+      "printed_logits": [
+        27.875,
+        31.625,
+        29.75,
+        30.125
+      ],
+      "semantic_logits": [
+        27.875,
+        31.625,
+        29.75,
+        30.125
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        1
+      ],
+      "forward_seconds": 0.08257173839956522,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12659725546836853,
+      "cpu_prepare_seconds": 0.0423883693292737
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01139",
+      "view": "R",
+      "printed_logits": [
+        34.75,
+        27.25,
+        25.125,
+        34.0
+      ],
+      "semantic_logits": [
+        34.75,
+        27.25,
+        25.125,
+        34.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.09089039918035269,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.13149747159332037,
+      "cpu_prepare_seconds": 0.03911891486495733
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01140",
+      "view": "R",
+      "printed_logits": [
+        24.125,
+        24.875,
+        36.5,
+        23.375
+      ],
+      "semantic_logits": [
+        24.125,
+        24.875,
+        36.5,
+        23.375
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.08505061827600002,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12129860371351242,
+      "cpu_prepare_seconds": 0.03447981737554073
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01141",
+      "view": "R",
+      "printed_logits": [
+        30.25,
+        23.5,
+        25.125,
+        37.75
+      ],
+      "semantic_logits": [
+        30.25,
+        23.5,
+        25.125,
+        37.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.08525103237479925,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12079979293048382,
+      "cpu_prepare_seconds": 0.03376531135290861
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01142",
+      "view": "R",
+      "printed_logits": [
+        23.375,
+        31.25,
+        24.375,
+        35.75
+      ],
+      "semantic_logits": [
+        23.375,
+        31.25,
+        24.375,
+        35.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.08306264597922564,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11705760844051838,
+      "cpu_prepare_seconds": 0.032272208482027054
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01143",
+      "view": "R",
+      "printed_logits": [
+        28.375,
+        31.25,
+        27.375,
+        30.0
+      ],
+      "semantic_logits": [
+        28.375,
+        31.25,
+        27.375,
+        30.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        1
+      ],
+      "forward_seconds": 0.08447153959423304,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12596156541258097,
+      "cpu_prepare_seconds": 0.03962017595767975
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01144",
+      "view": "R",
+      "printed_logits": [
+        37.0,
+        24.625,
+        22.5,
+        23.5
+      ],
+      "semantic_logits": [
+        37.0,
+        24.625,
+        22.5,
+        23.5
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.08264715038239956,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12032845616340637,
+      "cpu_prepare_seconds": 0.03608757257461548
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01145",
+      "view": "R",
+      "printed_logits": [
+        22.125,
+        27.75,
+        32.75,
+        26.375
+      ],
+      "semantic_logits": [
+        22.125,
+        27.75,
+        32.75,
+        26.375
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.08328269608318806,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12134267296642065,
+      "cpu_prepare_seconds": 0.036450126208364964
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01146",
+      "view": "R",
+      "printed_logits": [
+        36.25,
+        25.125,
+        24.75,
+        23.875
+      ],
+      "semantic_logits": [
+        36.25,
+        25.125,
+        24.75,
+        23.875
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        0
+      ],
+      "forward_seconds": 0.08542308025062084,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12235541176050901,
+      "cpu_prepare_seconds": 0.035269941203296185
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01147",
+      "view": "R",
+      "printed_logits": [
+        21.375,
+        31.5,
+        29.25,
+        34.75
+      ],
+      "semantic_logits": [
+        21.375,
+        31.5,
+        29.25,
+        34.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.08200891502201557,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12211117520928383,
+      "cpu_prepare_seconds": 0.03851315937936306
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01148",
+      "view": "R",
+      "printed_logits": [
+        21.0,
+        20.75,
+        27.75,
+        34.5
+      ],
+      "semantic_logits": [
+        21.0,
+        20.75,
+        27.75,
+        34.5
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        3
+      ],
+      "forward_seconds": 0.08409035485237837,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11910849064588547,
+      "cpu_prepare_seconds": 0.0332815907895565
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01149",
+      "view": "R",
+      "printed_logits": [
+        20.25,
+        22.875,
+        34.75,
+        23.125
+      ],
+      "semantic_logits": [
+        20.25,
+        22.875,
+        34.75,
+        23.125
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.08436767850071192,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11730611324310303,
+      "cpu_prepare_seconds": 0.031146778725087643
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01150",
+      "view": "R",
+      "printed_logits": [
+        20.625,
+        26.375,
+        35.75,
+        20.625
+      ],
+      "semantic_logits": [
+        20.625,
+        26.375,
+        35.75,
+        20.625
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        2
+      ],
+      "forward_seconds": 0.08789676800370216,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.12040971871465445,
+      "cpu_prepare_seconds": 0.030840336345136166
+    },
+    {
+      "sample_id": "textvqa_common_formal_reserve_01151",
+      "view": "R",
+      "printed_logits": [
+        20.625,
+        31.125,
+        30.375,
+        26.75
+      ],
+      "semantic_logits": [
+        20.625,
+        31.125,
+        30.375,
+        26.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "tokens": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "top_semantic": [
+        1
+      ],
+      "forward_seconds": 0.08058013394474983,
+      "quantized_layers_called": 252,
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.11454102024435997,
+      "cpu_prepare_seconds": 0.03286713641136885
+    }
+  ]
+}

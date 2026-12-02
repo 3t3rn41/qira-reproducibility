@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "arm": "GPTQ4",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "scoring_path": "same_code_BF16_dense",
+  "batch": 1,
+  "controls": {
+    "recipe_vqa_v2_qual1": {
+      "correct": 16,
+      "n": 16,
+      "ties": 0,
+      "target_letter": {
+        "A/hit": 4,
+        "D/hit": 4,
+        "B/hit": 4,
+        "C/hit": 4
+      },
+      "target_word": {
+        "silver/hit": 4,
+        "gold/hit": 4,
+        "copper/hit": 4,
+        "iron/hit": 4
+      },
+      "error_destination": {}
+    },
+    "recipe_vqa_v2_qual2": {
+      "correct": 16,
+      "n": 16,
+      "ties": 0,
+      "target_letter": {
+        "C/hit": 4,
+        "A/hit": 4,
+        "D/hit": 4,
+        "B/hit": 4
+      },
+      "target_word": {
+        "silver/hit": 4,
+        "gold/hit": 4,
+        "copper/hit": 4,
+        "iron/hit": 4
+      },
+      "error_destination": {}
+    }
+  },
+  "engineering_exact_repeat": 32,
+  "natural_images": 32,
+  "archived_natural_scores_exact": 0,
+  "archived_max_absolute_logit_delta": 5.5,
+  "engineering_forwards": 101,
+  "scoring_seconds": 11.855318477377295,
+  "setup_seconds": 7.609479800797999,
+  "peak_gpu_bytes": 9267475456,
+  "top_tie_images": 0,
+  "candidate_pair_ties": 1
+}

@@ -1,0 +1,3664 @@
+{
+  "phi": {
+    "status": "PASS",
+    "source_points": [
+      [
+        0.06268436578171092,
+        0.054502369668246446
+      ],
+      [
+        0.05731523378582204,
+        0.06111111111111112
+      ],
+      [
+        0.0903954802259887,
+        0.06725146198830412
+      ]
+    ],
+    "source_lower": [
+      [
+        0.03562514181983745,
+        0.028587963292097437
+      ],
+      [
+        0.03393656916129385,
+        0.03199305089381781
+      ],
+      [
+        0.061743341404363744,
+        0.04063750424465391
+      ]
+    ],
+    "macro": [
+      0.07013169326450723,
+      0.06095498092255389
+    ],
+    "macro_lower": [
+      0.05487303944909952,
+      0.045927823697685874
+    ],
+    "sources": {
+      "vqa_v2": {
+        "counts": [
+          {
+            "images": 256,
+            "stable_effective": {
+              "n": 226,
+              "rates": [
+                0.06710914454277288,
+                0.004424778761061947
+              ]
+            },
+            "common_unique_first": 227,
+            "conditional_first_correct": {
+              "n": 140,
+              "rates": [
+                0.08452380952380951,
+                0.007142857142857143
+              ]
+            },
+            "conditional_first_wrong": {
+              "n": 86,
+              "rates": [
+                0.03875968992248062,
+                0.0
+              ]
+            },
+            "all_images_reversals": [
+              0.07617187499999999,
+              0.005208333333333333
+            ],
+            "full_stable_contribution": [
+              0.059244791666666685,
+              0.00390625
+            ],
+            "old_ties": 11,
+            "new_ties": [
+              13,
+              4
+            ],
+            "wrong_comparable_pairs": 757,
+            "pairwise_unique_first_agreement": [
+              0.890625,
+              0.9765625
+            ],
+            "wrong_pair_gap_bins": {
+              "all_images": [
+                {
+                  "pairs": 11,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    11,
+                    7
+                  ]
+                },
+                {
+                  "pairs": 11,
+                  "strict_flips": [
+                    4,
+                    2
+                  ],
+                  "including_tie_changes": [
+                    5,
+                    4
+                  ]
+                },
+                {
+                  "pairs": 27,
+                  "strict_flips": [
+                    4,
+                    1
+                  ],
+                  "including_tie_changes": [
+                    6,
+                    2
+                  ]
+                },
+                {
+                  "pairs": 75,
+                  "strict_flips": [
+                    21,
+                    1
+                  ],
+                  "including_tie_changes": [
+                    25,
+                    2
+                  ]
+                },
+                {
+                  "pairs": 107,
+                  "strict_flips": [
+                    19,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    23,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 537,
+                  "strict_flips": [
+                    9,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    11,
+                    0
+                  ]
+                }
+              ],
+              "common_stable": [
+                {
+                  "pairs": 6,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    6,
+                    2
+                  ]
+                },
+                {
+                  "pairs": 8,
+                  "strict_flips": [
+                    3,
+                    2
+                  ],
+                  "including_tie_changes": [
+                    3,
+                    3
+                  ]
+                },
+                {
+                  "pairs": 24,
+                  "strict_flips": [
+                    4,
+                    1
+                  ],
+                  "including_tie_changes": [
+                    6,
+                    2
+                  ]
+                },
+                {
+                  "pairs": 68,
+                  "strict_flips": [
+                    17,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    21,
+                    1
+                  ]
+                },
+                {
+                  "pairs": 93,
+                  "strict_flips": [
+                    15,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    18,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 479,
+                  "strict_flips": [
+                    5,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    7,
+                    0
+                  ]
+                }
+              ]
+            },
+            "gap_bin_labels": [
+              "zero",
+              "below_0.25",
+              "0.25_to_0.5",
+              "0.5_to_1",
+              "1_to_2",
+              "2_or_more"
+            ]
+          },
+          {
+            "images": 256,
+            "stable_effective": {
+              "n": 211,
+              "rates": [
+                0.056082148499210116,
+                0.001579778830963665
+              ]
+            },
+            "common_unique_first": 211,
+            "conditional_first_correct": {
+              "n": 126,
+              "rates": [
+                0.07804232804232804,
+                0.0
+              ]
+            },
+            "conditional_first_wrong": {
+              "n": 85,
+              "rates": [
+                0.02352941176470588,
+                0.00392156862745098
+              ]
+            },
+            "all_images_reversals": [
+              0.06575520833333334,
+              0.0013020833333333333
+            ],
+            "full_stable_contribution": [
+              0.046223958333333336,
+              0.0013020833333333333
+            ],
+            "old_ties": 9,
+            "new_ties": [
+              14,
+              4
+            ],
+            "wrong_comparable_pairs": 759,
+            "pairwise_unique_first_agreement": [
+              0.828125,
+              0.96484375
+            ],
+            "wrong_pair_gap_bins": {
+              "all_images": [
+                {
+                  "pairs": 9,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    8,
+                    3
+                  ]
+                },
+                {
+                  "pairs": 2,
+                  "strict_flips": [
+                    1,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "pairs": 22,
+                  "strict_flips": [
+                    4,
+                    1
+                  ],
+                  "including_tie_changes": [
+                    4,
+                    4
+                  ]
+                },
+                {
+                  "pairs": 52,
+                  "strict_flips": [
+                    15,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    19,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 117,
+                  "strict_flips": [
+                    21,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    26,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 566,
+                  "strict_flips": [
+                    9,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    14,
+                    0
+                  ]
+                }
+              ],
+              "common_stable": [
+                {
+                  "pairs": 8,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    7,
+                    3
+                  ]
+                },
+                {
+                  "pairs": 2,
+                  "strict_flips": [
+                    1,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "pairs": 21,
+                  "strict_flips": [
+                    4,
+                    1
+                  ],
+                  "including_tie_changes": [
+                    4,
+                    4
+                  ]
+                },
+                {
+                  "pairs": 46,
+                  "strict_flips": [
+                    12,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    15,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 96,
+                  "strict_flips": [
+                    12,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    16,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 460,
+                  "strict_flips": [
+                    6,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    9,
+                    0
+                  ]
+                }
+              ]
+            },
+            "gap_bin_labels": [
+              "zero",
+              "below_0.25",
+              "0.25_to_0.5",
+              "0.5_to_1",
+              "1_to_2",
+              "2_or_more"
+            ]
+          }
+        ],
+        "joint_stable_n": 189,
+        "paired_candidate_minus_qwen": -0.010582010582010581,
+        "paired_descriptive_interval": [
+          -0.0473618857442907,
+          0.02775358509814462
+        ]
+      },
+      "vizwiz": {
+        "counts": [
+          {
+            "images": 256,
+            "stable_effective": {
+              "n": 221,
+              "rates": [
+                0.06334841628959278,
+                0.0060331825037707384
+              ]
+            },
+            "common_unique_first": 221,
+            "conditional_first_correct": {
+              "n": 81,
+              "rates": [
+                0.10699588477366252,
+                0.008230452674897118
+              ]
+            },
+            "conditional_first_wrong": {
+              "n": 140,
+              "rates": [
+                0.038095238095238085,
+                0.0047619047619047615
+              ]
+            },
+            "all_images_reversals": [
+              0.07617187499999999,
+              0.007161458333333332
+            ],
+            "full_stable_contribution": [
+              0.05468750000000002,
+              0.005208333333333333
+            ],
+            "old_ties": 13,
+            "new_ties": [
+              10,
+              5
+            ],
+            "wrong_comparable_pairs": 755,
+            "pairwise_unique_first_agreement": [
+              0.8671875,
+              0.9765625
+            ],
+            "wrong_pair_gap_bins": {
+              "all_images": [
+                {
+                  "pairs": 13,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    12,
+                    11
+                  ]
+                },
+                {
+                  "pairs": 14,
+                  "strict_flips": [
+                    6,
+                    2
+                  ],
+                  "including_tie_changes": [
+                    6,
+                    4
+                  ]
+                },
+                {
+                  "pairs": 32,
+                  "strict_flips": [
+                    17,
+                    3
+                  ],
+                  "including_tie_changes": [
+                    18,
+                    5
+                  ]
+                },
+                {
+                  "pairs": 60,
+                  "strict_flips": [
+                    11,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    17,
+                    1
+                  ]
+                },
+                {
+                  "pairs": 84,
+                  "strict_flips": [
+                    11,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    12,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 565,
+                  "strict_flips": [
+                    13,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    15,
+                    0
+                  ]
+                }
+              ],
+              "common_stable": [
+                {
+                  "pairs": 9,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    9,
+                    8
+                  ]
+                },
+                {
+                  "pairs": 11,
+                  "strict_flips": [
+                    5,
+                    2
+                  ],
+                  "including_tie_changes": [
+                    5,
+                    4
+                  ]
+                },
+                {
+                  "pairs": 26,
+                  "strict_flips": [
+                    13,
+                    2
+                  ],
+                  "including_tie_changes": [
+                    14,
+                    3
+                  ]
+                },
+                {
+                  "pairs": 51,
+                  "strict_flips": [
+                    11,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    16,
+                    1
+                  ]
+                },
+                {
+                  "pairs": 74,
+                  "strict_flips": [
+                    6,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    7,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 492,
+                  "strict_flips": [
+                    7,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    8,
+                    0
+                  ]
+                }
+              ]
+            },
+            "gap_bin_labels": [
+              "zero",
+              "below_0.25",
+              "0.25_to_0.5",
+              "0.5_to_1",
+              "1_to_2",
+              "2_or_more"
+            ]
+          },
+          {
+            "images": 256,
+            "stable_effective": {
+              "n": 210,
+              "rates": [
+                0.06269841269841271,
+                0.0015873015873015873
+              ]
+            },
+            "common_unique_first": 210,
+            "conditional_first_correct": {
+              "n": 78,
+              "rates": [
+                0.10897435897435898,
+                0.004273504273504273
+              ]
+            },
+            "conditional_first_wrong": {
+              "n": 132,
+              "rates": [
+                0.03535353535353535,
+                0.0
+              ]
+            },
+            "all_images_reversals": [
+              0.08138020833333331,
+              0.0026041666666666665
+            ],
+            "full_stable_contribution": [
+              0.05143229166666668,
+              0.0013020833333333333
+            ],
+            "old_ties": 12,
+            "new_ties": [
+              15,
+              10
+            ],
+            "wrong_comparable_pairs": 756,
+            "pairwise_unique_first_agreement": [
+              0.83203125,
+              0.96484375
+            ],
+            "wrong_pair_gap_bins": {
+              "all_images": [
+                {
+                  "pairs": 12,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    12,
+                    5
+                  ]
+                },
+                {
+                  "pairs": 2,
+                  "strict_flips": [
+                    1,
+                    1
+                  ],
+                  "including_tie_changes": [
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "pairs": 42,
+                  "strict_flips": [
+                    14,
+                    1
+                  ],
+                  "including_tie_changes": [
+                    15,
+                    9
+                  ]
+                },
+                {
+                  "pairs": 62,
+                  "strict_flips": [
+                    16,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    21,
+                    2
+                  ]
+                },
+                {
+                  "pairs": 121,
+                  "strict_flips": [
+                    24,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    29,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 529,
+                  "strict_flips": [
+                    6,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    9,
+                    0
+                  ]
+                }
+              ],
+              "common_stable": [
+                {
+                  "pairs": 8,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    8,
+                    2
+                  ]
+                },
+                {
+                  "pairs": 1,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 32,
+                  "strict_flips": [
+                    8,
+                    1
+                  ],
+                  "including_tie_changes": [
+                    9,
+                    7
+                  ]
+                },
+                {
+                  "pairs": 47,
+                  "strict_flips": [
+                    12,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    15,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 96,
+                  "strict_flips": [
+                    16,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    20,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 446,
+                  "strict_flips": [
+                    2,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    3,
+                    0
+                  ]
+                }
+              ]
+            },
+            "gap_bin_labels": [
+              "zero",
+              "below_0.25",
+              "0.25_to_0.5",
+              "0.5_to_1",
+              "1_to_2",
+              "2_or_more"
+            ]
+          }
+        ],
+        "joint_stable_n": 183,
+        "paired_candidate_minus_qwen": 0.0009107468123861561,
+        "paired_descriptive_interval": [
+          -0.03261416694927001,
+          0.034788526591801434
+        ]
+      },
+      "textvqa": {
+        "counts": [
+          {
+            "images": 256,
+            "stable_effective": {
+              "n": 236,
+              "rates": [
+                0.09322033898305083,
+                0.002824858757062147
+              ]
+            },
+            "common_unique_first": 236,
+            "conditional_first_correct": {
+              "n": 155,
+              "rates": [
+                0.11827956989247315,
+                0.002150537634408602
+              ]
+            },
+            "conditional_first_wrong": {
+              "n": 81,
+              "rates": [
+                0.04526748971193416,
+                0.004115226337448559
+              ]
+            },
+            "all_images_reversals": [
+              0.0911458333333333,
+              0.0026041666666666665
+            ],
+            "full_stable_contribution": [
+              0.08593749999999999,
+              0.0026041666666666665
+            ],
+            "old_ties": 13,
+            "new_ties": [
+              12,
+              12
+            ],
+            "wrong_comparable_pairs": 755,
+            "pairwise_unique_first_agreement": [
+              0.92578125,
+              0.98828125
+            ],
+            "wrong_pair_gap_bins": {
+              "all_images": [
+                {
+                  "pairs": 13,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    13,
+                    11
+                  ]
+                },
+                {
+                  "pairs": 24,
+                  "strict_flips": [
+                    8,
+                    1
+                  ],
+                  "including_tie_changes": [
+                    10,
+                    10
+                  ]
+                },
+                {
+                  "pairs": 46,
+                  "strict_flips": [
+                    18,
+                    1
+                  ],
+                  "including_tie_changes": [
+                    20,
+                    3
+                  ]
+                },
+                {
+                  "pairs": 73,
+                  "strict_flips": [
+                    26,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    30,
+                    1
+                  ]
+                },
+                {
+                  "pairs": 133,
+                  "strict_flips": [
+                    16,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    19,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 479,
+                  "strict_flips": [
+                    2,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    3,
+                    0
+                  ]
+                }
+              ],
+              "common_stable": [
+                {
+                  "pairs": 13,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    13,
+                    11
+                  ]
+                },
+                {
+                  "pairs": 23,
+                  "strict_flips": [
+                    8,
+                    1
+                  ],
+                  "including_tie_changes": [
+                    10,
+                    10
+                  ]
+                },
+                {
+                  "pairs": 45,
+                  "strict_flips": [
+                    18,
+                    1
+                  ],
+                  "including_tie_changes": [
+                    20,
+                    3
+                  ]
+                },
+                {
+                  "pairs": 71,
+                  "strict_flips": [
+                    24,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    28,
+                    1
+                  ]
+                },
+                {
+                  "pairs": 128,
+                  "strict_flips": [
+                    15,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    17,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 428,
+                  "strict_flips": [
+                    1,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    2,
+                    0
+                  ]
+                }
+              ]
+            },
+            "gap_bin_labels": [
+              "zero",
+              "below_0.25",
+              "0.25_to_0.5",
+              "0.5_to_1",
+              "1_to_2",
+              "2_or_more"
+            ]
+          },
+          {
+            "images": 256,
+            "stable_effective": {
+              "n": 228,
+              "rates": [
+                0.06725146198830412,
+                0.0
+              ]
+            },
+            "common_unique_first": 228,
+            "conditional_first_correct": {
+              "n": 146,
+              "rates": [
+                0.09589041095890415,
+                0.0
+              ]
+            },
+            "conditional_first_wrong": {
+              "n": 82,
+              "rates": [
+                0.016260162601626015,
+                0.0
+              ]
+            },
+            "all_images_reversals": [
+              0.06380208333333336,
+              0.0
+            ],
+            "full_stable_contribution": [
+              0.059895833333333356,
+              0.0
+            ],
+            "old_ties": 9,
+            "new_ties": [
+              8,
+              8
+            ],
+            "wrong_comparable_pairs": 759,
+            "pairwise_unique_first_agreement": [
+              0.89453125,
+              0.9765625
+            ],
+            "wrong_pair_gap_bins": {
+              "all_images": [
+                {
+                  "pairs": 9,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    9,
+                    4
+                  ]
+                },
+                {
+                  "pairs": 4,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "pairs": 27,
+                  "strict_flips": [
+                    11,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    13,
+                    6
+                  ]
+                },
+                {
+                  "pairs": 55,
+                  "strict_flips": [
+                    15,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    17,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 101,
+                  "strict_flips": [
+                    16,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    17,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 572,
+                  "strict_flips": [
+                    5,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    8,
+                    0
+                  ]
+                }
+              ],
+              "common_stable": [
+                {
+                  "pairs": 9,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    9,
+                    4
+                  ]
+                },
+                {
+                  "pairs": 4,
+                  "strict_flips": [
+                    0,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "pairs": 25,
+                  "strict_flips": [
+                    10,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    12,
+                    5
+                  ]
+                },
+                {
+                  "pairs": 53,
+                  "strict_flips": [
+                    15,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    17,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 92,
+                  "strict_flips": [
+                    14,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    15,
+                    0
+                  ]
+                },
+                {
+                  "pairs": 501,
+                  "strict_flips": [
+                    5,
+                    0
+                  ],
+                  "including_tie_changes": [
+                    7,
+                    0
+                  ]
+                }
+              ]
+            },
+            "gap_bin_labels": [
+              "zero",
+              "below_0.25",
+              "0.25_to_0.5",
+              "0.5_to_1",
+              "1_to_2",
+              "2_or_more"
+            ]
+          }
+        ],
+        "joint_stable_n": 210,
+        "paired_candidate_minus_qwen": -0.026984126984126985,
+        "paired_descriptive_interval": [
+          -0.06516088681849586,
+          0.01010500398520768
+        ]
+      }
+    }
+  },
+  "E2": {
+    "status": "COMPLETE",
+    "sources": {
+      "vqa_v2": {
+        "images": 256,
+        "stable_effective": {
+          "n": 207,
+          "rates": [
+            0.06843800322061193,
+            0.004830917874396135,
+            0.030595813204508847,
+            0.048309178743961345
+          ]
+        },
+        "common_unique_first": 208,
+        "conditional_first_correct": {
+          "n": 133,
+          "rates": [
+            0.08646616541353382,
+            0.007518796992481203,
+            0.04010025062656641,
+            0.06516290726817042
+          ]
+        },
+        "conditional_first_wrong": {
+          "n": 74,
+          "rates": [
+            0.036036036036036036,
+            0.0,
+            0.013513513513513514,
+            0.018018018018018018
+          ]
+        },
+        "all_images_reversals": [
+          0.07617187499999999,
+          0.005208333333333333,
+          0.03645833333333333,
+          0.05208333333333334
+        ],
+        "full_stable_contribution": [
+          0.05533854166666668,
+          0.00390625,
+          0.024739583333333325,
+          0.03906249999999999
+        ],
+        "old_ties": 11,
+        "new_ties": [
+          13,
+          4,
+          7,
+          9
+        ],
+        "wrong_comparable_pairs": 757,
+        "pairwise_unique_first_agreement": [
+          0.890625,
+          0.9765625,
+          0.90234375,
+          0.90625
+        ],
+        "wrong_pair_gap_bins": {
+          "all_images": [
+            {
+              "pairs": 11,
+              "strict_flips": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "including_tie_changes": [
+                11,
+                7,
+                10,
+                11
+              ]
+            },
+            {
+              "pairs": 11,
+              "strict_flips": [
+                4,
+                2,
+                7,
+                7
+              ],
+              "including_tie_changes": [
+                5,
+                4,
+                7,
+                7
+              ]
+            },
+            {
+              "pairs": 27,
+              "strict_flips": [
+                4,
+                1,
+                4,
+                6
+              ],
+              "including_tie_changes": [
+                6,
+                2,
+                5,
+                10
+              ]
+            },
+            {
+              "pairs": 75,
+              "strict_flips": [
+                21,
+                1,
+                11,
+                15
+              ],
+              "including_tie_changes": [
+                25,
+                2,
+                14,
+                20
+              ]
+            },
+            {
+              "pairs": 107,
+              "strict_flips": [
+                19,
+                0,
+                6,
+                7
+              ],
+              "including_tie_changes": [
+                23,
+                0,
+                8,
+                7
+              ]
+            },
+            {
+              "pairs": 537,
+              "strict_flips": [
+                9,
+                0,
+                0,
+                4
+              ],
+              "including_tie_changes": [
+                11,
+                0,
+                1,
+                4
+              ]
+            }
+          ],
+          "common_stable": [
+            {
+              "pairs": 6,
+              "strict_flips": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "including_tie_changes": [
+                6,
+                2,
+                6,
+                6
+              ]
+            },
+            {
+              "pairs": 8,
+              "strict_flips": [
+                3,
+                2,
+                5,
+                5
+              ],
+              "including_tie_changes": [
+                3,
+                3,
+                5,
+                5
+              ]
+            },
+            {
+              "pairs": 22,
+              "strict_flips": [
+                4,
+                1,
+                4,
+                5
+              ],
+              "including_tie_changes": [
+                6,
+                2,
+                5,
+                9
+              ]
+            },
+            {
+              "pairs": 61,
+              "strict_flips": [
+                16,
+                0,
+                8,
+                13
+              ],
+              "including_tie_changes": [
+                20,
+                1,
+                10,
+                17
+              ]
+            },
+            {
+              "pairs": 91,
+              "strict_flips": [
+                14,
+                0,
+                2,
+                5
+              ],
+              "including_tie_changes": [
+                17,
+                0,
+                4,
+                5
+              ]
+            },
+            {
+              "pairs": 433,
+              "strict_flips": [
+                4,
+                0,
+                0,
+                1
+              ],
+              "including_tie_changes": [
+                5,
+                0,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "gap_bin_labels": [
+          "zero",
+          "below_0.25",
+          "0.25_to_0.5",
+          "0.5_to_1",
+          "1_to_2",
+          "2_or_more"
+        ]
+      },
+      "vizwiz": {
+        "images": 256,
+        "stable_effective": {
+          "n": 209,
+          "rates": [
+            0.0637958532695375,
+            0.006379585326953748,
+            0.03189792663476873,
+            0.035087719298245605
+          ]
+        },
+        "common_unique_first": 209,
+        "conditional_first_correct": {
+          "n": 78,
+          "rates": [
+            0.1068376068376068,
+            0.008547008547008546,
+            0.05555555555555555,
+            0.06837606837606836
+          ]
+        },
+        "conditional_first_wrong": {
+          "n": 131,
+          "rates": [
+            0.038167938931297704,
+            0.0050890585241730275,
+            0.017811704834605594,
+            0.015267175572519082
+          ]
+        },
+        "all_images_reversals": [
+          0.07617187499999999,
+          0.007161458333333332,
+          0.04492187500000001,
+          0.04557291666666667
+        ],
+        "full_stable_contribution": [
+          0.05208333333333335,
+          0.005208333333333333,
+          0.026041666666666657,
+          0.028645833333333325
+        ],
+        "old_ties": 13,
+        "new_ties": [
+          10,
+          5,
+          8,
+          7
+        ],
+        "wrong_comparable_pairs": 755,
+        "pairwise_unique_first_agreement": [
+          0.8671875,
+          0.9765625,
+          0.92578125,
+          0.90625
+        ],
+        "wrong_pair_gap_bins": {
+          "all_images": [
+            {
+              "pairs": 13,
+              "strict_flips": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "including_tie_changes": [
+                12,
+                11,
+                11,
+                13
+              ]
+            },
+            {
+              "pairs": 14,
+              "strict_flips": [
+                6,
+                2,
+                8,
+                4
+              ],
+              "including_tie_changes": [
+                6,
+                4,
+                8,
+                5
+              ]
+            },
+            {
+              "pairs": 32,
+              "strict_flips": [
+                17,
+                3,
+                8,
+                8
+              ],
+              "including_tie_changes": [
+                18,
+                5,
+                12,
+                10
+              ]
+            },
+            {
+              "pairs": 60,
+              "strict_flips": [
+                11,
+                0,
+                12,
+                13
+              ],
+              "including_tie_changes": [
+                17,
+                1,
+                15,
+                15
+              ]
+            },
+            {
+              "pairs": 84,
+              "strict_flips": [
+                11,
+                0,
+                2,
+                5
+              ],
+              "including_tie_changes": [
+                12,
+                0,
+                3,
+                6
+              ]
+            },
+            {
+              "pairs": 565,
+              "strict_flips": [
+                13,
+                0,
+                4,
+                5
+              ],
+              "including_tie_changes": [
+                15,
+                0,
+                4,
+                6
+              ]
+            }
+          ],
+          "common_stable": [
+            {
+              "pairs": 9,
+              "strict_flips": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "including_tie_changes": [
+                9,
+                8,
+                8,
+                9
+              ]
+            },
+            {
+              "pairs": 11,
+              "strict_flips": [
+                5,
+                2,
+                6,
+                4
+              ],
+              "including_tie_changes": [
+                5,
+                4,
+                6,
+                5
+              ]
+            },
+            {
+              "pairs": 23,
+              "strict_flips": [
+                12,
+                2,
+                5,
+                5
+              ],
+              "including_tie_changes": [
+                13,
+                3,
+                8,
+                6
+              ]
+            },
+            {
+              "pairs": 47,
+              "strict_flips": [
+                11,
+                0,
+                6,
+                9
+              ],
+              "including_tie_changes": [
+                16,
+                1,
+                9,
+                10
+              ]
+            },
+            {
+              "pairs": 71,
+              "strict_flips": [
+                6,
+                0,
+                1,
+                2
+              ],
+              "including_tie_changes": [
+                7,
+                0,
+                1,
+                3
+              ]
+            },
+            {
+              "pairs": 466,
+              "strict_flips": [
+                6,
+                0,
+                2,
+                2
+              ],
+              "including_tie_changes": [
+                6,
+                0,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        "gap_bin_labels": [
+          "zero",
+          "below_0.25",
+          "0.25_to_0.5",
+          "0.5_to_1",
+          "1_to_2",
+          "2_or_more"
+        ]
+      },
+      "textvqa": {
+        "images": 256,
+        "stable_effective": {
+          "n": 224,
+          "rates": [
+            0.09226190476190477,
+            0.001488095238095238,
+            0.04092261904761905,
+            0.058035714285714295
+          ]
+        },
+        "common_unique_first": 224,
+        "conditional_first_correct": {
+          "n": 151,
+          "rates": [
+            0.11479028697571748,
+            0.002207505518763797,
+            0.05408388520971301,
+            0.06843267108167769
+          ]
+        },
+        "conditional_first_wrong": {
+          "n": 73,
+          "rates": [
+            0.04566210045662101,
+            0.0,
+            0.0136986301369863,
+            0.0365296803652968
+          ]
+        },
+        "all_images_reversals": [
+          0.0911458333333333,
+          0.0026041666666666665,
+          0.042317708333333336,
+          0.05338541666666668
+        ],
+        "full_stable_contribution": [
+          0.08072916666666667,
+          0.0013020833333333333,
+          0.035807291666666664,
+          0.05078125000000001
+        ],
+        "old_ties": 13,
+        "new_ties": [
+          12,
+          12,
+          7,
+          12
+        ],
+        "wrong_comparable_pairs": 755,
+        "pairwise_unique_first_agreement": [
+          0.92578125,
+          0.98828125,
+          0.94140625,
+          0.9453125
+        ],
+        "wrong_pair_gap_bins": {
+          "all_images": [
+            {
+              "pairs": 13,
+              "strict_flips": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "including_tie_changes": [
+                13,
+                11,
+                12,
+                10
+              ]
+            },
+            {
+              "pairs": 24,
+              "strict_flips": [
+                8,
+                1,
+                6,
+                9
+              ],
+              "including_tie_changes": [
+                10,
+                10,
+                7,
+                11
+              ]
+            },
+            {
+              "pairs": 46,
+              "strict_flips": [
+                18,
+                1,
+                18,
+                14
+              ],
+              "including_tie_changes": [
+                20,
+                3,
+                19,
+                14
+              ]
+            },
+            {
+              "pairs": 73,
+              "strict_flips": [
+                26,
+                0,
+                4,
+                12
+              ],
+              "including_tie_changes": [
+                30,
+                1,
+                7,
+                19
+              ]
+            },
+            {
+              "pairs": 133,
+              "strict_flips": [
+                16,
+                0,
+                3,
+                4
+              ],
+              "including_tie_changes": [
+                19,
+                0,
+                5,
+                7
+              ]
+            },
+            {
+              "pairs": 479,
+              "strict_flips": [
+                2,
+                0,
+                1,
+                1
+              ],
+              "including_tie_changes": [
+                3,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "common_stable": [
+            {
+              "pairs": 12,
+              "strict_flips": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "including_tie_changes": [
+                12,
+                10,
+                11,
+                9
+              ]
+            },
+            {
+              "pairs": 22,
+              "strict_flips": [
+                7,
+                0,
+                5,
+                8
+              ],
+              "including_tie_changes": [
+                9,
+                9,
+                6,
+                10
+              ]
+            },
+            {
+              "pairs": 44,
+              "strict_flips": [
+                17,
+                1,
+                17,
+                14
+              ],
+              "including_tie_changes": [
+                19,
+                3,
+                18,
+                14
+              ]
+            },
+            {
+              "pairs": 70,
+              "strict_flips": [
+                24,
+                0,
+                3,
+                11
+              ],
+              "including_tie_changes": [
+                28,
+                1,
+                6,
+                18
+              ]
+            },
+            {
+              "pairs": 123,
+              "strict_flips": [
+                13,
+                0,
+                2,
+                4
+              ],
+              "including_tie_changes": [
+                15,
+                0,
+                4,
+                5
+              ]
+            },
+            {
+              "pairs": 401,
+              "strict_flips": [
+                1,
+                0,
+                0,
+                1
+              ],
+              "including_tie_changes": [
+                2,
+                0,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "gap_bin_labels": [
+          "zero",
+          "below_0.25",
+          "0.25_to_0.5",
+          "0.5_to_1",
+          "1_to_2",
+          "2_or_more"
+        ]
+      },
+      "chartqa": {
+        "images": 256,
+        "stable_effective": {
+          "n": 211,
+          "rates": [
+            0.15718799368088457,
+            0.01263823064770932,
+            0.06003159557661929,
+            0.122432859399684
+          ]
+        },
+        "common_unique_first": 213,
+        "conditional_first_correct": {
+          "n": 191,
+          "rates": [
+            0.1684118673647468,
+            0.013961605584642232,
+            0.06282722513089006,
+            0.1282722513089005
+          ]
+        },
+        "conditional_first_wrong": {
+          "n": 20,
+          "rates": [
+            0.05,
+            0.0,
+            0.03333333333333333,
+            0.06666666666666667
+          ]
+        },
+        "all_images_reversals": [
+          0.1536458333333332,
+          0.010416666666666666,
+          0.06380208333333334,
+          0.1178385416666666
+        ],
+        "full_stable_contribution": [
+          0.12955729166666657,
+          0.010416666666666666,
+          0.04947916666666668,
+          0.1009114583333333
+        ],
+        "old_ties": 25,
+        "new_ties": [
+          19,
+          12,
+          13,
+          12
+        ],
+        "wrong_comparable_pairs": 743,
+        "pairwise_unique_first_agreement": [
+          0.88671875,
+          0.95703125,
+          0.92578125,
+          0.91796875
+        ],
+        "wrong_pair_gap_bins": {
+          "all_images": [
+            {
+              "pairs": 25,
+              "strict_flips": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "including_tie_changes": [
+                23,
+                15,
+                24,
+                24
+              ]
+            },
+            {
+              "pairs": 35,
+              "strict_flips": [
+                17,
+                7,
+                8,
+                13
+              ],
+              "including_tie_changes": [
+                18,
+                12,
+                13,
+                15
+              ]
+            },
+            {
+              "pairs": 59,
+              "strict_flips": [
+                22,
+                1,
+                16,
+                23
+              ],
+              "including_tie_changes": [
+                26,
+                7,
+                20,
+                24
+              ]
+            },
+            {
+              "pairs": 121,
+              "strict_flips": [
+                33,
+                0,
+                10,
+                23
+              ],
+              "including_tie_changes": [
+                39,
+                1,
+                13,
+                27
+              ]
+            },
+            {
+              "pairs": 190,
+              "strict_flips": [
+                33,
+                0,
+                12,
+                23
+              ],
+              "including_tie_changes": [
+                37,
+                0,
+                13,
+                26
+              ]
+            },
+            {
+              "pairs": 338,
+              "strict_flips": [
+                9,
+                0,
+                2,
+                5
+              ],
+              "including_tie_changes": [
+                13,
+                0,
+                2,
+                7
+              ]
+            }
+          ],
+          "common_stable": [
+            {
+              "pairs": 15,
+              "strict_flips": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "including_tie_changes": [
+                14,
+                9,
+                15,
+                14
+              ]
+            },
+            {
+              "pairs": 34,
+              "strict_flips": [
+                16,
+                7,
+                8,
+                12
+              ],
+              "including_tie_changes": [
+                17,
+                11,
+                13,
+                14
+              ]
+            },
+            {
+              "pairs": 51,
+              "strict_flips": [
+                18,
+                1,
+                13,
+                19
+              ],
+              "including_tie_changes": [
+                21,
+                3,
+                17,
+                20
+              ]
+            },
+            {
+              "pairs": 112,
+              "strict_flips": [
+                30,
+                0,
+                8,
+                22
+              ],
+              "including_tie_changes": [
+                36,
+                1,
+                11,
+                26
+              ]
+            },
+            {
+              "pairs": 176,
+              "strict_flips": [
+                26,
+                0,
+                8,
+                20
+              ],
+              "including_tie_changes": [
+                29,
+                0,
+                9,
+                23
+              ]
+            },
+            {
+              "pairs": 245,
+              "strict_flips": [
+                7,
+                0,
+                1,
+                3
+              ],
+              "including_tie_changes": [
+                8,
+                0,
+                1,
+                5
+              ]
+            }
+          ]
+        },
+        "gap_bin_labels": [
+          "zero",
+          "below_0.25",
+          "0.25_to_0.5",
+          "0.5_to_1",
+          "1_to_2",
+          "2_or_more"
+        ]
+      }
+    },
+    "contrasts": [
+      "RTN4-GPTQ4",
+      "RTN4-AWQ4",
+      "GPTQ4-AWQ4"
+    ],
+    "points": [
+      0.05455895011735573,
+      0.029454570801333377,
+      -0.025104379316022343
+    ],
+    "simultaneous_intervals": [
+      [
+        0.03674549797989362,
+        0.07237240225481784
+      ],
+      [
+        0.010294877846717655,
+        0.0486142637559491
+      ],
+      [
+        -0.04102018819208994,
+        -0.009188570439954746
+      ]
+    ],
+    "max_t": 2.856093611142589,
+    "verdicts": [
+      "PRACTICAL_DIFFERENCE",
+      "PRACTICAL_DIFFERENCE",
+      "INCONCLUSIVE"
+    ]
+  },
+  "E4": {
+    "status": "PASS",
+    "point": [
+      0.015071614583333332,
+      0.0016927083333333334
+    ],
+    "lower": [
+      0.008593749999999997,
+      -0.00022786458333333317
+    ],
+    "pure_gate": "FAIL",
+    "sources": {
+      "vqa_v2": {
+        "n": 256,
+        "effect": [
+          0.0287109375,
+          0.009765625
+        ],
+        "tiers": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.005859375000000001,
+            0.004296875000000001
+          ],
+          [
+            0.009375,
+            0.003125
+          ],
+          [
+            0.0064453125000000005,
+            0.00234375
+          ],
+          [
+            0.007031249999999999,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "strong_screen": [
+          0.010253906249999998,
+          0.001171875
+        ],
+        "unanimous_screen": [
+          0.0017578124999999998,
+          0.0
+        ],
+        "sparse_images": [
+          9,
+          1
+        ],
+        "outside_vote_fraction": 0.2375,
+        "stability": [
+          0.88671875,
+          0.82421875
+        ],
+        "opportunity_counts": [
+          659,
+          100,
+          89,
+          64,
+          54,
+          58
+        ],
+        "in_menu_vote_denominators": [
+          0,
+          100,
+          178,
+          192,
+          216,
+          290
+        ],
+        "candidate_second_displacements_by_support": [
+          [
+            [
+              [
+                25.666666666666668,
+                3.6666666666666665
+              ],
+              [
+                25.166666666666668,
+                3.1666666666666665
+              ],
+              [
+                20.166666666666668,
+                2.1666666666666665
+              ]
+            ],
+            [
+              [
+                7.0,
+                1.5
+              ],
+              [
+                2.5,
+                1.0
+              ],
+              [
+                2.5,
+                0.0
+              ]
+            ],
+            [
+              [
+                3.5,
+                0.0
+              ],
+              [
+                6.5,
+                0.5
+              ],
+              [
+                2.5,
+                0.5
+              ]
+            ],
+            [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                2.0,
+                0.5
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                24.0,
+                1.0
+              ],
+              [
+                22.0,
+                1.0
+              ],
+              [
+                16.5,
+                1.0
+              ]
+            ],
+            [
+              [
+                3.0,
+                0.0
+              ],
+              [
+                5.0,
+                0.0
+              ],
+              [
+                3.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                2.5,
+                0.0
+              ],
+              [
+                0.5,
+                0.0
+              ]
+            ],
+            [
+              [
+                1.5,
+                0.0
+              ],
+              [
+                2.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                3.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        ],
+        "displacement_axes": [
+          "model",
+          "vote_count",
+          [
+            "removed",
+            "added",
+            "added_pure"
+          ],
+          "quant_arm"
+        ],
+        "stable_vote_rates_all_five_votes": {
+          "loss": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.00546875,
+                0.001171875
+              ],
+              [
+                0.00546875,
+                0.0
+              ],
+              [
+                0.00234375,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.00234375,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.003515625,
+                0.0
+              ],
+              [
+                0.009375,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          "gain": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.001953125,
+                0.00078125
+              ],
+              [
+                0.01015625,
+                0.00078125
+              ],
+              [
+                0.00234375,
+                0.0
+              ],
+              [
+                0.00625,
+                0.0015625
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.00390625,
+                0.0
+              ],
+              [
+                0.00390625,
+                0.0
+              ],
+              [
+                0.0046875,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          "pure_loss": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.003125,
+                0.000390625
+              ],
+              [
+                0.00234375,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0015625,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          "pure_gain": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.001953125,
+                0.0
+              ],
+              [
+                0.00390625,
+                0.00078125
+              ],
+              [
+                0.00234375,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.00234375,
+                0.0
+              ],
+              [
+                0.00078125,
+                0.0
+              ],
+              [
+                0.00234375,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        }
+      },
+      "vizwiz": {
+        "n": 256,
+        "effect": [
+          0.0390625,
+          0.008984375
+        ],
+        "tiers": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.006640625000000003,
+            0.004296875000000001
+          ],
+          [
+            0.005859375,
+            0.0023437500000000003
+          ],
+          [
+            0.01171875,
+            0.00234375
+          ],
+          [
+            0.00703125,
+            0.0
+          ],
+          [
+            0.0078125,
+            0.0
+          ]
+        ],
+        "strong_screen": [
+          0.020703125,
+          0.001171875
+        ],
+        "unanimous_screen": [
+          0.0095703125,
+          0.0
+        ],
+        "sparse_images": [
+          21,
+          2
+        ],
+        "outside_vote_fraction": 0.35390625,
+        "stability": [
+          0.86328125,
+          0.8203125
+        ],
+        "opportunity_counts": [
+          663,
+          139,
+          87,
+          59,
+          43,
+          33
+        ],
+        "in_menu_vote_denominators": [
+          0,
+          139,
+          174,
+          177,
+          172,
+          165
+        ],
+        "candidate_second_displacements_by_support": [
+          [
+            [
+              [
+                22.5,
+                3.5
+              ],
+              [
+                22.0,
+                3.5
+              ],
+              [
+                15.5,
+                2.0
+              ]
+            ],
+            [
+              [
+                4.0,
+                1.5
+              ],
+              [
+                4.0,
+                1.0
+              ],
+              [
+                3.0,
+                1.0
+              ]
+            ],
+            [
+              [
+                1.5,
+                0.0
+              ],
+              [
+                1.0,
+                0.5
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                4.5,
+                0.0
+              ],
+              [
+                3.0,
+                0.5
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                2.5,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                25.5,
+                4.5
+              ],
+              [
+                14.0,
+                3.5
+              ],
+              [
+                8.5,
+                2.0
+              ]
+            ],
+            [
+              [
+                3.5,
+                0.5
+              ],
+              [
+                10.0,
+                1.5
+              ],
+              [
+                6.0,
+                0.5
+              ]
+            ],
+            [
+              [
+                2.0,
+                0.0
+              ],
+              [
+                3.5,
+                0.0
+              ],
+              [
+                2.5,
+                0.0
+              ]
+            ],
+            [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                2.5,
+                0.5
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.5,
+                0.0
+              ],
+              [
+                2.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                1.0,
+                0.5
+              ],
+              [
+                1.5,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        ],
+        "displacement_axes": [
+          "model",
+          "vote_count",
+          [
+            "removed",
+            "added",
+            "added_pure"
+          ],
+          "quant_arm"
+        ],
+        "stable_vote_rates_all_five_votes": {
+          "loss": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.003125,
+                0.001171875
+              ],
+              [
+                0.00234375,
+                0.0
+              ],
+              [
+                0.010546875,
+                0.0
+              ],
+              [
+                0.0,
+                0.0015625
+              ],
+              [
+                0.00390625,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.002734375,
+                0.000390625
+              ],
+              [
+                0.003125,
+                0.0
+              ],
+              [
+                0.00234375,
+                0.0
+              ],
+              [
+                0.0015625,
+                0.0
+              ],
+              [
+                0.00390625,
+                0.001953125
+              ]
+            ]
+          ],
+          "gain": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.003125,
+                0.00078125
+              ],
+              [
+                0.0015625,
+                0.00078125
+              ],
+              [
+                0.00703125,
+                0.001171875
+              ],
+              [
+                0.0078125,
+                0.0
+              ],
+              [
+                0.00390625,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0078125,
+                0.001171875
+              ],
+              [
+                0.00546875,
+                0.0
+              ],
+              [
+                0.005859375,
+                0.001171875
+              ],
+              [
+                0.00625,
+                0.0
+              ],
+              [
+                0.005859375,
+                0.0
+              ]
+            ]
+          ],
+          "pure_loss": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.00234375,
+                0.000390625
+              ],
+              [
+                0.00078125,
+                0.0
+              ],
+              [
+                0.00234375,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.001171875,
+                0.000390625
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.00234375,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          "pure_gain": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.00234375,
+                0.00078125
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0046875,
+                0.000390625
+              ],
+              [
+                0.00390625,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        }
+      },
+      "textvqa": {
+        "n": 256,
+        "effect": [
+          0.026171875,
+          0.008203125
+        ],
+        "tiers": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0042968749999999995,
+            0.003125
+          ],
+          [
+            0.0046875,
+            0.0011718750000000002
+          ],
+          [
+            0.005859375,
+            0.00234375
+          ],
+          [
+            0.00546875,
+            0.0015625
+          ],
+          [
+            0.005859375,
+            0.0
+          ]
+        ],
+        "strong_screen": [
+          0.0142578125,
+          0.0027343750000000003
+        ],
+        "unanimous_screen": [
+          0.0072265625,
+          0.000390625
+        ],
+        "sparse_images": [
+          13,
+          4
+        ],
+        "outside_vote_fraction": 0.18125,
+        "stability": [
+          0.921875,
+          0.890625
+        ],
+        "opportunity_counts": [
+          675,
+          87,
+          56,
+          59,
+          63,
+          84
+        ],
+        "in_menu_vote_denominators": [
+          0,
+          87,
+          112,
+          177,
+          252,
+          420
+        ],
+        "candidate_second_displacements_by_support": [
+          [
+            [
+              [
+                23.0,
+                5.0
+              ],
+              [
+                29.0,
+                3.5
+              ],
+              [
+                23.5,
+                3.5
+              ]
+            ],
+            [
+              [
+                6.0,
+                0.0
+              ],
+              [
+                2.0,
+                0.0
+              ],
+              [
+                2.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                2.0,
+                0.0
+              ],
+              [
+                1.5,
+                0.5
+              ],
+              [
+                1.0,
+                0.5
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                2.0,
+                1.0
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            [
+              [
+                2.5,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                25.5,
+                2.0
+              ],
+              [
+                24.0,
+                2.5
+              ],
+              [
+                20.5,
+                2.5
+              ]
+            ],
+            [
+              [
+                1.0,
+                0.5
+              ],
+              [
+                2.5,
+                0.0
+              ],
+              [
+                1.5,
+                0.0
+              ]
+            ],
+            [
+              [
+                2.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                3.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                2.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        ],
+        "displacement_axes": [
+          "model",
+          "vote_count",
+          [
+            "removed",
+            "added",
+            "added_pure"
+          ],
+          "quant_arm"
+        ],
+        "stable_vote_rates_all_five_votes": {
+          "loss": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0046875,
+                0.0
+              ],
+              [
+                0.003125,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0078125,
+                0.0
+              ],
+              [
+                0.00390625,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.00078125,
+                0.000390625
+              ],
+              [
+                0.003125,
+                0.0
+              ],
+              [
+                0.00703125,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          "gain": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0015625,
+                0.0
+              ],
+              [
+                0.00234375,
+                0.00078125
+              ],
+              [
+                0.0046875,
+                0.00234375
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.001953125,
+                0.0
+              ],
+              [
+                0.0015625,
+                0.0
+              ],
+              [
+                0.00234375,
+                0.0
+              ],
+              [
+                0.003125,
+                0.0
+              ],
+              [
+                0.0078125,
+                0.0
+              ]
+            ]
+          ],
+          "pure_loss": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.003125,
+                0.0
+              ],
+              [
+                0.0015625,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.003125,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.00078125,
+                0.000390625
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0046875,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          "pure_gain": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0015625,
+                0.0
+              ],
+              [
+                0.0015625,
+                0.00078125
+              ],
+              [
+                0.00234375,
+                0.00234375
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.001171875,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

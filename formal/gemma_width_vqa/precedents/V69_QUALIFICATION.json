@@ -1,0 +1,587 @@
+{
+  "Gemma": {
+    "vqa_v2": {
+      "BF16": {
+        "status": "PASS",
+        "control_hits": [
+          16,
+          16
+        ],
+        "natural_exact_repeats": 4,
+        "packed": null
+      },
+      "GPTQ4": {
+        "status": "PASS",
+        "control_hits": [
+          16,
+          16
+        ],
+        "natural_exact_repeats": 4,
+        "packed": {
+          "group": 128,
+          "activation": "BF16",
+          "shapes": {
+            "(2048, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 0.0,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.002683772472664714,
+                "synthetic_257": 0.0029579410329461098
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            },
+            "(1024, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0017234835540875793,
+                "synthetic_1": 0.00028478223248384893,
+                "synthetic_16": 0.0,
+                "synthetic_33": 5.304691512719728e-05,
+                "synthetic_257": 0.0032240445725619793
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            },
+            "(2560, 2048, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 0.0,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.002866535447537899,
+                "synthetic_257": 0.0
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            },
+            "(10240, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 3.75762210751418e-05,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.0029481493402272463,
+                "synthetic_257": 0.002141040749847889
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            },
+            "(2560, 10240, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 0.00011704710777848959,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.0026113279163837433,
+                "synthetic_257": 0.003222432918846607
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            }
+          },
+          "layers": 238,
+          "all_layer_packs_restored": true
+        }
+      },
+      "AWQ4": {
+        "status": "PASS",
+        "control_hits": [
+          16,
+          16
+        ],
+        "natural_exact_repeats": 4,
+        "packed": {
+          "group": 128,
+          "activation": "BF16",
+          "shapes": {
+            "(2048, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 2.5944482331397012e-05,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.0026808844413608313,
+                "synthetic_257": 0.0029686240013688803
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            },
+            "(1024, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0024809257593005896,
+                "synthetic_1": 0.0,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.00011156535765621811,
+                "synthetic_257": 0.0032377580646425486
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            },
+            "(2560, 2048, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 3.492643736535683e-05,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.002872105687856674,
+                "synthetic_257": 0.0
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            },
+            "(10240, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 1.8895267203333788e-05,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.0029549591708928347,
+                "synthetic_257": 0.0021542354952543974
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            },
+            "(2560, 10240, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 0.00022915702720638365,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.002614052500575781,
+                "synthetic_257": 0.0032308544032275677
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            }
+          },
+          "layers": 238,
+          "all_layer_packs_restored": true
+        }
+      },
+      "RTN4": {
+        "status": "PASS",
+        "control_hits": [
+          16,
+          15
+        ],
+        "natural_exact_repeats": 4,
+        "packed": null
+      }
+    },
+    "textvqa": {
+      "BF16": {
+        "status": "HOLD_QUALIFICATION",
+        "control_hits": [
+          16,
+          14
+        ],
+        "natural_exact_repeats": 4,
+        "packed": null
+      },
+      "GPTQ4": {
+        "status": "PASS",
+        "control_hits": [
+          16,
+          15
+        ],
+        "natural_exact_repeats": 4,
+        "packed": {
+          "group": 128,
+          "activation": "BF16",
+          "shapes": {
+            "(2048, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 0.0,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.002683772472664714,
+                "synthetic_257": 0.0029579410329461098
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            },
+            "(1024, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0017234835540875793,
+                "synthetic_1": 0.00028478223248384893,
+                "synthetic_16": 0.0,
+                "synthetic_33": 5.304691512719728e-05,
+                "synthetic_257": 0.0032240445725619793
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            },
+            "(2560, 2048, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 0.0,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.002866535447537899,
+                "synthetic_257": 0.0
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            },
+            "(10240, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 3.75762210751418e-05,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.0029481493402272463,
+                "synthetic_257": 0.002141040749847889
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            },
+            "(2560, 10240, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 0.00011704710777848959,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.0026113279163837433,
+                "synthetic_257": 0.003222432918846607
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            }
+          },
+          "layers": 238,
+          "all_layer_packs_restored": true
+        }
+      },
+      "AWQ4": {
+        "status": "PASS",
+        "control_hits": [
+          16,
+          15
+        ],
+        "natural_exact_repeats": 4,
+        "packed": {
+          "group": 128,
+          "activation": "BF16",
+          "shapes": {
+            "(2048, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 2.5944482331397012e-05,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.0026808844413608313,
+                "synthetic_257": 0.0029686240013688803
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            },
+            "(1024, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0024809257593005896,
+                "synthetic_1": 0.0,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.00011156535765621811,
+                "synthetic_257": 0.0032377580646425486
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            },
+            "(2560, 2048, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 3.492643736535683e-05,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.002872105687856674,
+                "synthetic_257": 0.0
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            },
+            "(10240, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 1.8895267203333788e-05,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.0029549591708928347,
+                "synthetic_257": 0.0021542354952543974
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            },
+            "(2560, 10240, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 0.00022915702720638365,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.002614052500575781,
+                "synthetic_257": 0.0032308544032275677
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            }
+          },
+          "layers": 238,
+          "all_layer_packs_restored": true
+        }
+      },
+      "RTN4": {
+        "status": "HOLD_QUALIFICATION",
+        "control_hits": [
+          16,
+          14
+        ],
+        "natural_exact_repeats": 4,
+        "packed": null
+      }
+    },
+    "chartqa": {
+      "BF16": {
+        "status": "HOLD_QUALIFICATION",
+        "control_hits": [
+          14,
+          15
+        ],
+        "natural_exact_repeats": 4,
+        "packed": null
+      },
+      "GPTQ4": {
+        "status": "PASS",
+        "control_hits": [
+          15,
+          16
+        ],
+        "natural_exact_repeats": 4,
+        "packed": {
+          "group": 128,
+          "activation": "BF16",
+          "shapes": {
+            "(2048, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 0.0,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.002683772472664714,
+                "synthetic_257": 0.0029579410329461098
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            },
+            "(1024, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0017234835540875793,
+                "synthetic_1": 0.00028478223248384893,
+                "synthetic_16": 0.0,
+                "synthetic_33": 5.304691512719728e-05,
+                "synthetic_257": 0.0032240445725619793
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            },
+            "(2560, 2048, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 0.0,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.002866535447537899,
+                "synthetic_257": 0.0
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            },
+            "(10240, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 3.75762210751418e-05,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.0029481493402272463,
+                "synthetic_257": 0.002141040749847889
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            },
+            "(2560, 10240, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 0.00011704710777848959,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.0026113279163837433,
+                "synthetic_257": 0.003222432918846607
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul"
+              ]
+            }
+          },
+          "layers": 238,
+          "all_layer_packs_restored": true
+        }
+      },
+      "AWQ4": {
+        "status": "PASS",
+        "control_hits": [
+          16,
+          15
+        ],
+        "natural_exact_repeats": 4,
+        "packed": {
+          "group": 128,
+          "activation": "BF16",
+          "shapes": {
+            "(2048, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 2.5944482331397012e-05,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.0026808844413608313,
+                "synthetic_257": 0.0029686240013688803
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            },
+            "(1024, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0024809257593005896,
+                "synthetic_1": 0.0,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.00011156535765621811,
+                "synthetic_257": 0.0032377580646425486
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            },
+            "(2560, 2048, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 3.492643736535683e-05,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.002872105687856674,
+                "synthetic_257": 0.0
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            },
+            "(10240, 2560, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 1.8895267203333788e-05,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.0029549591708928347,
+                "synthetic_257": 0.0021542354952543974
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            },
+            "(2560, 10240, False)": {
+              "relative_error": {
+                "real_decoder_input": 0.0,
+                "synthetic_1": 0.00022915702720638365,
+                "synthetic_16": 0.0,
+                "synthetic_33": 0.002614052500575781,
+                "synthetic_257": 0.0032308544032275677
+              },
+              "exact_zero_input_bias": true,
+              "kernels": [
+                "packed_matmul",
+                "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::DivFunctor<float> > const&)::{lambda(int)#1})",
+                "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+                "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda(float)#1}, std::array<char*, 2ul>)"
+              ]
+            }
+          },
+          "layers": 238,
+          "all_layer_packs_restored": true
+        }
+      }
+    }
+  },
+  "controls_recounted_from_raw_logits": true
+}

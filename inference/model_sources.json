@@ -1,0 +1,21 @@
+{
+  "qwen8": {
+    "repo": "Qwen/Qwen3-VL-8B-Instruct",
+    "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "model_type": "qwen3_vl"
+  },
+  "intern8": {
+    "repo": "OpenGVLab/InternVL2_5-8B",
+    "revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+    "model_type": "internvl_chat"
+  },
+  "gemma4b": {
+    "repo": "google/gemma-3-4b-it",
+    "model_type": "gemma3",
+    "revision": "093f9f388b31de276ce2de164bdc2081324b9767"
+  },
+  "phi": {
+    "revision": "93f923e1a7727d1c4f446756212d9d3e8fcc5d81",
+    "repo": "microsoft/Phi-4-multimodal-instruct"
+  }
+}

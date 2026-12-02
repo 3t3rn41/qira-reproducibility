@@ -1,0 +1,553 @@
+{
+  "model_revision": "93f923e1a7727d1c4f446756212d9d3e8fcc5d81",
+  "arm": "BF16",
+  "records": [
+    {
+      "sample_id": "17469",
+      "image_group_id": "mmt:fd90073d-5b55-4db8-bdd9-13cce1838a48.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        34.25,
+        39.0,
+        35.75,
+        32.25
+      ],
+      "full_log_normalizer": 39.047481536865234,
+      "forward_seconds": 1.1259052157402039,
+      "wall_seconds": 1.3180060684680939
+    },
+    {
+      "sample_id": "15013",
+      "image_group_id": "mmt:8a7fe4af-135a-42c2-a348-1388790250ba.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        46.75,
+        37.25,
+        36.5,
+        34.0
+      ],
+      "full_log_normalizer": 46.75011444091797,
+      "forward_seconds": 0.5168471932411194,
+      "wall_seconds": 0.5951247960329056
+    },
+    {
+      "sample_id": "11675",
+      "image_group_id": "mmt:aeb9904f-280f-4f66-88ef-565dad5be999.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        33.25,
+        46.5,
+        34.75,
+        35.5
+      ],
+      "full_log_normalizer": 46.50002670288086,
+      "forward_seconds": 0.12167061865329742,
+      "wall_seconds": 0.13426298648118973
+    },
+    {
+      "sample_id": "4343",
+      "image_group_id": "mmt:cc9c5e51-fab6-4032-a62a-6ca175cc4b0a.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        37.5,
+        37.5,
+        38.0,
+        36.75
+      ],
+      "full_log_normalizer": 38.91620635986328,
+      "forward_seconds": 0.1331024318933487,
+      "wall_seconds": 0.14923420548439026
+    },
+    {
+      "sample_id": "14226",
+      "image_group_id": "mmt:fc224696-7f5d-452b-ac2f-417714e99a53.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        30.5,
+        43.5,
+        32.75,
+        35.5
+      ],
+      "full_log_normalizer": 43.500362396240234,
+      "forward_seconds": 0.12103953957557678,
+      "wall_seconds": 0.13294406235218048
+    },
+    {
+      "sample_id": "12085",
+      "image_group_id": "mmt:9ff07291-13a1-426c-82a8-eafe21f94450.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        36.75,
+        42.25,
+        35.75,
+        34.25
+      ],
+      "full_log_normalizer": 42.25592041015625,
+      "forward_seconds": 0.6718628481030464,
+      "wall_seconds": 0.7994701564311981
+    },
+    {
+      "sample_id": "12284",
+      "image_group_id": "mmt:2e387312-9b9b-4d32-9959-5e74648cc366.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        35.25,
+        43.25,
+        36.5,
+        34.5
+      ],
+      "full_log_normalizer": 43.25166702270508,
+      "forward_seconds": 0.17552239447832108,
+      "wall_seconds": 0.1953268051147461
+    },
+    {
+      "sample_id": "13372",
+      "image_group_id": "mmt:36b25d82-3435-42d7-be86-855e974fece2.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        47.25,
+        35.75,
+        35.75,
+        36.5
+      ],
+      "full_log_normalizer": 47.25004196166992,
+      "forward_seconds": 0.3605266511440277,
+      "wall_seconds": 0.41884586215019226
+    },
+    {
+      "sample_id": "22747",
+      "image_group_id": "mmt:d30be56c-0970-45b5-89be-41b7e3aa6b28.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        34.0,
+        36.25,
+        38.25,
+        33.25
+      ],
+      "full_log_normalizer": 38.39529800415039,
+      "forward_seconds": 0.1833111122250557,
+      "wall_seconds": 0.20533191412687302
+    },
+    {
+      "sample_id": "18866",
+      "image_group_id": "mmt:1e5e2c40-c96f-4aa0-b3b6-4fc9e27aa50d.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        37.0,
+        35.0,
+        38.0,
+        39.0
+      ],
+      "full_log_normalizer": 39.41984176635742,
+      "forward_seconds": 0.2065196856856346,
+      "wall_seconds": 0.2284916266798973
+    },
+    {
+      "sample_id": "30537",
+      "image_group_id": "mmt:0b414014-fe8f-4e70-8572-9835e7f1b48d.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        35.0,
+        35.0,
+        34.25,
+        40.75
+      ],
+      "full_log_normalizer": 40.757850646972656,
+      "forward_seconds": 0.5174559652805328,
+      "wall_seconds": 0.605734683573246
+    },
+    {
+      "sample_id": "5351",
+      "image_group_id": "mmt:1a455db0-962b-4ccc-83dd-83bed0d9ed6f.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        32.75,
+        38.25,
+        35.5,
+        33.5
+      ],
+      "full_log_normalizer": 38.32390594482422,
+      "forward_seconds": 0.169430173933506,
+      "wall_seconds": 0.18953578919172287
+    },
+    {
+      "sample_id": "14221",
+      "image_group_id": "mmt:1741573b-0bfd-467b-a340-410a9bdfe230.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        32.75,
+        38.5,
+        37.25,
+        42.25
+      ],
+      "full_log_normalizer": 42.279903411865234,
+      "forward_seconds": 0.12844238430261612,
+      "wall_seconds": 0.14181003719568253
+    },
+    {
+      "sample_id": "22342",
+      "image_group_id": "mmt:8724e23e-5c68-4d6e-88be-fc5adcd19f31.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        34.5,
+        34.5,
+        32.75,
+        41.0
+      ],
+      "full_log_normalizer": 41.00332260131836,
+      "forward_seconds": 0.190374493598938,
+      "wall_seconds": 0.2125317007303238
+    },
+    {
+      "sample_id": "5355",
+      "image_group_id": "mmt:499b0d93-9419-4939-80ff-a6e4e0742278.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        38.75,
+        34.75,
+        31.25,
+        39.0
+      ],
+      "full_log_normalizer": 39.58418655395508,
+      "forward_seconds": 0.16397342830896378,
+      "wall_seconds": 0.18331082165241241
+    },
+    {
+      "sample_id": "24544",
+      "image_group_id": "mmt:d1281e8f-4f5d-4615-9417-0acd985b232e.jpg",
+      "source": "mmt",
+      "option_token_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_logits": [
+        35.0,
+        38.0,
+        38.75,
+        36.25
+      ],
+      "full_log_normalizer": 39.206199645996094,
+      "forward_seconds": 1.3314673751592636,
+      "wall_seconds": 1.7180977687239647
+    }
+  ],
+  "quantized_modules": [
+    "model.layers.0.self_attn.o_proj.base_layer",
+    "model.layers.0.self_attn.qkv_proj.base_layer",
+    "model.layers.0.mlp.gate_up_proj.base_layer",
+    "model.layers.0.mlp.down_proj.base_layer",
+    "model.layers.1.self_attn.o_proj.base_layer",
+    "model.layers.1.self_attn.qkv_proj.base_layer",
+    "model.layers.1.mlp.gate_up_proj.base_layer",
+    "model.layers.1.mlp.down_proj.base_layer",
+    "model.layers.2.self_attn.o_proj.base_layer",
+    "model.layers.2.self_attn.qkv_proj.base_layer",
+    "model.layers.2.mlp.gate_up_proj.base_layer",
+    "model.layers.2.mlp.down_proj.base_layer",
+    "model.layers.3.self_attn.o_proj.base_layer",
+    "model.layers.3.self_attn.qkv_proj.base_layer",
+    "model.layers.3.mlp.gate_up_proj.base_layer",
+    "model.layers.3.mlp.down_proj.base_layer",
+    "model.layers.4.self_attn.o_proj.base_layer",
+    "model.layers.4.self_attn.qkv_proj.base_layer",
+    "model.layers.4.mlp.gate_up_proj.base_layer",
+    "model.layers.4.mlp.down_proj.base_layer",
+    "model.layers.5.self_attn.o_proj.base_layer",
+    "model.layers.5.self_attn.qkv_proj.base_layer",
+    "model.layers.5.mlp.gate_up_proj.base_layer",
+    "model.layers.5.mlp.down_proj.base_layer",
+    "model.layers.6.self_attn.o_proj.base_layer",
+    "model.layers.6.self_attn.qkv_proj.base_layer",
+    "model.layers.6.mlp.gate_up_proj.base_layer",
+    "model.layers.6.mlp.down_proj.base_layer",
+    "model.layers.7.self_attn.o_proj.base_layer",
+    "model.layers.7.self_attn.qkv_proj.base_layer",
+    "model.layers.7.mlp.gate_up_proj.base_layer",
+    "model.layers.7.mlp.down_proj.base_layer",
+    "model.layers.8.self_attn.o_proj.base_layer",
+    "model.layers.8.self_attn.qkv_proj.base_layer",
+    "model.layers.8.mlp.gate_up_proj.base_layer",
+    "model.layers.8.mlp.down_proj.base_layer",
+    "model.layers.9.self_attn.o_proj.base_layer",
+    "model.layers.9.self_attn.qkv_proj.base_layer",
+    "model.layers.9.mlp.gate_up_proj.base_layer",
+    "model.layers.9.mlp.down_proj.base_layer",
+    "model.layers.10.self_attn.o_proj.base_layer",
+    "model.layers.10.self_attn.qkv_proj.base_layer",
+    "model.layers.10.mlp.gate_up_proj.base_layer",
+    "model.layers.10.mlp.down_proj.base_layer",
+    "model.layers.11.self_attn.o_proj.base_layer",
+    "model.layers.11.self_attn.qkv_proj.base_layer",
+    "model.layers.11.mlp.gate_up_proj.base_layer",
+    "model.layers.11.mlp.down_proj.base_layer",
+    "model.layers.12.self_attn.o_proj.base_layer",
+    "model.layers.12.self_attn.qkv_proj.base_layer",
+    "model.layers.12.mlp.gate_up_proj.base_layer",
+    "model.layers.12.mlp.down_proj.base_layer",
+    "model.layers.13.self_attn.o_proj.base_layer",
+    "model.layers.13.self_attn.qkv_proj.base_layer",
+    "model.layers.13.mlp.gate_up_proj.base_layer",
+    "model.layers.13.mlp.down_proj.base_layer",
+    "model.layers.14.self_attn.o_proj.base_layer",
+    "model.layers.14.self_attn.qkv_proj.base_layer",
+    "model.layers.14.mlp.gate_up_proj.base_layer",
+    "model.layers.14.mlp.down_proj.base_layer",
+    "model.layers.15.self_attn.o_proj.base_layer",
+    "model.layers.15.self_attn.qkv_proj.base_layer",
+    "model.layers.15.mlp.gate_up_proj.base_layer",
+    "model.layers.15.mlp.down_proj.base_layer",
+    "model.layers.16.self_attn.o_proj.base_layer",
+    "model.layers.16.self_attn.qkv_proj.base_layer",
+    "model.layers.16.mlp.gate_up_proj.base_layer",
+    "model.layers.16.mlp.down_proj.base_layer",
+    "model.layers.17.self_attn.o_proj.base_layer",
+    "model.layers.17.self_attn.qkv_proj.base_layer",
+    "model.layers.17.mlp.gate_up_proj.base_layer",
+    "model.layers.17.mlp.down_proj.base_layer",
+    "model.layers.18.self_attn.o_proj.base_layer",
+    "model.layers.18.self_attn.qkv_proj.base_layer",
+    "model.layers.18.mlp.gate_up_proj.base_layer",
+    "model.layers.18.mlp.down_proj.base_layer",
+    "model.layers.19.self_attn.o_proj.base_layer",
+    "model.layers.19.self_attn.qkv_proj.base_layer",
+    "model.layers.19.mlp.gate_up_proj.base_layer",
+    "model.layers.19.mlp.down_proj.base_layer",
+    "model.layers.20.self_attn.o_proj.base_layer",
+    "model.layers.20.self_attn.qkv_proj.base_layer",
+    "model.layers.20.mlp.gate_up_proj.base_layer",
+    "model.layers.20.mlp.down_proj.base_layer",
+    "model.layers.21.self_attn.o_proj.base_layer",
+    "model.layers.21.self_attn.qkv_proj.base_layer",
+    "model.layers.21.mlp.gate_up_proj.base_layer",
+    "model.layers.21.mlp.down_proj.base_layer",
+    "model.layers.22.self_attn.o_proj.base_layer",
+    "model.layers.22.self_attn.qkv_proj.base_layer",
+    "model.layers.22.mlp.gate_up_proj.base_layer",
+    "model.layers.22.mlp.down_proj.base_layer",
+    "model.layers.23.self_attn.o_proj.base_layer",
+    "model.layers.23.self_attn.qkv_proj.base_layer",
+    "model.layers.23.mlp.gate_up_proj.base_layer",
+    "model.layers.23.mlp.down_proj.base_layer",
+    "model.layers.24.self_attn.o_proj.base_layer",
+    "model.layers.24.self_attn.qkv_proj.base_layer",
+    "model.layers.24.mlp.gate_up_proj.base_layer",
+    "model.layers.24.mlp.down_proj.base_layer",
+    "model.layers.25.self_attn.o_proj.base_layer",
+    "model.layers.25.self_attn.qkv_proj.base_layer",
+    "model.layers.25.mlp.gate_up_proj.base_layer",
+    "model.layers.25.mlp.down_proj.base_layer",
+    "model.layers.26.self_attn.o_proj.base_layer",
+    "model.layers.26.self_attn.qkv_proj.base_layer",
+    "model.layers.26.mlp.gate_up_proj.base_layer",
+    "model.layers.26.mlp.down_proj.base_layer",
+    "model.layers.27.self_attn.o_proj.base_layer",
+    "model.layers.27.self_attn.qkv_proj.base_layer",
+    "model.layers.27.mlp.gate_up_proj.base_layer",
+    "model.layers.27.mlp.down_proj.base_layer",
+    "model.layers.28.self_attn.o_proj.base_layer",
+    "model.layers.28.self_attn.qkv_proj.base_layer",
+    "model.layers.28.mlp.gate_up_proj.base_layer",
+    "model.layers.28.mlp.down_proj.base_layer",
+    "model.layers.29.self_attn.o_proj.base_layer",
+    "model.layers.29.self_attn.qkv_proj.base_layer",
+    "model.layers.29.mlp.gate_up_proj.base_layer",
+    "model.layers.29.mlp.down_proj.base_layer",
+    "model.layers.30.self_attn.o_proj.base_layer",
+    "model.layers.30.self_attn.qkv_proj.base_layer",
+    "model.layers.30.mlp.gate_up_proj.base_layer",
+    "model.layers.30.mlp.down_proj.base_layer",
+    "model.layers.31.self_attn.o_proj.base_layer",
+    "model.layers.31.self_attn.qkv_proj.base_layer",
+    "model.layers.31.mlp.gate_up_proj.base_layer",
+    "model.layers.31.mlp.down_proj.base_layer"
+  ],
+  "peak_gpu_bytes": 18003822592
+}

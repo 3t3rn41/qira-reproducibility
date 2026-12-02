@@ -1,0 +1,25 @@
+{
+  "status": "AUDIT_PASS",
+  "w4_replays_identical": {
+    "qwen": 1424,
+    "phi": 1424
+  },
+  "development_variants": 66,
+  "development_group_count": 400,
+  "out_of_fold_groups_per_model": 1024,
+  "loss_and_cover_counts_equal": true,
+  "timing": {
+    "qwen": {
+      "p50_forward_seconds": 0.0497228279709816,
+      "p95_forward_seconds": 0.06041087843477726,
+      "total_forward_seconds": 70.99787372350693,
+      "peak_allocated_gpu_bytes": 6063733248
+    },
+    "phi": {
+      "p50_forward_seconds": 0.3708517514169216,
+      "p95_forward_seconds": 1.1313799344003201,
+      "total_forward_seconds": 613.7935673892498,
+      "peak_allocated_gpu_bytes": 20987007488
+    }
+  }
+}

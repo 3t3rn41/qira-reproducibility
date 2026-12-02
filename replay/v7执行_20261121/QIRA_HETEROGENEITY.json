@@ -1,0 +1,252 @@
+{
+  "status": "HISTORICAL_EXPLORATORY",
+  "source_relative_gains": {
+    "vqa_v2": -0.008038773122186798,
+    "chartqa": 0.1204201514903551,
+    "textvqa": 0.048746694225650235,
+    "vizwiz": 0.06072274104855009
+  },
+  "chartqa_minus_vqa_v2_gain": 0.1284589246125419,
+  "chartqa_minus_vqa_v2_basic_95": [
+    0.08672599934699596,
+    0.17080917019389066
+  ],
+  "v69_same_historical_interaction": {
+    "source_method_interaction": {
+      "chartqa minus vqa_v2": {
+        "relative_gain_difference": 0.1284589246125419,
+        "image_bootstrap_95": [
+          0.08777791271130103,
+          0.171467975241393
+        ]
+      }
+    },
+    "leave_one_source_relative_gain": {
+      "vqa_v2": 0.1204201514903551,
+      "chartqa": -0.008038773122186798
+    },
+    "within_source_low_high_gap": {
+      "vqa_v2": [
+        {
+          "images": 131,
+          "relative_gain": -0.014130190837493782
+        },
+        {
+          "images": 125,
+          "relative_gain": 0.007654914245370268
+        }
+      ],
+      "chartqa": [
+        {
+          "images": 132,
+          "relative_gain": 0.12212005035401528
+        },
+        {
+          "images": 124,
+          "relative_gain": 0.1167057341010733
+        }
+      ]
+    },
+    "source_image_median_gaps": {
+      "vqa_v2": 4.333333333333333,
+      "chartqa": 1.9166666666666667
+    },
+    "descriptive_loss_difference_regression": {
+      "intercept": 0.02678061263288061,
+      "log1p_mean_margin": -0.017829342861296286,
+      "source_offsets": {
+        "chartqa": 0.03602259970636065
+      }
+    },
+    "source_level_donor_energy_and_candidate_count": "energy is constant within each donor library; candidate count is four"
+  },
+  "historical_equal_source_gain_if_left_out": {
+    "vqa_v2": 0.1204201514903551,
+    "chartqa": -0.008038773122186798
+  },
+  "loto_adjusted_model": {
+    "vqa_v2": {
+      "B_minus_adjusted_loss": -0.0020126345555150915,
+      "target_role": "HISTORICAL_FORMAL_V68",
+      "task_shift": {
+        "BF16_margin_medians_donor_target": [
+          5.0,
+          5.0
+        ],
+        "BF16_margin_KS_descriptive": 0.021484375,
+        "energy_mean_donor_target_post_reveal": [
+          5.333099365234375,
+          5.977264404296875
+        ],
+        "energy_KS_post_reveal_descriptive": 0.09765625,
+        "pair_mean_error_donor": [
+          0.2001953125,
+          -0.166015625,
+          0.333984375,
+          -0.3662109375,
+          0.1337890625,
+          0.5
+        ],
+        "pair_mean_error_target_post_reveal": [
+          0.2900390625,
+          -0.26708984375,
+          -0.19287109375,
+          -0.55712890625,
+          -0.48291015625,
+          0.07421875
+        ],
+        "candidate_count": 4
+      }
+    },
+    "chartqa": {
+      "B_minus_adjusted_loss": 0.006954332253298612,
+      "target_role": "HISTORICAL_FORMAL_V68",
+      "task_shift": {
+        "BF16_margin_medians_donor_target": [
+          4.375,
+          3.875
+        ],
+        "BF16_margin_KS_descriptive": 0.03515625,
+        "energy_mean_donor_target_post_reveal": [
+          6.9044189453125,
+          6.4059906005859375
+        ],
+        "energy_KS_post_reveal_descriptive": 0.09375,
+        "pair_mean_error_donor": [
+          0.111328125,
+          -0.7900390625,
+          0.0732421875,
+          -0.9013671875,
+          -0.0380859375,
+          0.86328125
+        ],
+        "pair_mean_error_target_post_reveal": [
+          0.1494140625,
+          -0.8642578125,
+          -0.06298828125,
+          -1.013671875,
+          -0.21240234375,
+          0.80126953125
+        ],
+        "candidate_count": 4
+      }
+    },
+    "textvqa": {
+      "B_minus_adjusted_loss": 0.001556926686567317,
+      "target_role": "DEVELOPMENT_V69",
+      "task_shift": {
+        "BF16_margin_medians_donor_target": [
+          7.0,
+          6.0
+        ],
+        "BF16_margin_KS_descriptive": 0.06640625,
+        "energy_mean_donor_target_post_reveal": [
+          4.078765869140625,
+          5.0296630859375
+        ],
+        "energy_KS_post_reveal_descriptive": 0.078125,
+        "pair_mean_error_donor": [
+          0.1865234375,
+          -0.1875,
+          0.09765625,
+          -0.3740234375,
+          -0.0888671875,
+          0.28515625
+        ],
+        "pair_mean_error_target_post_reveal": [
+          -0.10546875,
+          -0.8359375,
+          0.16015625,
+          -0.73046875,
+          0.265625,
+          0.99609375
+        ],
+        "candidate_count": 4
+      }
+    },
+    "vizwiz": {
+      "B_minus_adjusted_loss": -3.751456984421586e-05,
+      "target_role": "DEVELOPMENT_V69",
+      "task_shift": {
+        "BF16_margin_medians_donor_target": [
+          5.625,
+          6.125
+        ],
+        "BF16_margin_KS_descriptive": 0.033854166666666664,
+        "energy_mean_donor_target_post_reveal": [
+          5.90753173828125,
+          6.32464599609375
+        ],
+        "energy_KS_post_reveal_descriptive": 0.1484375,
+        "pair_mean_error_donor": [
+          -0.0322265625,
+          -0.7470703125,
+          -0.28125,
+          -0.71484375,
+          -0.2490234375,
+          0.4658203125
+        ],
+        "pair_mean_error_target_post_reveal": [
+          0.1953125,
+          -0.81640625,
+          -0.486328125,
+          -1.01171875,
+          -0.681640625,
+          0.330078125
+        ],
+        "candidate_count": 4
+      }
+    }
+  },
+  "candidate_count_predictive_inputs_all_four": true,
+  "v69_exploratory_random_intercepts": {
+    "status": "EXPLORATORY",
+    "model": "REML source random intercept, four candidate options",
+    "sources_and_effective_images": {
+      "vqa_v2": 256,
+      "chartqa": 256,
+      "textvqa": 64,
+      "vizwiz": 64
+    },
+    "prospective_sources": [],
+    "historical_sources": [
+      "vqa_v2",
+      "chartqa"
+    ],
+    "development_sources_used": [
+      "textvqa",
+      "vizwiz"
+    ],
+    "energy_center": 1.3889884948730469,
+    "energy_scale": 0.2553708570693052,
+    "endpoints": {
+      "image_logloss_A_minus_B": {
+        "intercept": 0.04293255459795924,
+        "log1p_margin": -0.017513556931079397,
+        "standardized_donor_energy": 0.008540832600415472,
+        "source_random_intercepts": {
+          "vqa_v2": -0.013174687062278891,
+          "chartqa": 0.007334163822858985,
+          "textvqa": 0.008136252482449563,
+          "vizwiz": -0.0022957292430296453
+        },
+        "residual_variance": 0.006313097329806031,
+        "source_variance": 0.00019963766652514257
+      },
+      "image_W4_strict_reversal_fraction": {
+        "intercept": 0.3278691714149572,
+        "log1p_margin": -0.1409754487550453,
+        "standardized_donor_energy": -0.018168668258625762,
+        "source_random_intercepts": {
+          "vqa_v2": -0.0,
+          "chartqa": 0.0,
+          "textvqa": 0.0,
+          "vizwiz": 0.0
+        },
+        "residual_variance": 0.03692939525783962,
+        "source_variance": 0.0
+      }
+    },
+    "inference": "descriptive estimates; four source-level energy observations; candidate count fixed"
+  }
+}

@@ -1,0 +1,711 @@
+{
+  "rows": [
+    {
+      "sample_id": "recipe_vqa_v2_qual1_000",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        30.75,
+        22.75,
+        20.5,
+        19.875
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        30.75,
+        22.75,
+        20.5,
+        19.875
+      ],
+      "gpu_score_wall_seconds": [
+        0.29815351124852896
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.38242593221366405,
+      "cpu_prepare_seconds": 0.07912320829927921,
+      "top_semantic": [
+        0
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_001",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        21.125,
+        20.5,
+        20.875,
+        33.25
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        21.125,
+        20.5,
+        20.875,
+        33.25
+      ],
+      "gpu_score_wall_seconds": [
+        0.11195649858564138
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.13828870095312595,
+      "cpu_prepare_seconds": 0.02298291865736246,
+      "top_semantic": [
+        3
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_002",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        22.25,
+        33.5,
+        22.125,
+        19.875
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        22.25,
+        33.5,
+        22.125,
+        19.875
+      ],
+      "gpu_score_wall_seconds": [
+        0.1104604946449399
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.14914946351200342,
+      "cpu_prepare_seconds": 0.03680464252829552,
+      "top_semantic": [
+        1
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_003",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        20.625,
+        20.375,
+        21.25,
+        32.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        20.625,
+        20.375,
+        21.25,
+        32.0
+      ],
+      "gpu_score_wall_seconds": [
+        0.1089102765545249
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.14574358984827995,
+      "cpu_prepare_seconds": 0.035139999352395535,
+      "top_semantic": [
+        3
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_004",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        22.75,
+        23.125,
+        33.0,
+        23.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        22.75,
+        23.125,
+        33.0,
+        23.0
+      ],
+      "gpu_score_wall_seconds": [
+        0.11087190639227629
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.1453434694558382,
+      "cpu_prepare_seconds": 0.03264077752828598,
+      "top_semantic": [
+        2
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_005",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        24.25,
+        34.25,
+        24.625,
+        22.75
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        24.25,
+        34.25,
+        24.625,
+        22.75
+      ],
+      "gpu_score_wall_seconds": [
+        0.11207721754908562
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.15103939175605774,
+      "cpu_prepare_seconds": 0.03714588191360235,
+      "top_semantic": [
+        1
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_006",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        21.625,
+        21.125,
+        21.375,
+        34.5
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        21.625,
+        21.125,
+        21.375,
+        34.5
+      ],
+      "gpu_score_wall_seconds": [
+        0.11310454737395048
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.1489465506747365,
+      "cpu_prepare_seconds": 0.03410557471215725,
+      "top_semantic": [
+        3
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_007",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        23.0,
+        23.875,
+        34.75,
+        24.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        23.0,
+        23.875,
+        34.75,
+        24.0
+      ],
+      "gpu_score_wall_seconds": [
+        0.11089946422725916
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.14461041148751974,
+      "cpu_prepare_seconds": 0.031885214149951935,
+      "top_semantic": [
+        2
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_008",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        21.375,
+        21.0,
+        21.375,
+        33.25
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        21.375,
+        21.0,
+        21.375,
+        33.25
+      ],
+      "gpu_score_wall_seconds": [
+        0.11479933001101017
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.1533289011567831,
+      "cpu_prepare_seconds": 0.036547524854540825,
+      "top_semantic": [
+        3
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_009",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        23.25,
+        34.0,
+        23.5,
+        21.875
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        23.25,
+        34.0,
+        23.5,
+        21.875
+      ],
+      "gpu_score_wall_seconds": [
+        0.1100543923676014
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.15381063893437386,
+      "cpu_prepare_seconds": 0.0419390220195055,
+      "top_semantic": [
+        1
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_010",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        24.375,
+        35.75,
+        24.5,
+        22.5
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        24.375,
+        35.75,
+        24.5,
+        22.5
+      ],
+      "gpu_score_wall_seconds": [
+        0.10886414535343647
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.14661504235118628,
+      "cpu_prepare_seconds": 0.03598640952259302,
+      "top_semantic": [
+        1
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_011",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        34.0,
+        26.625,
+        24.125,
+        24.375
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        34.0,
+        26.625,
+        24.125,
+        24.375
+      ],
+      "gpu_score_wall_seconds": [
+        0.11455384362488985
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.15078094508498907,
+      "cpu_prepare_seconds": 0.03452540747821331,
+      "top_semantic": [
+        0
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_012",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        20.625,
+        21.25,
+        31.375,
+        21.5
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        20.625,
+        21.25,
+        31.375,
+        21.5
+      ],
+      "gpu_score_wall_seconds": [
+        0.10908703878521919
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.1479881564155221,
+      "cpu_prepare_seconds": 0.037028299644589424,
+      "top_semantic": [
+        2
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_013",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        34.5,
+        32.0,
+        28.375,
+        30.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        34.5,
+        32.0,
+        28.375,
+        30.0
+      ],
+      "gpu_score_wall_seconds": [
+        0.10827453155070543
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.14383253455162048,
+      "cpu_prepare_seconds": 0.03382659051567316,
+      "top_semantic": [
+        0
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_014",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        36.5,
+        30.5,
+        29.0,
+        29.0
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        36.5,
+        30.5,
+        29.0,
+        29.0
+      ],
+      "gpu_score_wall_seconds": [
+        0.10851243603974581
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.1427326938137412,
+      "cpu_prepare_seconds": 0.032538507133722305,
+      "top_semantic": [
+        0
+      ],
+      "quantized_layers_called": 238
+    },
+    {
+      "sample_id": "recipe_vqa_v2_qual1_015",
+      "tokens": [
+        236776,
+        236799,
+        236780,
+        236796
+      ],
+      "printed_logits": [
+        21.0,
+        21.625,
+        30.875,
+        21.25
+      ],
+      "letter_map": {
+        "A": 0,
+        "B": 1,
+        "C": 2,
+        "D": 3
+      },
+      "semantic_logits": [
+        21.0,
+        21.625,
+        30.875,
+        21.25
+      ],
+      "gpu_score_wall_seconds": [
+        0.10889163613319397
+      ],
+      "pixel_tensor_shape": [
+        1,
+        3,
+        896,
+        896
+      ],
+      "view": "R",
+      "scored_repeats": 1,
+      "end_to_end_seconds": 0.1482885219156742,
+      "cpu_prepare_seconds": 0.03767191991209984,
+      "top_semantic": [
+        2
+      ],
+      "quantized_layers_called": 238
+    }
+  ],
+  "seconds": 2.0735695781186223,
+  "peak_gpu_allocated": 9267475456,
+  "median_prepare_and_score": 0.14813833916559815
+}

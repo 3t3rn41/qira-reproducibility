@@ -1,0 +1,453 @@
+{
+  "source": "QIRA_MARGIN_ANALYSIS.json",
+  "estimator": "Same eligible sources across energy tertiles at a margin, source means equally weighted. Two sources minimum.",
+  "model_data": {
+    "qwen8": [
+      {
+        "margin": 0.06,
+        "source_count": 1,
+        "sources": [
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 0.125,
+        "source_count": 1,
+        "sources": [
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 0.25,
+        "source_count": 3,
+        "sources": [
+          "ai2d",
+          "chartqa",
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          0.3800358096666077,
+          0.46940925859356275,
+          0.3682819692399522
+        ]
+      },
+      {
+        "margin": 0.375,
+        "source_count": 3,
+        "sources": [
+          "ai2d",
+          "chartqa",
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          0.3183052672917584,
+          0.463227773606732,
+          0.2676784702431751
+        ]
+      },
+      {
+        "margin": 0.5,
+        "source_count": 3,
+        "sources": [
+          "ai2d",
+          "chartqa",
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          0.2611665279125274,
+          0.4125138145703468,
+          0.2325106249435426
+        ]
+      },
+      {
+        "margin": 0.75,
+        "source_count": 3,
+        "sources": [
+          "ai2d",
+          "chartqa",
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          0.18747836271205642,
+          0.2842456393478515,
+          0.29465138314643124
+        ]
+      },
+      {
+        "margin": 1.0,
+        "source_count": 3,
+        "sources": [
+          "ai2d",
+          "chartqa",
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          0.1107680830341986,
+          0.2558910636987181,
+          0.27573198906897195
+        ]
+      },
+      {
+        "margin": 1.5,
+        "source_count": 3,
+        "sources": [
+          "ai2d",
+          "textvqa",
+          "vqa_v2"
+        ],
+        "probabilities_low_mid_high": [
+          0.02284045082211959,
+          0.12321271408839629,
+          0.2754721372364763
+        ]
+      },
+      {
+        "margin": 2.0,
+        "source_count": 4,
+        "sources": [
+          "ai2d",
+          "chartqa",
+          "textvqa",
+          "vqa_v2"
+        ],
+        "probabilities_low_mid_high": [
+          0.0,
+          0.054430714429229435,
+          0.18376610597345786
+        ]
+      },
+      {
+        "margin": 3.0,
+        "source_count": 2,
+        "sources": [
+          "ai2d",
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          0.0,
+          0.0,
+          0.07214469853522841
+        ]
+      },
+      {
+        "margin": 5.0,
+        "source_count": 1,
+        "sources": [
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 8.0,
+        "source_count": 2,
+        "sources": [
+          "textvqa",
+          "vizwiz"
+        ],
+        "probabilities_low_mid_high": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "phi": [
+      {
+        "margin": 0.06,
+        "source_count": 0,
+        "sources": [],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 0.125,
+        "source_count": 0,
+        "sources": [],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 0.25,
+        "source_count": 1,
+        "sources": [
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 0.375,
+        "source_count": 1,
+        "sources": [
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 0.5,
+        "source_count": 1,
+        "sources": [
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 0.75,
+        "source_count": 1,
+        "sources": [
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 1.0,
+        "source_count": 2,
+        "sources": [
+          "textvqa",
+          "vizwiz"
+        ],
+        "probabilities_low_mid_high": [
+          0.10357124935762503,
+          0.1744503692053041,
+          0.3663325590830444
+        ]
+      },
+      {
+        "margin": 1.5,
+        "source_count": 1,
+        "sources": [
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 2.0,
+        "source_count": 2,
+        "sources": [
+          "textvqa",
+          "vizwiz"
+        ],
+        "probabilities_low_mid_high": [
+          0.0,
+          0.03862778197462217,
+          0.2370937071773655
+        ]
+      },
+      {
+        "margin": 3.0,
+        "source_count": 3,
+        "sources": [
+          "textvqa",
+          "vizwiz",
+          "vqa_v2"
+        ],
+        "probabilities_low_mid_high": [
+          0.0,
+          0.0,
+          0.08570439627970448
+        ]
+      },
+      {
+        "margin": 5.0,
+        "source_count": 3,
+        "sources": [
+          "textvqa",
+          "vizwiz",
+          "vqa_v2"
+        ],
+        "probabilities_low_mid_high": [
+          0.0,
+          0.0,
+          0.022594489764147286
+        ]
+      },
+      {
+        "margin": 8.0,
+        "source_count": 3,
+        "sources": [
+          "textvqa",
+          "vizwiz",
+          "vqa_v2"
+        ],
+        "probabilities_low_mid_high": [
+          0.0,
+          0.0,
+          0.0037518955027619864
+        ]
+      }
+    ],
+    "gemma4b": [
+      {
+        "margin": 0.06,
+        "source_count": 0,
+        "sources": [],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 0.125,
+        "source_count": 0,
+        "sources": [],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 0.25,
+        "source_count": 0,
+        "sources": [],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 0.375,
+        "source_count": 0,
+        "sources": [],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 0.5,
+        "source_count": 1,
+        "sources": [
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 0.75,
+        "source_count": 0,
+        "sources": [],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 1.0,
+        "source_count": 0,
+        "sources": [],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 1.5,
+        "source_count": 1,
+        "sources": [
+          "textvqa"
+        ],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 2.0,
+        "source_count": 3,
+        "sources": [
+          "textvqa",
+          "vqa_v2",
+          "vizwiz"
+        ],
+        "probabilities_low_mid_high": [
+          0.05368449070463215,
+          0.1519766546312897,
+          0.4230442392174303
+        ]
+      },
+      {
+        "margin": 3.0,
+        "source_count": 2,
+        "sources": [
+          "chartqa",
+          "vqa_v2"
+        ],
+        "probabilities_low_mid_high": [
+          0.03175462528519441,
+          0.13871043074946732,
+          0.24163244303622233
+        ]
+      },
+      {
+        "margin": 5.0,
+        "source_count": 0,
+        "sources": [],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "margin": 8.0,
+        "source_count": 0,
+        "sources": [],
+        "probabilities_low_mid_high": [
+          null,
+          null,
+          null
+        ]
+      }
+    ]
+  },
+  "status": "HISTORICAL_DESCRIPTIVE"
+}

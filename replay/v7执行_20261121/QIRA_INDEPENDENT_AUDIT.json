@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "historical_matrix": {
+    "matrix_rows": 300,
+    "matrix_versions": [
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v5.1",
+      "v5.2",
+      "v5.3",
+      "v5.4",
+      "v5.5",
+      "v6",
+      "v6.1",
+      "v6.2",
+      "v6.3",
+      "v6.4",
+      "v6.5",
+      "v6.6",
+      "v6.7",
+      "v6.8",
+      "v6.9"
+    ],
+    "score_cohorts": 102,
+    "stage_counts": {
+      "HISTORICAL_FORMAL": 223,
+      "HISTORICAL_FORMAL_RK_INTERVENTION": 12,
+      "HISTORICAL_FORMAL_FULL_CANDIDATES": 6,
+      "HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE": 28,
+      "HISTORICAL_FORMAL_BRIDGE": 12,
+      "HISTORICAL_FORMAL_PREDICTION": 6,
+      "DEVELOPMENT": 7,
+      "HISTORICAL_DEVELOPMENT": 1,
+      "HISTORICAL_POWER_AND_LOOKUP": 2,
+      "HISTORICAL_PILOT": 1,
+      "HISTORICAL_ENGINEERING": 1,
+      "HISTORICAL_DEVELOPMENT_AND_REPLAY": 1
+    },
+    "v51_full_candidate_images": 1659
+  },
+  "scalar_pair_replay": {
+    "arm_cohorts": 192,
+    "score_pairs_by_cohort_arm_images": 138552,
+    "candidate_pair_coordinates": 723210,
+    "discrepancies": 0
+  },
+  "historical_native_recipe_max_t": {
+    "point": [
+      0.05455895011735573,
+      0.029454570801333377,
+      -0.025104379316022343
+    ],
+    "max_t": 2.856093611142589,
+    "intervals_98_75": [
+      [
+        0.03674549797989362,
+        0.07237240225481784
+      ],
+      [
+        0.010294877846717655,
+        0.0486142637559491
+      ],
+      [
+        -0.04102018819208994,
+        -0.009188570439954746
+      ]
+    ],
+    "common_stable_effective_counts": [
+      207,
+      209,
+      224,
+      211
+    ]
+  },
+  "historical_v68_prediction_loss_order_and_lookup": "PASS",
+  "v69_H3_evidence_stages": "HISTORICAL_EXPLORATORY_OR_DEVELOPMENT",
+  "strong_vote_image_ledgers_and_historical_CI": "PASS",
+  "v55_v63_v67_v68_lookup_exactness_and_new_offline_cases": "PASS",
+  "v54_real_masked_full_candidate_lookup_replay": "PASS",
+  "v63_released_vote_tickets_and_coverage_by_reversal": "PASS",
+  "controlled_gaussian_structure_and_v66_replay": "PASS",
+  "H3_independent_development_power_gate": "HOLD_POWER",
+  "formula_checks": [
+    "signed strict tail, mass at equality",
+    "centered projection covariance and pair variance",
+    "energy radius excludes strict flips",
+    "vote turnover decomposition",
+    "all-key lookup witness equivalence"
+  ],
+  "new_v7_score_rows": 0,
+  "new_v7_reference_service_reads": 0
+}

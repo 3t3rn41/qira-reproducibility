@@ -1,0 +1,31 @@
+{
+  "stage": "engineering",
+  "arm": "BF16",
+  "path": "packed",
+  "sources": {
+    "vqa_v2": {
+      "exact": 4,
+      "archival_rows": 4,
+      "rows": 32
+    },
+    "vizwiz": {
+      "exact": 4,
+      "archival_rows": 4,
+      "rows": 32
+    },
+    "textvqa": {
+      "exact": 4,
+      "archival_rows": 4,
+      "rows": 32
+    },
+    "chartqa": {
+      "exact": 4,
+      "archival_rows": 4,
+      "rows": 32
+    }
+  },
+  "seconds": 16.383521699346602,
+  "peak_gpu_bytes": 17745709568,
+  "score_batch": 1,
+  "forwards": 132
+}

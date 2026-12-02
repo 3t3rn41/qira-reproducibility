@@ -1,0 +1,16 @@
+{
+  "status": "READY",
+  "repo": "Qwen/Qwen3-VL-8B-Instruct",
+  "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "path": "/dev/shm/qira_v6_checkpoints/qwen8",
+  "files": {
+    "model-00001-of-00004.safetensors": 4902275944,
+    "model-00002-of-00004.safetensors": 4915962496,
+    "model-00003-of-00004.safetensors": 4999831048,
+    "model-00004-of-00004.safetensors": 2716270024
+  },
+  "model_type": "qwen3_vl",
+  "architectures": [
+    "Qwen3VLForConditionalGeneration"
+  ]
+}

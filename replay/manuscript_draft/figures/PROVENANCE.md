@@ -1,0 +1,27 @@
+# Manuscript figure provenance
+
+Run `python manuscript_draft/figures/make_figures.py` from the QIRA project root. The script regenerates the four single-page vector PDFs and `figure_data.json`. Archived inputs are read in place. Each PDF is 168 mm wide to fit the manuscript template. The verified exports use embedded Arial fonts. Color works alongside text labels, marker shapes, or both. The figures are review-draft artwork. [Elsevier artwork formats](https://www.elsevier.com/about/policies-and-standards/author/artwork-and-media-instructions/artwork-formats-checklist)
+
+## Figure 1. Shortlists and rank reversals
+
+- Panel a shows two Qwen3-VL-8B TextVQA items, `textvqa_common_formal_reserve_00444` and `textvqa_common_formal_reserve_00585`. Its question text and option spellings come from `rosters/textvqa_common_formal_reserve.json` inside `v6.2执行_20261121/V62_ENGINEERING_EVIDENCE_20261121.tar.gz`. Question capitalization and line breaks are adjusted for display. Content-aligned scores come from the three Qwen score archives and the retained answers from `custody/H2_RELEASED_VOTE_LEDGER.json`, all inside `v6.3执行_20261121/V63_EVIDENCE_20261121.tar.gz`. The script recomputes each strict top-two order and checks each vote against the archived tie-order ledger. The two examples illustrate recovery and removal.
+- Panel b displays per-source and equal-source strict reversal contrasts on images with a shared unique first answer. Each horizontal segment terminates at the point estimate and the original one-sided confidence bound. The bound level is 98.75% for Qwen and the independent Gemma VizWiz cohort, and 99.375% for Phi and the Gemma three-source cohort. Sources are `v6.3执行_20261121/FORMAL_RESULT.json` (R1), `v6.4执行_20261121/结果归档/PRIMARY_RESULT.json` (Phi, model index 1), `v6.5执行_20261121/V65_E1_RESULT.json`, and `v6.7执行_20261121/V67_E1_RESULT.json`. The square marks the independent VizWiz sample.
+
+## Figure 2. Margin, energy, and four-bit recipes
+
+- Panel a displays archived descriptive estimates from `v7执行_20261121/QIRA_MARGIN_CURVE_DATA.json`. The local estimator in `qira_analysis.py` applies a triangular kernel of bandwidth 0.17 on `log(1 + abs(BF16 margin))` to image-balanced pair weights. It includes BF16-nontied non-reference pairs across the top-agreement strata. Source-by-model energy tertiles use measured RTN-W4 errors. An individual tertile requires an effective kernel weight of at least 5. At every displayed margin, the three tertiles average the same two or more qualifying sources, each with equal weight. Source membership can change across margins. Marks are intentionally unconnected. The data JSON records source membership and unsupported values at every grid point.
+- Panel b shows the three native four-bit recipe contrasts for Qwen3-VL-8B on the four-source v6.4 E2 cohort. Horizontal segments are simultaneous 98.75% max-t intervals, and the vertical line marks zero difference. The source is `v6.4执行_20261121/结果归档/PRIMARY_RESULT.json` (E2).
+
+## Figure 3. Crossed option presentation and directional contrasts
+
+- Panel a illustrates one legal layout assignment with B as the alternate label and row 2 as the interior position. The study alternated D with an assigned label from A to C and exchanged the focal pair across the assigned interior row and the last row. The four conditions hold the other candidates fixed. See `v3执行_20261119/qira_v3_layouts.py` and `v6.1执行_20261120/qira_v61_lock.py`.
+- Panel b uses the equal-source InternVL2.5-8B minus Qwen3-VL-8B contrast of the W4-minus-W8 change in the label D effect on focal win score. The estimate and its one-sided 97.5% lower bound are from `v6.1执行_20261120/结果归档/B_RESULT.json` (`components.pooled.J`, 1,024 images each from Visual7W and VQA v2). Hollow symbols are three historical diagnostic point estimates from §10.5 of `QIRA_v1-v7实验结果与已有贡献报告.md`. The isotropic contrast uses measured per-layout energy. Mixed and matched donor estimates use the same 256 independent donor images per source under the two layout selections.
+
+## Figure 4. Held-out votes entering and leaving the top two
+
+- Panel a compares ordinary held-out vote turnover attributable to swaps between non-reference runner-ups, expressed per 1,000 evaluation votes. The source files are `v6.1执行_20261120/结果归档/A_RESULT.json` (`components.pooled.P`, 97.5% one-sided bound) and `v6.3执行_20261121/FORMAL_RESULT.json` (`branches.H2`, pure endpoint, 98.75% one-sided bound).
+- Panel b averages two models and three sources equally over the strong-support `W4_minus_W8_by_model` values in `v7执行_20261121/QIRA_HUMAN_COVERAGE.json`, then multiplies by 1,000. It displays 95% descriptive percentile intervals from §10.4 of `QIRA_v1-v7实验结果与已有贡献报告.md` (9,999 source-stratified image resamples, models paired, seed 2026112175). The right-pointing triangle is the original 98.75% one-sided lower bound for total turnover from `v6.4执行_20261121/结果归档/PRIMARY_RESULT.json` (E4). Net coverage equals recovered minus removed. Total turnover equals recovered plus removed. The 768 distinct images contribute 3,840 base votes, averaged over the prescribed splits and tie priorities.
+
+## Plotting software
+
+Matplotlib 3.11.2 generated the artwork. Figure design and visual QA followed the scientific-visualization procedure from Timothy Kassis, Vinayak Agarwal, Yuhuan He, Darshil Patel, and Aubrey M. Brueckner, *Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents* (2026). [Bibliographic record](https://doi.org/10.48550/arXiv.2609.00065)

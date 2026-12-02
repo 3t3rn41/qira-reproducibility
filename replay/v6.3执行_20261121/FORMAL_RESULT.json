@@ -1,0 +1,411 @@
+{
+  "status": "COMPLETE_SELECTED_FORMAL",
+  "bootstrap_draws": 10000,
+  "alpha": 0.0125,
+  "branches": {
+    "H2": {
+      "status": "PASS",
+      "n": 1024,
+      "models": [
+        "qwen8",
+        "phi"
+      ],
+      "effect": [
+        0.021289062500000008,
+        0.006201171874999998
+      ],
+      "lower": [
+        0.015283203125000012,
+        0.0029296874999999965
+      ],
+      "model_deltas": [
+        [
+          0.01923828125,
+          0.006152343750000001
+        ],
+        [
+          0.02333984375,
+          0.006250000000000001
+        ]
+      ],
+      "pure_lower_exceeds_0_5pp": false,
+      "coverage": {
+        "stable": [
+          0.9140625,
+          0.86328125
+        ],
+        "reference": [
+          0.6396484375,
+          0.6259765625
+        ],
+        "stable_loss": [
+          [
+            0.008300781250000002,
+            0.0011718750000000002
+          ],
+          [
+            0.009472656250000001,
+            0.0005859375
+          ]
+        ],
+        "stable_gain": [
+          [
+            0.012695312499999998,
+            0.0005859375000000001
+          ],
+          [
+            0.0158203125,
+            0.0013671875
+          ]
+        ],
+        "pure_loss": [
+          [
+            0.0027343750000000003,
+            0.00048828125
+          ],
+          [
+            0.0024414062500000004,
+            9.765625e-05
+          ]
+        ],
+        "pure_gain": [
+          [
+            0.004296875000000001,
+            0.000390625
+          ],
+          [
+            0.0040039062500000005,
+            9.765625e-05
+          ]
+        ],
+        "loss": [
+          [
+            0.01298828125,
+            0.0017578125000000003
+          ],
+          [
+            0.013281249999999996,
+            0.00126953125
+          ]
+        ],
+        "gain": [
+          [
+            0.015039062499999997,
+            0.00078125
+          ],
+          [
+            0.01845703124999999,
+            0.0015625
+          ]
+        ],
+        "coverage": [
+          [
+            0.7187499999999993,
+            0.7208007812499989,
+            0.7177734374999992
+          ],
+          [
+            0.7125976562499993,
+            0.7177734374999991,
+            0.7128906249999993
+          ]
+        ],
+        "delta_s": [
+          0.01923828125,
+          0.02333984375
+        ],
+        "delta_p": [
+          0.006152343750000001,
+          0.006250000000000001
+        ],
+        "outside": 0.2009765625,
+        "legacy": [
+          -0.0005859374999999999,
+          -0.001171875
+        ]
+      },
+      "net_loss": [
+        [
+          -0.00205078125,
+          0.0009765625
+        ],
+        [
+          -0.0051757812500000016,
+          -0.00029296875000000004
+        ]
+      ],
+      "seed": 633001
+    },
+    "R1": {
+      "status": "PASS",
+      "n": 1280,
+      "effect": 0.10608749130976505,
+      "lower": 0.0933705243385134,
+      "upper_symmetric_tail": 0.11841291418632545,
+      "partial_conjunction_p": 0.00019998000199980003,
+      "enough_stable_images": true,
+      "sources": {
+        "vqa_v2": {
+          "n": 256,
+          "stable": 231,
+          "n_valid": 231,
+          "effect": 0.08080808080808081,
+          "lower": 0.05542066625993257,
+          "component_p": 9.999000099990002e-05,
+          "strata": {
+            "vqa_v2": {
+              "images": 256,
+              "eligible": 231,
+              "effect": 0.08080808080808081
+            },
+            "official_holdout": {
+              "images": 256,
+              "eligible": 231,
+              "effect": 0.08080808080808081
+            },
+            "project_train_holdout": {
+              "images": 0,
+              "eligible": 0,
+              "effect": null
+            },
+            "first_reference": {
+              "images": 145,
+              "eligible": 141,
+              "effect": 0.1016548463356974
+            },
+            "first_nonreference": {
+              "images": 111,
+              "eligible": 90,
+              "effect": 0.04814814814814815
+            }
+          },
+          "stable_contribution_all_images": 0.07291666666666666,
+          "pair_weighted_effect": 0.08052708638360176,
+          "old_ties": 10,
+          "new_ties": [
+            10,
+            7
+          ],
+          "top1_reference": [
+            0.572265625,
+            0.615234375,
+            0.5703125
+          ],
+          "top2_reference": [
+            0.88671875,
+            0.892578125,
+            0.884765625
+          ]
+        },
+        "vizwiz": {
+          "n": 256,
+          "stable": 221,
+          "n_valid": 221,
+          "effect": 0.07088989441930617,
+          "lower": 0.04802922516618121,
+          "component_p": 9.999000099990002e-05,
+          "strata": {
+            "vizwiz": {
+              "images": 256,
+              "eligible": 221,
+              "effect": 0.07088989441930617
+            },
+            "official_holdout": {
+              "images": 256,
+              "eligible": 221,
+              "effect": 0.07088989441930617
+            },
+            "project_train_holdout": {
+              "images": 0,
+              "eligible": 0,
+              "effect": null
+            },
+            "first_reference": {
+              "images": 104,
+              "eligible": 88,
+              "effect": 0.1212121212121212
+            },
+            "first_nonreference": {
+              "images": 152,
+              "eligible": 133,
+              "effect": 0.03759398496240601
+            }
+          },
+          "stable_contribution_all_images": 0.061197916666666664,
+          "pair_weighted_effect": 0.07186544342507645,
+          "old_ties": 10,
+          "new_ties": [
+            5,
+            3
+          ],
+          "top1_reference": [
+            0.408203125,
+            0.369140625,
+            0.41015625
+          ],
+          "top2_reference": [
+            0.7421875,
+            0.728515625,
+            0.744140625
+          ]
+        },
+        "textvqa": {
+          "n": 256,
+          "stable": 245,
+          "n_valid": 245,
+          "effect": 0.10884353741496598,
+          "lower": 0.0820595444655692,
+          "component_p": 9.999000099990002e-05,
+          "strata": {
+            "textvqa": {
+              "images": 256,
+              "eligible": 245,
+              "effect": 0.10884353741496598
+            },
+            "official_holdout": {
+              "images": 256,
+              "eligible": 245,
+              "effect": 0.10884353741496598
+            },
+            "project_train_holdout": {
+              "images": 0,
+              "eligible": 0,
+              "effect": null
+            },
+            "first_reference": {
+              "images": 177,
+              "eligible": 170,
+              "effect": 0.12352941176470589
+            },
+            "first_nonreference": {
+              "images": 79,
+              "eligible": 75,
+              "effect": 0.07555555555555554
+            }
+          },
+          "stable_contribution_all_images": 0.10416666666666666,
+          "pair_weighted_effect": 0.10758620689655173,
+          "old_ties": 10,
+          "new_ties": [
+            7,
+            10
+          ],
+          "top1_reference": [
+            0.689453125,
+            0.677734375,
+            0.689453125
+          ],
+          "top2_reference": [
+            0.921875,
+            0.9375,
+            0.919921875
+          ]
+        },
+        "ai2d": {
+          "n": 256,
+          "stable": 207,
+          "n_valid": 207,
+          "effect": 0.09500805152979065,
+          "lower": 0.06784714405203812,
+          "component_p": 9.999000099990002e-05,
+          "strata": {
+            "ai2d": {
+              "images": 256,
+              "eligible": 207,
+              "effect": 0.09500805152979065
+            },
+            "official_holdout": {
+              "images": 85,
+              "eligible": 66,
+              "effect": 0.07828282828282827
+            },
+            "project_train_holdout": {
+              "images": 171,
+              "eligible": 141,
+              "effect": 0.1028368794326241
+            },
+            "first_reference": {
+              "images": 155,
+              "eligible": 140,
+              "effect": 0.11666666666666665
+            },
+            "first_nonreference": {
+              "images": 101,
+              "eligible": 67,
+              "effect": 0.04975124378109453
+            }
+          },
+          "stable_contribution_all_images": 0.07682291666666666,
+          "pair_weighted_effect": 0.09286898839137644,
+          "old_ties": 22,
+          "new_ties": [
+            15,
+            19
+          ],
+          "top1_reference": [
+            0.6015625,
+            0.599609375,
+            0.6015625
+          ],
+          "top2_reference": [
+            0.724609375,
+            0.716796875,
+            0.71875
+          ]
+        },
+        "chartqa": {
+          "n": 256,
+          "stable": 223,
+          "n_valid": 223,
+          "effect": 0.1748878923766816,
+          "lower": 0.13644132019831703,
+          "component_p": 9.999000099990002e-05,
+          "strata": {
+            "chartqa": {
+              "images": 256,
+              "eligible": 223,
+              "effect": 0.1748878923766816
+            },
+            "official_holdout": {
+              "images": 256,
+              "eligible": 223,
+              "effect": 0.1748878923766816
+            },
+            "project_train_holdout": {
+              "images": 0,
+              "eligible": 0,
+              "effect": null
+            },
+            "first_reference": {
+              "images": 217,
+              "eligible": 200,
+              "effect": 0.19
+            },
+            "first_nonreference": {
+              "images": 39,
+              "eligible": 23,
+              "effect": 0.043478260869565216
+            }
+          },
+          "stable_contribution_all_images": 0.15234375,
+          "pair_weighted_effect": 0.1723076923076923,
+          "old_ties": 21,
+          "new_ties": [
+            23,
+            13
+          ],
+          "top1_reference": [
+            0.849609375,
+            0.83984375,
+            0.853515625
+          ],
+          "top2_reference": [
+            0.943359375,
+            0.93359375,
+            0.947265625
+          ]
+        }
+      }
+    }
+  }
+}

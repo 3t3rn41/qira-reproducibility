@@ -1,0 +1,23 @@
+{
+  "stage": "target",
+  "arm": "GPTQ8",
+  "path": "dense",
+  "sources": {
+    "vqa_v2": {
+      "rows": 256
+    },
+    "vizwiz": {
+      "rows": 256
+    },
+    "textvqa": {
+      "rows": 256
+    },
+    "chartqa": {
+      "rows": 256
+    }
+  },
+  "seconds": 93.16502425353974,
+  "peak_gpu_bytes": 18545654784,
+  "score_batch": 1,
+  "forwards": 1024
+}

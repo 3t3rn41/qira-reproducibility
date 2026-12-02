@@ -1,0 +1,46 @@
+{
+  "GPTQ": {
+    "images": 256,
+    "shared_unique_top": 230,
+    "valid_images": 228,
+    "comparable_pairs": 509,
+    "excluded_bf16_ties": 9,
+    "quantized_ties": [
+      7,
+      3
+    ],
+    "strict_inversions": [
+      17,
+      1
+    ],
+    "w4": 0.03362573099415204,
+    "w8": 0.0014619883040935672,
+    "difference": 0.03216374269005848,
+    "interval": [
+      0.01449196938327373,
+      0.054093567251461985
+    ]
+  },
+  "AWQ": {
+    "images": 256,
+    "shared_unique_top": 235,
+    "valid_images": 233,
+    "comparable_pairs": 514,
+    "excluded_bf16_ties": 9,
+    "quantized_ties": [
+      6,
+      2
+    ],
+    "strict_inversions": [
+      30,
+      3
+    ],
+    "w4": 0.058655221745350504,
+    "w8": 0.007153075822603719,
+    "difference": 0.051502145922746774,
+    "interval": [
+      0.028260716040284944,
+      0.07709319232569627
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "status": "ALL_FIVE_PASS",
+  "arms": {
+    "BF16": "PASS",
+    "GPTQ4": "PASS",
+    "GPTQ8": "PASS",
+    "AWQ4": "PASS",
+    "AWQ8": "PASS"
+  },
+  "target_forwards_authorized": 1280,
+  "control_min_correct": 15,
+  "target_keys_opened": 0,
+  "engineering_endpoints_diagnostic_only": {
+    "GPTQ": {
+      "images": 32,
+      "shared_unique_top": 25,
+      "valid_images": 25,
+      "comparable_pairs": 52,
+      "excluded_bf16_ties": 3,
+      "quantized_ties": [
+        0,
+        0
+      ],
+      "strict_inversions": [
+        6,
+        0
+      ],
+      "strict_inversion_rate": [
+        0.07999999999999999,
+        0.0
+      ]
+    },
+    "AWQ": {
+      "images": 32,
+      "shared_unique_top": 24,
+      "valid_images": 24,
+      "comparable_pairs": 49,
+      "excluded_bf16_ties": 3,
+      "quantized_ties": [
+        2,
+        2
+      ],
+      "strict_inversions": [
+        8,
+        1
+      ],
+      "strict_inversion_rate": [
+        0.13194444444444445,
+        0.041666666666666664
+      ]
+    }
+  },
+  "predicted_seconds_per_arm": {
+    "BF16": 33.42127256002277,
+    "GPTQ4": 37.41342038754374,
+    "GPTQ8": 33.57504880335182,
+    "AWQ4": 38.641943409107625,
+    "AWQ8": 37.74378955923021
+  },
+  "predicted_target_total_seconds": 180.79547471925616
+}

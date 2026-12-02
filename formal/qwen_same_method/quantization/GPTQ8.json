@@ -1,0 +1,5843 @@
+{
+  "arm": "GPTQ8",
+  "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "calibration_ids": [
+    "vqa_v2_common_calibration_00000",
+    "vqa_v2_common_calibration_00001",
+    "vqa_v2_common_calibration_00002",
+    "vqa_v2_common_calibration_00003",
+    "vqa_v2_common_calibration_00004",
+    "vqa_v2_common_calibration_00005",
+    "vqa_v2_common_calibration_00006",
+    "vqa_v2_common_calibration_00007",
+    "vqa_v2_common_calibration_00008",
+    "vqa_v2_common_calibration_00009",
+    "vqa_v2_common_calibration_00010",
+    "vqa_v2_common_calibration_00011",
+    "vqa_v2_common_calibration_00012",
+    "vqa_v2_common_calibration_00013",
+    "vqa_v2_common_calibration_00014",
+    "vqa_v2_common_calibration_00015",
+    "vqa_v2_common_calibration_00016",
+    "vqa_v2_common_calibration_00017",
+    "vqa_v2_common_calibration_00018",
+    "vqa_v2_common_calibration_00019",
+    "vqa_v2_common_calibration_00020",
+    "vqa_v2_common_calibration_00021",
+    "vqa_v2_common_calibration_00022",
+    "vqa_v2_common_calibration_00023",
+    "vqa_v2_common_calibration_00024",
+    "vqa_v2_common_calibration_00025",
+    "vqa_v2_common_calibration_00026",
+    "vqa_v2_common_calibration_00027",
+    "vqa_v2_common_calibration_00028",
+    "vqa_v2_common_calibration_00029",
+    "vqa_v2_common_calibration_00030",
+    "vqa_v2_common_calibration_00031",
+    "vqa_v2_common_calibration_00032",
+    "vqa_v2_common_calibration_00033",
+    "vqa_v2_common_calibration_00034",
+    "vqa_v2_common_calibration_00035",
+    "vqa_v2_common_calibration_00036",
+    "vqa_v2_common_calibration_00037",
+    "vqa_v2_common_calibration_00038",
+    "vqa_v2_common_calibration_00039",
+    "vizwiz_common_calibration_00000",
+    "vizwiz_common_calibration_00001",
+    "vizwiz_common_calibration_00002",
+    "vizwiz_common_calibration_00003",
+    "vizwiz_common_calibration_00004",
+    "vizwiz_common_calibration_00005",
+    "vizwiz_common_calibration_00006",
+    "vizwiz_common_calibration_00007",
+    "vizwiz_common_calibration_00008",
+    "vizwiz_common_calibration_00009",
+    "vizwiz_common_calibration_00010",
+    "vizwiz_common_calibration_00011",
+    "vizwiz_common_calibration_00012",
+    "vizwiz_common_calibration_00013",
+    "vizwiz_common_calibration_00014",
+    "vizwiz_common_calibration_00015",
+    "vizwiz_common_calibration_00016",
+    "vizwiz_common_calibration_00017",
+    "vizwiz_common_calibration_00018",
+    "vizwiz_common_calibration_00019",
+    "vizwiz_common_calibration_00020",
+    "vizwiz_common_calibration_00021",
+    "vizwiz_common_calibration_00022",
+    "vizwiz_common_calibration_00023",
+    "vizwiz_common_calibration_00024",
+    "vizwiz_common_calibration_00025",
+    "vizwiz_common_calibration_00026",
+    "vizwiz_common_calibration_00027",
+    "vizwiz_common_calibration_00028",
+    "vizwiz_common_calibration_00029",
+    "vizwiz_common_calibration_00030",
+    "vizwiz_common_calibration_00031",
+    "vizwiz_common_calibration_00032",
+    "vizwiz_common_calibration_00033",
+    "vizwiz_common_calibration_00034",
+    "vizwiz_common_calibration_00035",
+    "vizwiz_common_calibration_00036",
+    "vizwiz_common_calibration_00037",
+    "vizwiz_common_calibration_00038",
+    "vizwiz_common_calibration_00039",
+    "ai2d_common_calibration_00000",
+    "ai2d_common_calibration_00001",
+    "ai2d_common_calibration_00002",
+    "ai2d_common_calibration_00003",
+    "ai2d_common_calibration_00004",
+    "ai2d_common_calibration_00005",
+    "ai2d_common_calibration_00006",
+    "ai2d_common_calibration_00007",
+    "ai2d_common_calibration_00008",
+    "ai2d_common_calibration_00009",
+    "ai2d_common_calibration_00010",
+    "ai2d_common_calibration_00011",
+    "ai2d_common_calibration_00012",
+    "ai2d_common_calibration_00013",
+    "ai2d_common_calibration_00014",
+    "ai2d_common_calibration_00015",
+    "ai2d_common_calibration_00016",
+    "ai2d_common_calibration_00017",
+    "ai2d_common_calibration_00018",
+    "ai2d_common_calibration_00019",
+    "ai2d_common_calibration_00020",
+    "ai2d_common_calibration_00021",
+    "ai2d_common_calibration_00022",
+    "ai2d_common_calibration_00023",
+    "ai2d_common_calibration_00024",
+    "ai2d_common_calibration_00025",
+    "ai2d_common_calibration_00026",
+    "ai2d_common_calibration_00027",
+    "ai2d_common_calibration_00028",
+    "ai2d_common_calibration_00029",
+    "ai2d_common_calibration_00030",
+    "ai2d_common_calibration_00031",
+    "ai2d_common_calibration_00032",
+    "ai2d_common_calibration_00033",
+    "ai2d_common_calibration_00034",
+    "ai2d_common_calibration_00035",
+    "ai2d_common_calibration_00036",
+    "ai2d_common_calibration_00037",
+    "ai2d_common_calibration_00038",
+    "ai2d_common_calibration_00039",
+    "chartqa_common_calibration_00000",
+    "chartqa_common_calibration_00001",
+    "chartqa_common_calibration_00002",
+    "chartqa_common_calibration_00003",
+    "chartqa_common_calibration_00004",
+    "chartqa_common_calibration_00005",
+    "chartqa_common_calibration_00006",
+    "chartqa_common_calibration_00007",
+    "chartqa_common_calibration_00008",
+    "chartqa_common_calibration_00009",
+    "chartqa_common_calibration_00010",
+    "chartqa_common_calibration_00011",
+    "chartqa_common_calibration_00012",
+    "chartqa_common_calibration_00013",
+    "chartqa_common_calibration_00014",
+    "chartqa_common_calibration_00015",
+    "chartqa_common_calibration_00016",
+    "chartqa_common_calibration_00017",
+    "chartqa_common_calibration_00018",
+    "chartqa_common_calibration_00019",
+    "chartqa_common_calibration_00020",
+    "chartqa_common_calibration_00021",
+    "chartqa_common_calibration_00022",
+    "chartqa_common_calibration_00023",
+    "chartqa_common_calibration_00024",
+    "chartqa_common_calibration_00025",
+    "chartqa_common_calibration_00026",
+    "chartqa_common_calibration_00027",
+    "chartqa_common_calibration_00028",
+    "chartqa_common_calibration_00029",
+    "chartqa_common_calibration_00030",
+    "chartqa_common_calibration_00031",
+    "chartqa_common_calibration_00032",
+    "chartqa_common_calibration_00033",
+    "chartqa_common_calibration_00034",
+    "chartqa_common_calibration_00035",
+    "chartqa_common_calibration_00036",
+    "chartqa_common_calibration_00037",
+    "chartqa_common_calibration_00038",
+    "chartqa_common_calibration_00039"
+  ],
+  "status": "PASS",
+  "layers": {
+    "model.language_model.layers.0.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        8.684535714564845e-05,
+        0.003998320084065199
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 2.3713571408734424e-06,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.0.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001082542585209012,
+        0.004552019760012627
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 2.3713571408734424e-06,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.0.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002037737867794931,
+        0.0012912824749946594
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 2.3713571408734424e-06,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.0.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001774072297848761,
+        0.005565642844885588
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 4.414381692185998e-06,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.0.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002895859070122242,
+        0.0043931202962994576
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.00027482109726406634,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.0.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002686234947759658,
+        0.003029864514246583
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.00027482109726406634,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.0.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00021399806428235024,
+        0.00666677625849843
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.00010490357817616314,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.1.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00021007590112276375,
+        0.0031983277294784784
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 1.912672996695619e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.1.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00019228467135690153,
+        0.002230035373941064
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 1.912672996695619e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.1.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002730090927798301,
+        0.0015910293441265821
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 1.912672996695619e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.1.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00020752324780914932,
+        0.003998864442110062
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 2.0768244212376885e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.1.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        1.0060621207230724e-05,
+        0.002969123423099518
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.01096239872276783,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.1.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        2.7794125344371423e-05,
+        0.00364526454359293
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.01096239872276783,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.1.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00011996031389571726,
+        0.00805825274437666
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 4.726678162114695e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.2.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001927690755110234,
+        0.003782611107453704
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 3.016871414729394e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.2.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018956769781652838,
+        0.004704303108155727
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 3.016871414729394e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.2.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00033264185185544193,
+        0.0015780949033796787
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 3.016871414729394e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.2.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018800192628987134,
+        0.003675625193864107
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 1.3814563317282591e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.2.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        4.322626864450285e-06,
+        0.005905414931476116
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.031541116535663605,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.2.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        1.3113081877236255e-05,
+        0.005906466394662857
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.031541116535663605,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.2.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002161960583180189,
+        0.008675076998770237
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 2.478842179698404e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.3.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00019116367911919951,
+        0.0038750492967665195
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 5.144192618899979e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.3.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018788795568980277,
+        0.003552715526893735
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 5.144192618899979e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.3.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00027682085055857897,
+        0.001700510736554861
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 5.144192618899979e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.3.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018707865092437714,
+        0.0037351627834141254
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 2.8490674594650045e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.3.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        6.048408067726996e-06,
+        0.003967765718698502
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.01609026826918125,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.3.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        2.4274177121696994e-05,
+        0.003552242647856474
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.01609026826918125,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.3.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016514133312739432,
+        0.006497934460639954
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 5.064293509349227e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.4.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001832944544730708,
+        0.003230093512684107
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 7.848419045330957e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.4.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00023266373318620026,
+        0.005011586006730795
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 7.848419045330957e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.4.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00028303544968366623,
+        0.0014702473999932408
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 7.848419045330957e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.4.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018376283696852624,
+        0.0047369240783154964
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 3.0196248189895414e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.4.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        3.410485805943608e-05,
+        0.0031881053000688553
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0074719092808663845,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.4.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        4.320579319028184e-05,
+        0.0033062889706343412
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0074719092808663845,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.4.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001877096074167639,
+        0.009530491195619106
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 9.890354704111814e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.5.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001759206788847223,
+        0.003968128934502602
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 8.125454041874036e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.5.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00015203574730549008,
+        0.003274008631706238
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 8.125454041874036e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.5.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001569570740684867,
+        0.0016750105423852801
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 8.125454041874036e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.5.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00017050262249540538,
+        0.004551999736577272
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 4.3682153773261234e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.5.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.000134539877763018,
+        0.010580486617982388
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0023447556886821985,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.5.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00025003906921483576,
+        0.006028766743838787
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0023447556886821985,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.5.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001345145283266902,
+        0.006643880624324083
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.00011539304978214204,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.6.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002290576958330348,
+        0.011071693152189255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.00013286959438119084,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.6.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00023405719548463821,
+        0.005381289403885603
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.00013286959438119084,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.6.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.000316476245643571,
+        0.0031521152704954147
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.00013286959438119084,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.6.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00012846392928622663,
+        0.005876249633729458
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0001184728171210736,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.6.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00026028300635516644,
+        0.005843836814165115
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.002681888174265623,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.6.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002569462521933019,
+        0.005543001461774111
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.002681888174265623,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.6.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001739704457577318,
+        0.011626524850726128
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.2919117212295532,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.7.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018861335411202163,
+        0.0037985173985362053
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.00034419778967276216,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.7.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001791553368093446,
+        0.004582906141877174
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.00034419778967276216,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.7.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002468293532729149,
+        0.0020452262833714485
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.00034419778967276216,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.7.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018175477453041822,
+        0.006243810057640076
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 7.113868196029216e-05,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.7.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00024209950061049312,
+        0.004122603219002485
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0020852989982813597,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.7.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002916005323641002,
+        0.0063965399749577045
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0020852989982813597,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.7.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016183205298148096,
+        0.011134090833365917
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.00013981250231154263,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.8.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001664803276071325,
+        0.0038754267152398825
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.00044825367513112724,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.8.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00017647253116592765,
+        0.0036602066829800606
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.00044825367513112724,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.8.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00029976683435961604,
+        0.0012537987204268575
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.00044825367513112724,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.8.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016933165898080915,
+        0.006302844732999802
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.00017093292262870818,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.8.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002657028962858021,
+        0.005107199307531118
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0009625479578971863,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.8.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00030721010989509523,
+        0.005572992376983166
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0009625479578971863,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.8.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018505461048334837,
+        0.011012747883796692
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.00016944139497354627,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.9.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00017635864787735045,
+        0.0032598969992250204
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0005196575075387955,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.9.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00017196781118400395,
+        0.006490097846835852
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0005196575075387955,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.9.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00029441737569868565,
+        0.0014379319036379457
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0005196575075387955,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.9.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001317233545705676,
+        0.013346940279006958
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.00016469485126435757,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.9.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00015608762623742223,
+        0.004184244200587273
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0012564283097162843,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.9.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00026014639297500253,
+        0.004398444201797247
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0012564283097162843,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.9.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00019117184274364263,
+        0.006153252441436052
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.00021855543309357017,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.10.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00015376087685581297,
+        0.0029667383059859276
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0010481916833668947,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.10.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016073885490186512,
+        0.004398483783006668
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0010481916833668947,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.10.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002640670572873205,
+        0.0015610504196956754
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0010481916833668947,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.10.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001125720955315046,
+        0.006891003809869289
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.00026278948644176126,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.10.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00024344284611288458,
+        0.007132896222174168
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0011873554904013872,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.10.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00025157310301437974,
+        0.007628973573446274
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0011873554904013872,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.10.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018558524607215077,
+        0.012919135391712189
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.00023074343334883451,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.11.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001752482494339347,
+        0.0033825605642050505
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0005199909210205078,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.11.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00015535841521341354,
+        0.003304655198007822
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0005199909210205078,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.11.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00032339931931346655,
+        0.0014848775463178754
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0005199909210205078,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.11.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001430421689292416,
+        0.009902870282530785
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0002805922122206539,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.11.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00026064630947075784,
+        0.0054097529500722885
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0011423038085922599,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.11.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00029903309768997133,
+        0.004492260981351137
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0011423038085922599,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.11.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018657829787116498,
+        0.010706676170229912
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.00022507070389110595,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.12.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00010394499258836731,
+        0.002828774508088827
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0006490079686045647,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.12.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001942459202837199,
+        0.004242825321853161
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0006490079686045647,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.12.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00031715136719867587,
+        0.001893946435302496
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0006490079686045647,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.12.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001488544512540102,
+        0.006704580970108509
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0003509941743686795,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.12.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00022051273845136166,
+        0.0066959066316485405
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0011336201569065452,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.12.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00022963012452237308,
+        0.007197828032076359
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0011336201569065452,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.12.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00019523552327882499,
+        0.010757907293736935
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.0002352141309529543,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.13.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016346233314834535,
+        0.00309103075414896
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0005321199423633516,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.13.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00015080318553373218,
+        0.006858608219772577
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0005321199423633516,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.13.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00032872476731427014,
+        0.0020429715514183044
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0005321199423633516,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.13.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00012374998186714947,
+        0.005813963245600462
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.00031213968759402633,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.13.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001991854514926672,
+        0.005020486656576395
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0011619561119005084,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.13.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00027260888600721955,
+        0.005658878944814205
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0011619561119005084,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.13.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001984901464311406,
+        0.00965034682303667
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.00023657364363316447,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.14.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018419319530948997,
+        0.0027554091066122055
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.001042557298205793,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.14.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00010656780796125531,
+        0.003306493628770113
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.001042557298205793,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.14.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00034358302946202457,
+        0.0013844690984115005
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.001042557298205793,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.14.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00013687835598830134,
+        0.006154881324619055
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0005746177630499005,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.14.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001895078894449398,
+        0.006337237544357777
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0012158275349065661,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.14.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00024899287382140756,
+        0.004861191380769014
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0012158275349065661,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.14.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018669734708964825,
+        0.007749625481665134
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.00026494264602661133,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.15.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00013937123003415763,
+        0.0038439601194113493
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0010716139804571867,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.15.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        6.632166332565248e-05,
+        0.004954172298312187
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0010716139804571867,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.15.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00027923917514272034,
+        0.0026602819561958313
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0010716139804571867,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.15.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00011313241702737287,
+        0.0035382418427616358
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.000634659081697464,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.15.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016426244110334665,
+        0.006245701108127832
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0012360451510176063,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.15.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00022077439643908292,
+        0.006861814763396978
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0012360451510176063,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.15.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00017548784671816975,
+        0.010027283802628517
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.0002451431064400822,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.16.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016450276598334312,
+        0.0033367641735821962
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0018032348016276956,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.16.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00015687456470914185,
+        0.004152473993599415
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0018032348016276956,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.16.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0003160427149850875,
+        0.0014756612945348024
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0018032348016276956,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.16.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00011910289322258905,
+        0.0074777379631996155
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0006079848972149193,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.16.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018075360276270658,
+        0.006677635014057159
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0013073161244392395,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.16.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00023498234804719687,
+        0.005691311787813902
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0013073161244392395,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.16.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018064658797811717,
+        0.015132998116314411
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.006771335378289223,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.17.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00017515239596832544,
+        0.0029530928004533052
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0016413242556154728,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.17.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00017158933042082936,
+        0.0024440062697976828
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0016413242556154728,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.17.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00033910441561602056,
+        0.0014150732895359397
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0016413242556154728,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.17.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001027807011269033,
+        0.005720207002013922
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0008340089116245508,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.17.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00014316751912701875,
+        0.005566089879721403
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0012652412988245487,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.17.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002756577159743756,
+        0.005443970672786236
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0012652412988245487,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.17.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001791080430848524,
+        0.008181179873645306
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.00026739147142507136,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.18.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016138440696522593,
+        0.003044702811166644
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.002260892651975155,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.18.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        7.777400605846196e-05,
+        0.0023999144323170185
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.002260892651975155,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.18.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0003388366603758186,
+        0.0013841105392202735
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.002260892651975155,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.18.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00010085941175930202,
+        0.00528797646984458
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0010453801369294524,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.18.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001652504433877766,
+        0.005410192534327507
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0014397704508155584,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.18.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002214070118498057,
+        0.005567619111388922
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0014397704508155584,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.18.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016470554692205042,
+        0.009286654181778431
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.00036925103631801903,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.19.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        6.34870448266156e-05,
+        0.003690550569444895
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.003995980601757765,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.19.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00010552653839113191,
+        0.003583029145374894
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.003995980601757765,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.19.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002900166728068143,
+        0.0018362258560955524
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.003995980601757765,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.19.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00011374945461284369,
+        0.006366546265780926
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0010109979193657637,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.19.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016532356676179916,
+        0.006551740691065788
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.001601149677298963,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.19.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001168226299341768,
+        0.00940838921815157
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.001601149677298963,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.19.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00020066741853952408,
+        0.00922153890132904
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.0004553192702587694,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.20.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001258882984984666,
+        0.003523399354889989
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0037390689831227064,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.20.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        7.201518019428477e-05,
+        0.002507284749299288
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0037390689831227064,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.20.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00032824979280121624,
+        0.0020592438522726297
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0037390689831227064,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.20.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00011049544264096767,
+        0.004521891009062529
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0011171359801664948,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.20.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00015902226732578129,
+        0.004643525928258896
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0017053080955520272,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.20.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002502082788851112,
+        0.005844491068273783
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0017053080955520272,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.20.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001978238287847489,
+        0.005013909190893173
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.00047414450091309845,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.21.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00012676378537435085,
+        0.003585121827200055
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.005962615367025137,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.21.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        5.981548019917682e-05,
+        0.0022634451743215322
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.005962615367025137,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.21.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0003073345578741282,
+        0.003198334015905857
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.005962615367025137,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.21.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00011465707211755216,
+        0.005627545993775129
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.001268600346520543,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.21.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001688779448159039,
+        0.007683090399950743
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.002103297272697091,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.21.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00025493037537671626,
+        0.0044945720583200455
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.002103297272697091,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.21.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00021512042440008372,
+        0.00910354033112526
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.0006019043503329158,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.22.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00010674633085727692,
+        0.002845947863534093
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.011063436977565289,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.22.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        3.8885009416844696e-05,
+        0.006211728323251009
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.011063436977565289,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.22.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0003133642312604934,
+        0.002382824895903468
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.011063436977565289,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.22.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00011773129517678171,
+        0.004304781556129456
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.002323990920558572,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.22.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001720415020827204,
+        0.006885277107357979
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.002511529019102454,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.22.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00021812434715684503,
+        0.010269299149513245
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.002511529019102454,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.22.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00022024971258360893,
+        0.008549869060516357
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.0009709285222925246,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.23.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00014252614346332848,
+        0.003492167918011546
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.010784734040498734,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.23.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00021186885714996606,
+        0.002844325266778469
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.010784734040498734,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.23.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00024789891904219985,
+        0.0019309959607198834
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.010784734040498734,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.23.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001225023588631302,
+        0.0037064377684146166
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.003009774722158909,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.23.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.000180395130882971,
+        0.005171371623873711
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0030545180197805166,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.23.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00020569328626152128,
+        0.003939768299460411
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0030545180197805166,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.23.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00022115504543762654,
+        0.0074441153556108475
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.0013179731322452426,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.24.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00011109231127193198,
+        0.0033673683647066355
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.01999879628419876,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.24.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00012609126861207187,
+        0.002396167255938053
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.01999879628419876,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.24.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002846702700480819,
+        0.0026464478578418493
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.01999879628419876,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.24.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00014336152526084334,
+        0.003829355351626873
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0027096227277070284,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.24.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00023949815658852458,
+        0.005611889995634556
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0035380159970372915,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.24.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002442252589389682,
+        0.004060595761984587
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0035380159970372915,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.24.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001779123704181984,
+        0.006493908353149891
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.00165855314116925,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.25.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00012108496594009921,
+        0.0031985556706786156
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.017038686200976372,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.25.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        4.7356461436720565e-05,
+        0.0021681257057935
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.017038686200976372,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.25.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002135758550139144,
+        0.0019527454860508442
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.017038686200976372,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.25.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00015547296789009124,
+        0.0025065308436751366
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0012249813880771399,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.25.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001964004331966862,
+        0.008982264436781406
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0038468013517558575,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.25.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002452116459608078,
+        0.004088719375431538
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.0038468013517558575,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.25.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018347022705711424,
+        0.0059354668483138084
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.0018098776927217841,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.26.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00015479573630727828,
+        0.0030142473988234997
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.02483491785824299,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.26.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016521020734217018,
+        0.0021376244258135557
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.02483491785824299,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.26.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00023588284966535866,
+        0.0017990752821788192
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.02483491785824299,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.26.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00010115054465131834,
+        0.0030446245800703764
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0016885029617697,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.26.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002257738378830254,
+        0.0044604516588151455
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.004476271104067564,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.26.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00021063016902189702,
+        0.009721577167510986
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.004476271104067564,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.26.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00015214504674077034,
+        0.008673793636262417
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.002133924514055252,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.27.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001453586301067844,
+        0.002691583940759301
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0311551745980978,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.27.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        3.893447501468472e-05,
+        0.0020456439815461636
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0311551745980978,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.27.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00019281225104350597,
+        0.0023218903224915266
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.0311551745980978,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.27.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00014010496670380235,
+        0.002996898954734206
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0014463153202086687,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.27.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002423919504508376,
+        0.004951970186084509
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.004968728870153427,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.27.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00021028103947173804,
+        0.004686287138611078
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.004968728870153427,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.27.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00014689663657918572,
+        0.006580928806215525
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.0029453225433826447,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.28.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        9.001152648124844e-05,
+        0.003582834964618087
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.03862176835536957,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.28.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001610495091881603,
+        0.0023991605266928673
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.03862176835536957,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.28.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00017487471632193774,
+        0.00164526526350528
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.03862176835536957,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.28.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001124468253692612,
+        0.0033704377710819244
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.0028911500703543425,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.28.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002141307486454025,
+        0.00452027004212141
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.005850380752235651,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.28.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002086538588628173,
+        0.007252916693687439
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.005850380752235651,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.28.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00010247457248624414,
+        0.010333550162613392
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.003633843269199133,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.29.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016458217578474432,
+        0.00353807071223855
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.06779830157756805,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.29.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00012454370153136551,
+        0.0027023644652217627
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.06779830157756805,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.29.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00020272945403121412,
+        0.0027210309635847807
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.06779830157756805,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.29.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        7.381357136182487e-05,
+        0.002471631160005927
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.003818650497123599,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.29.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00023322827473748475,
+        0.005444338545203209
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.007164310198277235,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.29.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00023229405633173883,
+        0.005475300829857588
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.007164310198277235,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.29.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        9.117877925746143e-05,
+        0.007167785428464413
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.004880689084529877,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.30.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00010163638216909021,
+        0.004336105659604073
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.08470150828361511,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.30.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00018498112331144512,
+        0.0028143974486738443
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.08470150828361511,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.30.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00022186183196026832,
+        0.002430235967040062
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.08470150828361511,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.30.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        7.803024345776066e-05,
+        0.002953693037852645
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.002439619041979313,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.30.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00021150590328034014,
+        0.005383722018450499
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.008004240691661835,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.30.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00027330464217811823,
+        0.004522360395640135
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.008004240691661835,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.30.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00010663355351425707,
+        0.008921638131141663
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.006142620928585529,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.31.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00015164530486799777,
+        0.0036146403290331364
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.11659826338291168,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.31.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00015668403648305684,
+        0.00286039337515831
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.11659826338291168,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.31.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00026206017355434597,
+        0.002229571808129549
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.11659826338291168,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.31.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        7.077608461258933e-05,
+        0.0029971441254019737
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.004004419315606356,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.31.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002342130319448188,
+        0.006088363938033581
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.008441462181508541,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.31.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00025629359879530966,
+        0.0055076852440834045
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.008441462181508541,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.31.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        9.572620183462277e-05,
+        0.00568905845284462
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.008352858945727348,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.32.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001356221328023821,
+        0.003967837896198034
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.1670825034379959,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.32.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016755764954723418,
+        0.0023998641408979893
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.1670825034379959,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.32.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002661184698808938,
+        0.0022446471266448498
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.1670825034379959,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.32.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        7.559373625554144e-05,
+        0.0045518274419009686
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.006258662324398756,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.32.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00024763410328887403,
+        0.005593765061348677
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.009077693335711956,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.32.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00022512153373099864,
+        0.00756644643843174
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.009077693335711956,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.32.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        8.965192682808265e-05,
+        0.007537173107266426
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.01206882018595934,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.33.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00011608214117586613,
+        0.004061183426529169
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.28059738874435425,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.33.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00014310570259112865,
+        0.001983734779059887
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.28059738874435425,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.33.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.000288605282548815,
+        0.0018838983960449696
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.28059738874435425,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.33.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        7.038862531771883e-05,
+        0.004092743154615164
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.009653732180595398,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.33.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00022711968631483614,
+        0.005908805876970291
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.010821564123034477,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.33.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00011747789540095255,
+        0.006797303445637226
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.010821564123034477,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.33.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        7.87381868576631e-05,
+        0.005935875698924065
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.01857118494808674,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.34.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        8.201667515095323e-05,
+        0.004614389501512051
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.2966729402542114,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.34.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00012308789882808924,
+        0.0028598117642104626
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.2966729402542114,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.34.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.000290491443593055,
+        0.002122814767062664
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.2966729402542114,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.34.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        7.546979031758383e-05,
+        0.003351350547745824
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.06200515478849411,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.34.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0002253105485578999,
+        0.0071026962250471115
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.015176410786807537,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.34.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00011282481864327565,
+        0.005782481748610735
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.015176410786807537,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.34.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        6.79408258292824e-05,
+        0.008500045165419579
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.043297480791807175,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.35.self_attn.q_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00015646329848095775,
+        0.005444095935672522
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.15659372508525848,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.35.self_attn.k_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00016800800221972167,
+        0.004275336395949125
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.15659372508525848,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.35.self_attn.v_proj": {
+      "shape": [
+        1024,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.0001893374283099547,
+        0.00213892525061965
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 4392960,
+      "damping": 0.15659372508525848,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.35.self_attn.o_proj": {
+      "shape": [
+        4096,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        5.659761154674925e-05,
+        0.006640828214585781
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 17571840,
+      "damping": 0.056843794882297516,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.35.mlp.gate_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00021211463899817318,
+        0.006211236119270325
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.03656674176454544,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.35.mlp.up_proj": {
+      "shape": [
+        12288,
+        4096
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00021003882284276187,
+        0.01076747290790081
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52715520,
+      "damping": 0.03656674176454544,
+      "solver": "cuda"
+    },
+    "model.language_model.layers.35.mlp.down_proj": {
+      "shape": [
+        4096,
+        12288
+      ],
+      "group": 128,
+      "bits": 8,
+      "scale_dtype": "torch.float32",
+      "scale_range": [
+        0.00031883688643574715,
+        0.022392120212316513
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "integer_unpack_exact": true,
+      "bytes": 52699136,
+      "damping": 0.331766277551651,
+      "solver": "cuda"
+    }
+  },
+  "blocks": {
+    "model.language_model.layers.0": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.1": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.2": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.3": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.4": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.5": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.6": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.7": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.8": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.9": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.10": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.11": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.12": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.13": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.14": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.15": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.16": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.17": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.18": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.19": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.20": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.21": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.22": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.23": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.24": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.25": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.26": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.27": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.28": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.29": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.30": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.31": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.32": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.33": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.34": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "model.language_model.layers.35": [
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ]
+  },
+  "shapes": {
+    "(4096, 4096, False)": {
+      "relative_error": {
+        "real_decoder_input": 0.0,
+        "synthetic_1": 8.503072604071349e-05,
+        "synthetic_16": 0.0,
+        "synthetic_33": 0.003801205661147833,
+        "synthetic_257": 0.002154154237359762
+      },
+      "exact_zero_input_bias": true,
+      "kernels": [
+        "packed_matmul"
+      ]
+    },
+    "(1024, 4096, False)": {
+      "relative_error": {
+        "real_decoder_input": 0.0017305664950981736,
+        "synthetic_1": 1.8819883962351014e-06,
+        "synthetic_16": 0.002621226944029331,
+        "synthetic_33": 0.002588734496384859,
+        "synthetic_257": 0.003236285410821438
+      },
+      "exact_zero_input_bias": true,
+      "kernels": [
+        "packed_matmul"
+      ]
+    },
+    "(12288, 4096, False)": {
+      "relative_error": {
+        "real_decoder_input": 0.0,
+        "synthetic_1": 0.00011699044989654794,
+        "synthetic_16": 0.0,
+        "synthetic_33": 0.002966333879157901,
+        "synthetic_257": 0.002144468016922474
+      },
+      "exact_zero_input_bias": true,
+      "kernels": [
+        "packed_matmul"
+      ]
+    },
+    "(4096, 12288, False)": {
+      "relative_error": {
+        "real_decoder_input": 0.0,
+        "synthetic_1": 0.00033221024204976857,
+        "synthetic_16": 0.0,
+        "synthetic_33": 0.00455235131084919,
+        "synthetic_257": 0.0036914595402777195
+      },
+      "exact_zero_input_bias": true,
+      "kernels": [
+        "packed_matmul"
+      ]
+    }
+  },
+  "fit_seconds": 246.26115877740085,
+  "peak_gpu_bytes": 21483971072
+}

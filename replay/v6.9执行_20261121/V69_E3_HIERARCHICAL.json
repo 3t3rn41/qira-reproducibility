@@ -1,0 +1,50 @@
+{
+  "status": "EXPLORATORY",
+  "model": "REML source random intercept, four candidate options",
+  "sources_and_effective_images": {
+    "vqa_v2": 256,
+    "chartqa": 256,
+    "textvqa": 64,
+    "vizwiz": 64
+  },
+  "prospective_sources": [],
+  "historical_sources": [
+    "vqa_v2",
+    "chartqa"
+  ],
+  "development_sources_used": [
+    "textvqa",
+    "vizwiz"
+  ],
+  "energy_center": 1.3889884948730469,
+  "energy_scale": 0.2553708570693052,
+  "endpoints": {
+    "image_logloss_A_minus_B": {
+      "intercept": 0.04293255459795924,
+      "log1p_margin": -0.017513556931079397,
+      "standardized_donor_energy": 0.008540832600415472,
+      "source_random_intercepts": {
+        "vqa_v2": -0.013174687062278891,
+        "chartqa": 0.007334163822858985,
+        "textvqa": 0.008136252482449563,
+        "vizwiz": -0.0022957292430296453
+      },
+      "residual_variance": 0.006313097329806031,
+      "source_variance": 0.00019963766652514257
+    },
+    "image_W4_strict_reversal_fraction": {
+      "intercept": 0.3278691714149572,
+      "log1p_margin": -0.1409754487550453,
+      "standardized_donor_energy": -0.018168668258625762,
+      "source_random_intercepts": {
+        "vqa_v2": -0.0,
+        "chartqa": 0.0,
+        "textvqa": 0.0,
+        "vizwiz": 0.0
+      },
+      "residual_variance": 0.03692939525783962,
+      "source_variance": 0.0
+    }
+  },
+  "inference": "descriptive estimates; four source-level energy observations; candidate count fixed"
+}

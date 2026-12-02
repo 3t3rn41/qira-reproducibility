@@ -1,0 +1,301 @@
+﻿version,source,model,panel,view,score_role,evidence_stage,reference,arm,quantization_path,model_revision,candidate_count,paired_rows,image_components,arm_rows_in_archive,source_artifact
+v1,mmt,phi,mmt_confirm,R,confirm,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,实验结果数据_20261119\formal\rank
+v1,mmt,phi,mmt_confirm,R,confirm,HISTORICAL_FORMAL,BF16,W4,v1 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,实验结果数据_20261119\formal\rank
+v1,mmt,phi,mmt_confirm,R,confirm,HISTORICAL_FORMAL,BF16,W8,v1 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,实验结果数据_20261119\formal\rank
+v1,seed_v1,phi,seed_v1_confirm,R,confirm,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,实验结果数据_20261119\formal\rank
+v1,seed_v1,phi,seed_v1_confirm,R,confirm,HISTORICAL_FORMAL,BF16,W4,v1 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,实验结果数据_20261119\formal\rank
+v1,seed_v1,phi,seed_v1_confirm,R,confirm,HISTORICAL_FORMAL,BF16,W8,v1 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,实验结果数据_20261119\formal\rank
+v1,mmt,qwen,mmt_confirm,R,confirm,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,实验结果数据_20261119\formal\rank
+v1,mmt,qwen,mmt_confirm,R,confirm,HISTORICAL_FORMAL,BF16,W4,v1 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,实验结果数据_20261119\formal\rank
+v1,mmt,qwen,mmt_confirm,R,confirm,HISTORICAL_FORMAL,BF16,W8,v1 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,实验结果数据_20261119\formal\rank
+v1,seed_v1,qwen,seed_v1_confirm,R,confirm,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,实验结果数据_20261119\formal\rank
+v1,seed_v1,qwen,seed_v1_confirm,R,confirm,HISTORICAL_FORMAL,BF16,W4,v1 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,实验结果数据_20261119\formal\rank
+v1,seed_v1,qwen,seed_v1_confirm,R,confirm,HISTORICAL_FORMAL,BF16,W8,v1 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,实验结果数据_20261119\formal\rank
+v3,aokvqa,phi,aokvqa_confirm,D_inner,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,D_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,D_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,D_last,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,D_last,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,D_last,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,K_inner,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,K_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,K_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,K_last,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,K_last,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,K_last,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,canonical,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,canonical,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,phi,aokvqa_confirm,canonical,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,D_inner,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,D_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,D_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,D_last,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,D_last,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,D_last,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,K_inner,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,K_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,K_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,K_last,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,K_last,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,K_last,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,canonical,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,canonical,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,phi,visual7w_confirm,canonical,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,D_inner,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,D_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,D_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,D_last,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,D_last,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,D_last,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,K_inner,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,K_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,K_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,K_last,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,K_last,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,K_last,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,canonical,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,canonical,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,aokvqa,qwen,aokvqa_confirm,canonical,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,D_inner,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,D_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,D_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,D_last,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,D_last,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,D_last,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,K_inner,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,K_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,K_inner,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,K_last,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,K_last,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,K_last,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,canonical,confirm_layout,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,canonical,confirm_layout,HISTORICAL_FORMAL,BF16,W4,v3 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v3,visual7w,qwen,visual7w_confirm,canonical,confirm_layout,HISTORICAL_FORMAL,BF16,W8,v3 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,512,512,512,v3执行_20261119\qira_v3_confirm_20261119.tar.gz
+v5.1,aokvqa,qwen,aokvqa_formal_RK,K,formal_intervention,HISTORICAL_FORMAL_RK_INTERVENTION,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,3,358,358,358,v5.1执行_20261119\qira_v51_formal_RK_20261119.tar.gz
+v5.1,aokvqa,qwen,aokvqa_formal_RK,K,formal_intervention,HISTORICAL_FORMAL_RK_INTERVENTION,BF16,W4,v5.1 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,3,358,358,358,v5.1执行_20261119\qira_v51_formal_RK_20261119.tar.gz
+v5.1,aokvqa,qwen,aokvqa_formal_RK,K,formal_intervention,HISTORICAL_FORMAL_RK_INTERVENTION,BF16,W8,v5.1 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,3,358,358,358,v5.1执行_20261119\qira_v51_formal_RK_20261119.tar.gz
+v5.1,aokvqa,qwen,aokvqa_formal_RK,R,formal_intervention,HISTORICAL_FORMAL_RK_INTERVENTION,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,3,358,358,358,v5.1执行_20261119\qira_v51_formal_RK_20261119.tar.gz
+v5.1,aokvqa,qwen,aokvqa_formal_RK,R,formal_intervention,HISTORICAL_FORMAL_RK_INTERVENTION,BF16,W4,v5.1 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,3,358,358,358,v5.1执行_20261119\qira_v51_formal_RK_20261119.tar.gz
+v5.1,aokvqa,qwen,aokvqa_formal_RK,R,formal_intervention,HISTORICAL_FORMAL_RK_INTERVENTION,BF16,W8,v5.1 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,3,358,358,358,v5.1执行_20261119\qira_v51_formal_RK_20261119.tar.gz
+v5.1,visdial,qwen,visdial_formal_RK,K,formal_intervention,HISTORICAL_FORMAL_RK_INTERVENTION,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,3,1301,1301,1301,v5.1执行_20261119\qira_v51_formal_RK_20261119.tar.gz
+v5.1,visdial,qwen,visdial_formal_RK,K,formal_intervention,HISTORICAL_FORMAL_RK_INTERVENTION,BF16,W4,v5.1 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,3,1301,1301,1301,v5.1执行_20261119\qira_v51_formal_RK_20261119.tar.gz
+v5.1,visdial,qwen,visdial_formal_RK,K,formal_intervention,HISTORICAL_FORMAL_RK_INTERVENTION,BF16,W8,v5.1 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,3,1301,1301,1301,v5.1执行_20261119\qira_v51_formal_RK_20261119.tar.gz
+v5.1,visdial,qwen,visdial_formal_RK,R,formal_intervention,HISTORICAL_FORMAL_RK_INTERVENTION,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,3,1301,1301,1301,v5.1执行_20261119\qira_v51_formal_RK_20261119.tar.gz
+v5.1,visdial,qwen,visdial_formal_RK,R,formal_intervention,HISTORICAL_FORMAL_RK_INTERVENTION,BF16,W4,v5.1 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,3,1301,1301,1301,v5.1执行_20261119\qira_v51_formal_RK_20261119.tar.gz
+v5.1,visdial,qwen,visdial_formal_RK,R,formal_intervention,HISTORICAL_FORMAL_RK_INTERVENTION,BF16,W8,v5.1 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,3,1301,1301,1301,v5.1执行_20261119\qira_v51_formal_RK_20261119.tar.gz
+v5.1,aokvqa,qwen,aokvqa_formal_F,F,formal_full_candidates,HISTORICAL_FORMAL_FULL_CANDIDATES,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,358,358,358,v5.1执行_20261119\qira_v51_formal_F_20261119.tar.gz
+v5.1,aokvqa,qwen,aokvqa_formal_F,F,formal_full_candidates,HISTORICAL_FORMAL_FULL_CANDIDATES,BF16,W4,v5.1 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,358,358,358,v5.1执行_20261119\qira_v51_formal_F_20261119.tar.gz
+v5.1,aokvqa,qwen,aokvqa_formal_F,F,formal_full_candidates,HISTORICAL_FORMAL_FULL_CANDIDATES,BF16,W8,v5.1 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,358,358,358,v5.1执行_20261119\qira_v51_formal_F_20261119.tar.gz
+v5.1,visdial,qwen,visdial_formal_F,F,formal_full_candidates,HISTORICAL_FORMAL_FULL_CANDIDATES,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,1301,1301,1301,v5.1执行_20261119\qira_v51_formal_F_20261119.tar.gz
+v5.1,visdial,qwen,visdial_formal_F,F,formal_full_candidates,HISTORICAL_FORMAL_FULL_CANDIDATES,BF16,W4,v5.1 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,1301,1301,1301,v5.1执行_20261119\qira_v51_formal_F_20261119.tar.gz
+v5.1,visdial,qwen,visdial_formal_F,F,formal_full_candidates,HISTORICAL_FORMAL_FULL_CANDIDATES,BF16,W8,v5.1 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,1301,1301,1301,v5.1执行_20261119\qira_v51_formal_F_20261119.tar.gz
+v5.2,ai2d,phi,ai2d_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.2 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,2048,2048,2048,v5.2执行_20261119\qira_v52_formal_20261119.tar.gz
+v5.2,ai2d,phi,ai2d_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.2 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,2048,2048,2048,v5.2执行_20261119\qira_v52_formal_20261119.tar.gz
+v5.2,vqa_v1,phi,vqa_v1_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.2 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,2048,2048,2048,v5.2执行_20261119\qira_v52_formal_20261119.tar.gz
+v5.2,vqa_v1,phi,vqa_v1_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.2 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,2048,2048,2048,v5.2执行_20261119\qira_v52_formal_20261119.tar.gz
+v5.2,ai2d,qwen,ai2d_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.2 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,3,2048,2048,2048,v5.2执行_20261119\qira_v52_formal_20261119.tar.gz
+v5.2,ai2d,qwen,ai2d_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.2 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,3,2048,2048,2048,v5.2执行_20261119\qira_v52_formal_20261119.tar.gz
+v5.2,vqa_v1,qwen,vqa_v1_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.2 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,3,2048,2048,2048,v5.2执行_20261119\qira_v52_formal_20261119.tar.gz
+v5.2,vqa_v1,qwen,vqa_v1_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.2 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,3,2048,2048,2048,v5.2执行_20261119\qira_v52_formal_20261119.tar.gz
+v5.3,scienceqa,phi,scienceqa_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.3 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,875,875,875,v5.3执行_20261120\qira_v53_formal_20261120.tar.gz
+v5.3,scienceqa,phi,scienceqa_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.3 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,875,875,875,v5.3执行_20261120\qira_v53_formal_20261120.tar.gz
+v5.3,vqa_v1,phi,vqa_v1_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.3 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,2048,2048,2048,v5.3执行_20261120\qira_v53_formal_20261120.tar.gz
+v5.3,vqa_v1,phi,vqa_v1_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.3 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,2048,2048,2048,v5.3执行_20261120\qira_v53_formal_20261120.tar.gz
+v5.3,scienceqa,qwen,scienceqa_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.3 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,3,875,875,875,v5.3执行_20261120\qira_v53_formal_20261120.tar.gz
+v5.3,scienceqa,qwen,scienceqa_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.3 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,3,875,875,875,v5.3执行_20261120\qira_v53_formal_20261120.tar.gz
+v5.3,vqa_v1,qwen,vqa_v1_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.3 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,3,2048,2048,2048,v5.3执行_20261120\qira_v53_formal_20261120.tar.gz
+v5.3,vqa_v1,qwen,vqa_v1_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.3 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,3,2048,2048,2048,v5.3执行_20261120\qira_v53_formal_20261120.tar.gz
+v5.4,visual3,phi,visual3_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.4 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,1536,1536,1536,v5.4执行_20261120\qira_v54_formal_20261120.tar.gz
+v5.4,visual3,phi,visual3_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.4 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,1536,1536,1536,v5.4执行_20261120\qira_v54_formal_20261120.tar.gz
+v5.4,visual4,phi,visual4_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.4 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,2560,2560,2560,v5.4执行_20261120\qira_v54_formal_20261120.tar.gz
+v5.4,visual4,phi,visual4_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.4 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,2560,2560,2560,v5.4执行_20261120\qira_v54_formal_20261120.tar.gz
+v5.4,vqa_v1,phi,vqa_v1_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.4 historical W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,2560,2560,2560,v5.4执行_20261120\qira_v54_formal_20261120.tar.gz
+v5.4,vqa_v1,phi,vqa_v1_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.4 historical W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,2560,2560,2560,v5.4执行_20261120\qira_v54_formal_20261120.tar.gz
+v5.4,visual3,qwen,visual3_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.4 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,3,1536,1536,1536,v5.4执行_20261120\qira_v54_formal_20261120.tar.gz
+v5.4,visual3,qwen,visual3_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.4 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,3,1536,1536,1536,v5.4执行_20261120\qira_v54_formal_20261120.tar.gz
+v5.4,visual4,qwen,visual4_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.4 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,4,2560,2560,2560,v5.4执行_20261120\qira_v54_formal_20261120.tar.gz
+v5.4,visual4,qwen,visual4_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.4 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,4,2560,2560,2560,v5.4执行_20261120\qira_v54_formal_20261120.tar.gz
+v5.4,vqa_v1,qwen,vqa_v1_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W8,v5.4 historical W8,89644892e4d85e24eaac8bacfd4f463576704203,3,2560,2560,2560,v5.4执行_20261120\qira_v54_formal_20261120.tar.gz
+v5.4,vqa_v1,qwen,vqa_v1_formal,R,released_adaptive,HISTORICAL_ADAPTIVE_FORMAL_COMPLETE_CASE,W8,W4,v5.4 historical W4,89644892e4d85e24eaac8bacfd4f463576704203,3,2560,2560,2560,v5.4执行_20261120\qira_v54_formal_20261120.tar.gz
+v5.5,visual4,phi,visual4_formal,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,768,768,768,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,visual4,phi,visual4_formal,R,formal,HISTORICAL_FORMAL,BF16,W4,RTN-Marlin native W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,768,768,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,visual4,phi,visual4_formal,R,formal,HISTORICAL_FORMAL,BF16,W8,RTN-Marlin native W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,768,768,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,visual4,phi,visual4_formal,R,formal,HISTORICAL_FORMAL,W8,W8,RTN-Marlin native W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,2048,2048,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,visual4,phi,visual4_formal,R,formal,HISTORICAL_FORMAL,W8,W4,RTN-Marlin native W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,2048,2048,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,vqa_v1,phi,vqa_v1_formal,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,768,768,768,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,vqa_v1,phi,vqa_v1_formal,R,formal,HISTORICAL_FORMAL,BF16,W4,RTN-Marlin native W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,768,768,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,vqa_v1,phi,vqa_v1_formal,R,formal,HISTORICAL_FORMAL,BF16,W8,RTN-Marlin native W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,768,768,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,vqa_v1,phi,vqa_v1_formal,R,formal,HISTORICAL_FORMAL,W8,W8,RTN-Marlin native W8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,2048,2048,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,vqa_v1,phi,vqa_v1_formal,R,formal,HISTORICAL_FORMAL,W8,W4,RTN-Marlin native W4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,3,2048,2048,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,visual4,qwen,visual4_formal,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,768,768,768,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,visual4,qwen,visual4_formal,R,formal,HISTORICAL_FORMAL,BF16,W4,RTN-Marlin native W4,89644892e4d85e24eaac8bacfd4f463576704203,4,768,768,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,visual4,qwen,visual4_formal,R,formal,HISTORICAL_FORMAL,BF16,W8,RTN-Marlin native W8,89644892e4d85e24eaac8bacfd4f463576704203,4,768,768,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,visual4,qwen,visual4_formal,R,formal,HISTORICAL_FORMAL,W8,W8,RTN-Marlin native W8,89644892e4d85e24eaac8bacfd4f463576704203,4,2048,2048,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,visual4,qwen,visual4_formal,R,formal,HISTORICAL_FORMAL,W8,W4,RTN-Marlin native W4,89644892e4d85e24eaac8bacfd4f463576704203,4,2048,2048,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,vqa_v1,qwen,vqa_v1_formal,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,3,768,768,768,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,vqa_v1,qwen,vqa_v1_formal,R,formal,HISTORICAL_FORMAL,BF16,W4,RTN-Marlin native W4,89644892e4d85e24eaac8bacfd4f463576704203,3,768,768,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,vqa_v1,qwen,vqa_v1_formal,R,formal,HISTORICAL_FORMAL,BF16,W8,RTN-Marlin native W8,89644892e4d85e24eaac8bacfd4f463576704203,3,768,768,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,vqa_v1,qwen,vqa_v1_formal,R,formal,HISTORICAL_FORMAL,W8,W8,RTN-Marlin native W8,89644892e4d85e24eaac8bacfd4f463576704203,3,2048,2048,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v5.5,vqa_v1,qwen,vqa_v1_formal,R,formal,HISTORICAL_FORMAL,W8,W4,RTN-Marlin native W4,89644892e4d85e24eaac8bacfd4f463576704203,3,2048,2048,2048,v5.5执行_20261120\qira_v55_formal_20261120.tar.gz
+v6.1,visual4,intern8,visual4_B_formal,D_inner,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,intern8,visual4_B_formal,D_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,intern8,visual4_B_formal,D_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,intern8,visual4_B_formal,D_last,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,intern8,visual4_B_formal,D_last,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,intern8,visual4_B_formal,D_last,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,intern8,visual4_B_formal,K_inner,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,intern8,visual4_B_formal,K_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,intern8,visual4_B_formal,K_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,intern8,visual4_B_formal,K_last,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,intern8,visual4_B_formal,K_last,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,intern8,visual4_B_formal,K_last,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vizwiz,intern8,vizwiz_A,R,A,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vizwiz,intern8,vizwiz_A,R,A,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vizwiz,intern8,vizwiz_A,R,A,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_A,R,A,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_A,R,A,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_A,R,A,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_B_formal,D_inner,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_B_formal,D_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_B_formal,D_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_B_formal,D_last,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_B_formal,D_last,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_B_formal,D_last,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_B_formal,K_inner,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_B_formal,K_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_B_formal,K_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_B_formal,K_last,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_B_formal,K_last,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,intern8,vqa_v2_B_formal,K_last,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,e9e4c0dc1db56bfab10458671519b7fa3dd29463,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vizwiz,phi,vizwiz_A,R,A,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vizwiz,phi,vizwiz_A,R,A,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vizwiz,phi,vizwiz_A,R,A,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,phi,vqa_v2_A,R,A,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,phi,vqa_v2_A,R,A,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,phi,vqa_v2_A,R,A,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vizwiz,qwen,vizwiz_A,R,A,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vizwiz,qwen,vizwiz_A,R,A,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,89644892e4d85e24eaac8bacfd4f463576704203,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vizwiz,qwen,vizwiz_A,R,A,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,89644892e4d85e24eaac8bacfd4f463576704203,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen,vqa_v2_A,R,A,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,89644892e4d85e24eaac8bacfd4f463576704203,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen,vqa_v2_A,R,A,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,89644892e4d85e24eaac8bacfd4f463576704203,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen,vqa_v2_A,R,A,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,89644892e4d85e24eaac8bacfd4f463576704203,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,qwen8,visual4_B_formal,D_inner,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,qwen8,visual4_B_formal,D_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,qwen8,visual4_B_formal,D_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,qwen8,visual4_B_formal,D_last,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,qwen8,visual4_B_formal,D_last,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,qwen8,visual4_B_formal,D_last,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,qwen8,visual4_B_formal,K_inner,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,qwen8,visual4_B_formal,K_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,qwen8,visual4_B_formal,K_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,qwen8,visual4_B_formal,K_last,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,qwen8,visual4_B_formal,K_last,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,visual4,qwen8,visual4_B_formal,K_last,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vizwiz,qwen8,vizwiz_A,R,A,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vizwiz,qwen8,vizwiz_A,R,A,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vizwiz,qwen8,vizwiz_A,R,A,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_A,R,A,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_A,R,A,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_A,R,A,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,768,768,768,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_B_formal,D_inner,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_B_formal,D_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_B_formal,D_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_B_formal,D_last,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_B_formal,D_last,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_B_formal,D_last,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_B_formal,K_inner,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_B_formal,K_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_B_formal,K_inner,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_B_formal,K_last,B_formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_B_formal,K_last,B_formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.1,vqa_v2,qwen8,vqa_v2_B_formal,K_last,B_formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.1执行_20261120\V61_EVIDENCE_20261121.tar.gz
+v6.3,textvqa,phi,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,1024,1024,1024,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,textvqa,phi,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,1024,1024,1024,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,textvqa,phi,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,1024,1024,1024,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,ai2d,qwen8,ai2d_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,ai2d,qwen8,ai2d_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,ai2d,qwen8,ai2d_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,chartqa,qwen8,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,chartqa,qwen8,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,chartqa,qwen8,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,textvqa,qwen8,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,textvqa,qwen8,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,textvqa,qwen8,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,1024,1024,1024,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,vizwiz,qwen8,vizwiz_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,vizwiz,qwen8,vizwiz_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,vizwiz,qwen8,vizwiz_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,vqa_v2,qwen8,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,vqa_v2,qwen8,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.3,vqa_v2,qwen8,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.3执行_20261121\V63_EVIDENCE_20261121.tar.gz
+v6.4,textvqa,phi,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,textvqa,phi,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,textvqa,phi,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vizwiz,phi,vizwiz_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vizwiz,phi,vizwiz_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vizwiz,phi,vizwiz_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vqa_v2,phi,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vqa_v2,phi,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vqa_v2,phi,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,93f923e1a7727d1c4f446756212d9d3e8fcc5d81,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,chartqa,qwen8,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,chartqa,qwen8,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,AWQ4,v6.4 packed CUDA AWQ4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,chartqa,qwen8,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,GPTQ4,v6.4 packed CUDA GPTQ4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,chartqa,qwen8,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,chartqa,qwen8,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,textvqa,qwen8,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,textvqa,qwen8,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,AWQ4,v6.4 packed CUDA AWQ4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,textvqa,qwen8,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,GPTQ4,v6.4 packed CUDA GPTQ4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,textvqa,qwen8,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,textvqa,qwen8,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vizwiz,qwen8,vizwiz_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vizwiz,qwen8,vizwiz_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,AWQ4,v6.4 packed CUDA AWQ4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vizwiz,qwen8,vizwiz_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,GPTQ4,v6.4 packed CUDA GPTQ4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vizwiz,qwen8,vizwiz_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vizwiz,qwen8,vizwiz_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vqa_v2,qwen8,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vqa_v2,qwen8,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,AWQ4,v6.4 packed CUDA AWQ4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vqa_v2,qwen8,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,GPTQ4,v6.4 packed CUDA GPTQ4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vqa_v2,qwen8,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.4,vqa_v2,qwen8,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.4执行_20261121\V64_EVIDENCE_20261121.tar.gz
+v6.5,chartqa,gemma4b,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,093f9f388b31de276ce2de164bdc2081324b9767,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,chartqa,gemma4b,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,093f9f388b31de276ce2de164bdc2081324b9767,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,chartqa,gemma4b,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,093f9f388b31de276ce2de164bdc2081324b9767,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,textvqa,gemma4b,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,093f9f388b31de276ce2de164bdc2081324b9767,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,textvqa,gemma4b,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,093f9f388b31de276ce2de164bdc2081324b9767,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,textvqa,gemma4b,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,093f9f388b31de276ce2de164bdc2081324b9767,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,vqa_v2,gemma4b,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,093f9f388b31de276ce2de164bdc2081324b9767,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,vqa_v2,gemma4b,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,093f9f388b31de276ce2de164bdc2081324b9767,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,vqa_v2,gemma4b,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,093f9f388b31de276ce2de164bdc2081324b9767,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,chartqa,qwen8,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL_BRIDGE,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,chartqa,qwen8,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL_BRIDGE,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,chartqa,qwen8,chartqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL_BRIDGE,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,textvqa,qwen8,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL_BRIDGE,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,textvqa,qwen8,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL_BRIDGE,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,textvqa,qwen8,textvqa_common_formal_reserve,R,formal,HISTORICAL_FORMAL_BRIDGE,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,vqa_v2,qwen8,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL_BRIDGE,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,vqa_v2,qwen8,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL_BRIDGE,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.5,vqa_v2,qwen8,vqa_v2_common_formal_reserve,R,formal,HISTORICAL_FORMAL_BRIDGE,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.5执行_20261121\V65_REMOTE_EVIDENCE.tar.gz
+v6.7,vizwiz,gemma4b,e1_vizwiz_formal,R,formal,HISTORICAL_FORMAL,BF16,BF16,BF16 dense,093f9f388b31de276ce2de164bdc2081324b9767,4,256,256,256,v6.7执行_20261121\V67_REMOTE_EVIDENCE.tar.gz
+v6.7,vizwiz,gemma4b,e1_vizwiz_formal,R,formal,HISTORICAL_FORMAL,BF16,RTN4,RTN 4,093f9f388b31de276ce2de164bdc2081324b9767,4,256,256,256,v6.7执行_20261121\V67_REMOTE_EVIDENCE.tar.gz
+v6.7,vizwiz,gemma4b,e1_vizwiz_formal,R,formal,HISTORICAL_FORMAL,BF16,RTN8,RTN 8,093f9f388b31de276ce2de164bdc2081324b9767,4,256,256,256,v6.7执行_20261121\V67_REMOTE_EVIDENCE.tar.gz
+v6.7,vizwiz,qwen8,e1_vizwiz_formal,R,formal,HISTORICAL_FORMAL_BRIDGE,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.7执行_20261121\V67_REMOTE_EVIDENCE.tar.gz
+v6.7,vizwiz,qwen8,e1_vizwiz_formal,R,formal,HISTORICAL_FORMAL_BRIDGE,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.7执行_20261121\V67_REMOTE_EVIDENCE.tar.gz
+v6.7,vizwiz,qwen8,e1_vizwiz_formal,R,formal,HISTORICAL_FORMAL_BRIDGE,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.7执行_20261121\V67_REMOTE_EVIDENCE.tar.gz
+v6.8,chartqa,qwen8,e3_chartqa_prospective,R,prediction_formal,HISTORICAL_FORMAL_PREDICTION,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.8执行_20261121\V68_REMOTE_EVIDENCE.tar.gz
+v6.8,chartqa,qwen8,e3_chartqa_prospective,R,prediction_formal,HISTORICAL_FORMAL_PREDICTION,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.8执行_20261121\V68_REMOTE_EVIDENCE.tar.gz
+v6.8,chartqa,qwen8,e3_chartqa_prospective,R,prediction_formal,HISTORICAL_FORMAL_PREDICTION,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.8执行_20261121\V68_REMOTE_EVIDENCE.tar.gz
+v6.8,vqa_v2,qwen8,e3_vqa_v2_prospective,R,prediction_formal,HISTORICAL_FORMAL_PREDICTION,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.8执行_20261121\V68_REMOTE_EVIDENCE.tar.gz
+v6.8,vqa_v2,qwen8,e3_vqa_v2_prospective,R,prediction_formal,HISTORICAL_FORMAL_PREDICTION,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.8执行_20261121\V68_REMOTE_EVIDENCE.tar.gz
+v6.8,vqa_v2,qwen8,e3_vqa_v2_prospective,R,prediction_formal,HISTORICAL_FORMAL_PREDICTION,BF16,RTN8,RTN 8,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,256,256,256,v6.8执行_20261121\V68_REMOTE_EVIDENCE.tar.gz
+v6.9,vqa_v2,gemma4b,recipe_vqa_v2_pilot,R,recipe_pilot,DEVELOPMENT,BF16,BF16,BF16 dense,093f9f388b31de276ce2de164bdc2081324b9767,4,128,128,128,v6.9执行_20261121\V69_REMOTE_EVIDENCE.tar.gz
+v6.9,vqa_v2,gemma4b,recipe_vqa_v2_pilot,R,recipe_pilot,DEVELOPMENT,BF16,AWQ4,v6.9 packed CUDA AWQ4,093f9f388b31de276ce2de164bdc2081324b9767,4,128,128,128,v6.9执行_20261121\V69_REMOTE_EVIDENCE.tar.gz
+v6.9,vqa_v2,gemma4b,recipe_vqa_v2_pilot,R,recipe_pilot,DEVELOPMENT,BF16,GPTQ4,v6.9 packed CUDA GPTQ4,093f9f388b31de276ce2de164bdc2081324b9767,4,128,128,128,v6.9执行_20261121\V69_REMOTE_EVIDENCE.tar.gz
+v6.9,textvqa,qwen8,e1_textvqa_dev,R,prediction_development,DEVELOPMENT,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,64,64,64,v6.9执行_20261121\V69_REMOTE_EVIDENCE.tar.gz
+v6.9,textvqa,qwen8,e1_textvqa_dev,R,prediction_development,DEVELOPMENT,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,64,64,64,v6.9执行_20261121\V69_REMOTE_EVIDENCE.tar.gz
+v6.9,vizwiz,qwen8,e1_vizwiz_dev,R,prediction_development,DEVELOPMENT,BF16,BF16,BF16 dense,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,64,64,64,v6.9执行_20261121\V69_REMOTE_EVIDENCE.tar.gz
+v6.9,vizwiz,qwen8,e1_vizwiz_dev,R,prediction_development,DEVELOPMENT,BF16,RTN4,RTN 4,0c351dd01ed87e9c1b53cbc748cba10e6187ff3b,4,64,64,64,v6.9执行_20261121\V69_REMOTE_EVIDENCE.tar.gz
+v2,,,,,旧题开发与回放,HISTORICAL_DEVELOPMENT,,,,,,,,,v2执行_20261119\old_development\INDEPENDENT_AUDIT.json
+v4,,,,,功效与查键,HISTORICAL_POWER_AND_LOOKUP,,,,,,,,,v4执行_20261119\实验回执.md
+v5,,,,,功效与查键,HISTORICAL_POWER_AND_LOOKUP,,,,,,,,,v5执行_20261119\实验回执.md
+v6,,,,,预试及资格,HISTORICAL_PILOT,,,,,,,,,v6执行_20261120\v6实验结题回执.md
+v6.2,,,,,原图及工程资格,HISTORICAL_ENGINEERING,,,,,,,,,v6.2执行_20261121\V62_ENGINEERING_EVIDENCE_20261121.tar.gz
+v6.6,,,,,封存供体与预测锁,HISTORICAL_DEVELOPMENT_AND_REPLAY,,,,,,,,,v6.6执行_20261121\V66_REMOTE_EVIDENCE.tar.gz

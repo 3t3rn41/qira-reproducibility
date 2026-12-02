@@ -1,0 +1,406 @@
+{
+  "method_specific": {
+    "GPTQ": {
+      "w4": 0.048666784582769365,
+      "w8": 0.005124762295539657,
+      "difference": 0.043542022287229705,
+      "interval": [
+        0.032420216165795775,
+        0.055333821771213515
+      ],
+      "valid_images": 930,
+      "sources": {
+        "vqa_v2": {
+          "images": 256,
+          "shared_unique_top": 230,
+          "valid_images": 228,
+          "comparable_pairs": 509,
+          "excluded_bf16_ties": 9,
+          "quantized_ties": [
+            7,
+            3
+          ],
+          "strict_inversions": [
+            17,
+            1
+          ],
+          "w4": 0.03362573099415204,
+          "w8": 0.0014619883040935672,
+          "difference": 0.03216374269005848,
+          "interval": [
+            0.01449196938327373,
+            0.054093567251461985
+          ]
+        },
+        "vizwiz": {
+          "images": 256,
+          "shared_unique_top": 234,
+          "valid_images": 229,
+          "comparable_pairs": 393,
+          "excluded_bf16_ties": 9,
+          "quantized_ties": [
+            8,
+            3
+          ],
+          "strict_inversions": [
+            23,
+            0
+          ],
+          "w4": 0.04803493449781658,
+          "w8": 0.0,
+          "difference": 0.048034934497816595,
+          "interval": [
+            0.024853801169590642,
+            0.07507635294869344
+          ]
+        },
+        "textvqa": {
+          "images": 256,
+          "shared_unique_top": 241,
+          "valid_images": 239,
+          "comparable_pairs": 539,
+          "excluded_bf16_ties": 12,
+          "quantized_ties": [
+            11,
+            11
+          ],
+          "strict_inversions": [
+            24,
+            4
+          ],
+          "w4": 0.04463040446304045,
+          "w8": 0.00906555090655509,
+          "difference": 0.03556485355648535,
+          "interval": [
+            0.01597222222222222,
+            0.0587436653969118
+          ]
+        },
+        "chartqa": {
+          "images": 256,
+          "shared_unique_top": 236,
+          "valid_images": 234,
+          "comparable_pairs": 621,
+          "excluded_bf16_ties": 21,
+          "quantized_ties": [
+            13,
+            11
+          ],
+          "strict_inversions": [
+            42,
+            7
+          ],
+          "w4": 0.0683760683760684,
+          "w8": 0.00997150997150997,
+          "difference": 0.058404558404558396,
+          "interval": [
+            0.03486750348675034,
+            0.08477109456635325
+          ]
+        }
+      }
+    },
+    "AWQ": {
+      "w4": 0.08018600519851657,
+      "w8": 0.007159806146553035,
+      "difference": 0.07302619905196352,
+      "interval": [
+        0.0576432654149174,
+        0.08956799724025331
+      ],
+      "valid_images": 928,
+      "sources": {
+        "vqa_v2": {
+          "images": 256,
+          "shared_unique_top": 235,
+          "valid_images": 233,
+          "comparable_pairs": 514,
+          "excluded_bf16_ties": 9,
+          "quantized_ties": [
+            6,
+            2
+          ],
+          "strict_inversions": [
+            30,
+            3
+          ],
+          "w4": 0.058655221745350504,
+          "w8": 0.007153075822603719,
+          "difference": 0.051502145922746774,
+          "interval": [
+            0.028260716040284944,
+            0.07709319232569627
+          ]
+        },
+        "vizwiz": {
+          "images": 256,
+          "shared_unique_top": 231,
+          "valid_images": 226,
+          "comparable_pairs": 388,
+          "excluded_bf16_ties": 9,
+          "quantized_ties": [
+            7,
+            4
+          ],
+          "strict_inversions": [
+            23,
+            1
+          ],
+          "w4": 0.05752212389380532,
+          "w8": 0.004424778761061947,
+          "difference": 0.05309734513274336,
+          "interval": [
+            0.0228305623853569,
+            0.08702064896755163
+          ]
+        },
+        "textvqa": {
+          "images": 256,
+          "shared_unique_top": 240,
+          "valid_images": 238,
+          "comparable_pairs": 538,
+          "excluded_bf16_ties": 12,
+          "quantized_ties": [
+            6,
+            7
+          ],
+          "strict_inversions": [
+            42,
+            4
+          ],
+          "w4": 0.08263305322128854,
+          "w8": 0.008403361344537815,
+          "difference": 0.0742296918767507,
+          "interval": [
+            0.041840933602109553,
+            0.10968660968660968
+          ]
+        },
+        "chartqa": {
+          "images": 256,
+          "shared_unique_top": 233,
+          "valid_images": 231,
+          "comparable_pairs": 620,
+          "excluded_bf16_ties": 21,
+          "quantized_ties": [
+            12,
+            17
+          ],
+          "strict_inversions": [
+            75,
+            6
+          ],
+          "w4": 0.12193362193362188,
+          "w8": 0.008658008658008656,
+          "difference": 0.11327561327561327,
+          "interval": [
+            0.08035680770055771,
+            0.14861133658008663
+          ]
+        }
+      }
+    }
+  },
+  "common_to_all_five": {
+    "GPTQ": {
+      "w4": 0.04617207555373816,
+      "w8": 0.004256608111684531,
+      "difference": 0.04191546744205362,
+      "interval": [
+        0.030921991668220277,
+        0.053668318310882306
+      ],
+      "valid_images": 894,
+      "sources": {
+        "vqa_v2": {
+          "images": 256,
+          "shared_unique_top": 222,
+          "valid_images": 220,
+          "comparable_pairs": 493,
+          "excluded_bf16_ties": 9,
+          "quantized_ties": [
+            7,
+            3
+          ],
+          "strict_inversions": [
+            16,
+            1
+          ],
+          "w4": 0.030303030303030297,
+          "w8": 0.0015151515151515152,
+          "difference": 0.028787878787878782,
+          "interval": [
+            0.012403100775193798,
+            0.04874213836477987
+          ]
+        },
+        "vizwiz": {
+          "images": 256,
+          "shared_unique_top": 226,
+          "valid_images": 221,
+          "comparable_pairs": 379,
+          "excluded_bf16_ties": 9,
+          "quantized_ties": [
+            8,
+            2
+          ],
+          "strict_inversions": [
+            20,
+            0
+          ],
+          "w4": 0.04223227752639517,
+          "w8": 0.0,
+          "difference": 0.04223227752639517,
+          "interval": [
+            0.020832175925925924,
+            0.06849368412068453
+          ]
+        },
+        "textvqa": {
+          "images": 256,
+          "shared_unique_top": 231,
+          "valid_images": 229,
+          "comparable_pairs": 521,
+          "excluded_bf16_ties": 12,
+          "quantized_ties": [
+            11,
+            11
+          ],
+          "strict_inversions": [
+            23,
+            3
+          ],
+          "w4": 0.04221251819505095,
+          "w8": 0.005094614264919941,
+          "difference": 0.03711790393013101,
+          "interval": [
+            0.016594516594516592,
+            0.06106350282155303
+          ]
+        },
+        "chartqa": {
+          "images": 256,
+          "shared_unique_top": 226,
+          "valid_images": 224,
+          "comparable_pairs": 605,
+          "excluded_bf16_ties": 21,
+          "quantized_ties": [
+            13,
+            11
+          ],
+          "strict_inversions": [
+            41,
+            7
+          ],
+          "w4": 0.0699404761904762,
+          "w8": 0.010416666666666666,
+          "difference": 0.05952380952380952,
+          "interval": [
+            0.035713013838013834,
+            0.08708708708708708
+          ]
+        }
+      }
+    },
+    "AWQ": {
+      "w4": 0.07977025135526773,
+      "w8": 0.007076809065153529,
+      "difference": 0.0726934422901142,
+      "interval": [
+        0.057273204718738625,
+        0.0891630075588233
+      ],
+      "valid_images": 894,
+      "sources": {
+        "vqa_v2": {
+          "images": 256,
+          "shared_unique_top": 222,
+          "valid_images": 220,
+          "comparable_pairs": 493,
+          "excluded_bf16_ties": 9,
+          "quantized_ties": [
+            6,
+            1
+          ],
+          "strict_inversions": [
+            29,
+            3
+          ],
+          "w4": 0.06060606060606061,
+          "w8": 0.007575757575757575,
+          "difference": 0.053030303030303025,
+          "interval": [
+            0.028527144656176912,
+            0.08040967454869058
+          ]
+        },
+        "vizwiz": {
+          "images": 256,
+          "shared_unique_top": 226,
+          "valid_images": 221,
+          "comparable_pairs": 379,
+          "excluded_bf16_ties": 9,
+          "quantized_ties": [
+            7,
+            3
+          ],
+          "strict_inversions": [
+            20,
+            1
+          ],
+          "w4": 0.05128205128205129,
+          "w8": 0.004524886877828055,
+          "difference": 0.04675716440422322,
+          "interval": [
+            0.01801700803942956,
+            0.07957957957957956
+          ]
+        },
+        "textvqa": {
+          "images": 256,
+          "shared_unique_top": 231,
+          "valid_images": 229,
+          "comparable_pairs": 521,
+          "excluded_bf16_ties": 12,
+          "quantized_ties": [
+            5,
+            7
+          ],
+          "strict_inversions": [
+            41,
+            3
+          ],
+          "w4": 0.08442503639010192,
+          "w8": 0.007278020378457059,
+          "difference": 0.07714701601164482,
+          "interval": [
+            0.04341650337264951,
+            0.1135693215339233
+          ]
+        },
+        "chartqa": {
+          "images": 256,
+          "shared_unique_top": 226,
+          "valid_images": 224,
+          "comparable_pairs": 605,
+          "excluded_bf16_ties": 21,
+          "quantized_ties": [
+            12,
+            17
+          ],
+          "strict_inversions": [
+            73,
+            6
+          ],
+          "w4": 0.1227678571428571,
+          "w8": 0.008928571428571428,
+          "difference": 0.11383928571428571,
+          "interval": [
+            0.079936401854939,
+            0.14970582188056497
+          ]
+        }
+      }
+    }
+  }
+}

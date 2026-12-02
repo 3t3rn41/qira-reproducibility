@@ -1,0 +1,31 @@
+{
+  "stage": "engineering",
+  "arm": "GPTQ4",
+  "path": "packed",
+  "sources": {
+    "vqa_v2": {
+      "exact": 32,
+      "archival_rows": 32,
+      "rows": 32
+    },
+    "vizwiz": {
+      "exact": 32,
+      "archival_rows": 32,
+      "rows": 32
+    },
+    "textvqa": {
+      "exact": 32,
+      "archival_rows": 32,
+      "rows": 32
+    },
+    "chartqa": {
+      "exact": 32,
+      "archival_rows": 32,
+      "rows": 32
+    }
+  },
+  "seconds": 93.38110561296344,
+  "peak_gpu_bytes": 17639918592,
+  "score_batch": 1,
+  "forwards": 132
+}

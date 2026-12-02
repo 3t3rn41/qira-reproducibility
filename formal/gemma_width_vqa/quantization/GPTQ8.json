@@ -1,0 +1,6205 @@
+{
+  "status": "PASS",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "arm": "GPTQ8",
+  "group": 128,
+  "activation": "BF16",
+  "calibration_ids": [
+    "vqa_v2_common_calibration_00000",
+    "vqa_v2_common_calibration_00001",
+    "vqa_v2_common_calibration_00002",
+    "vqa_v2_common_calibration_00003",
+    "vqa_v2_common_calibration_00004",
+    "vqa_v2_common_calibration_00005",
+    "vqa_v2_common_calibration_00006",
+    "vqa_v2_common_calibration_00007",
+    "vqa_v2_common_calibration_00008",
+    "vqa_v2_common_calibration_00009",
+    "vqa_v2_common_calibration_00010",
+    "vqa_v2_common_calibration_00011",
+    "vqa_v2_common_calibration_00012",
+    "vqa_v2_common_calibration_00013",
+    "vqa_v2_common_calibration_00014",
+    "vqa_v2_common_calibration_00015",
+    "vqa_v2_common_calibration_00016",
+    "vqa_v2_common_calibration_00017",
+    "vqa_v2_common_calibration_00018",
+    "vqa_v2_common_calibration_00019",
+    "vqa_v2_common_calibration_00020",
+    "vqa_v2_common_calibration_00021",
+    "vqa_v2_common_calibration_00022",
+    "vqa_v2_common_calibration_00023",
+    "vqa_v2_common_calibration_00024",
+    "vqa_v2_common_calibration_00025",
+    "vqa_v2_common_calibration_00026",
+    "vqa_v2_common_calibration_00027",
+    "vqa_v2_common_calibration_00028",
+    "vqa_v2_common_calibration_00029",
+    "vqa_v2_common_calibration_00030",
+    "vqa_v2_common_calibration_00031",
+    "vqa_v2_common_calibration_00032",
+    "vqa_v2_common_calibration_00033",
+    "vqa_v2_common_calibration_00034",
+    "vqa_v2_common_calibration_00035",
+    "vqa_v2_common_calibration_00036",
+    "vqa_v2_common_calibration_00037",
+    "vqa_v2_common_calibration_00038",
+    "vqa_v2_common_calibration_00039",
+    "vizwiz_common_calibration_00000",
+    "vizwiz_common_calibration_00001",
+    "vizwiz_common_calibration_00002",
+    "vizwiz_common_calibration_00003",
+    "vizwiz_common_calibration_00004",
+    "vizwiz_common_calibration_00005",
+    "vizwiz_common_calibration_00006",
+    "vizwiz_common_calibration_00007",
+    "vizwiz_common_calibration_00008",
+    "vizwiz_common_calibration_00009",
+    "vizwiz_common_calibration_00010",
+    "vizwiz_common_calibration_00011",
+    "vizwiz_common_calibration_00012",
+    "vizwiz_common_calibration_00013",
+    "vizwiz_common_calibration_00014",
+    "vizwiz_common_calibration_00015",
+    "vizwiz_common_calibration_00016",
+    "vizwiz_common_calibration_00017",
+    "vizwiz_common_calibration_00018",
+    "vizwiz_common_calibration_00019",
+    "vizwiz_common_calibration_00020",
+    "vizwiz_common_calibration_00021",
+    "vizwiz_common_calibration_00022",
+    "vizwiz_common_calibration_00023",
+    "vizwiz_common_calibration_00024",
+    "vizwiz_common_calibration_00025",
+    "vizwiz_common_calibration_00026",
+    "vizwiz_common_calibration_00027",
+    "vizwiz_common_calibration_00028",
+    "vizwiz_common_calibration_00029",
+    "vizwiz_common_calibration_00030",
+    "vizwiz_common_calibration_00031",
+    "vizwiz_common_calibration_00032",
+    "vizwiz_common_calibration_00033",
+    "vizwiz_common_calibration_00034",
+    "vizwiz_common_calibration_00035",
+    "vizwiz_common_calibration_00036",
+    "vizwiz_common_calibration_00037",
+    "vizwiz_common_calibration_00038",
+    "vizwiz_common_calibration_00039",
+    "ai2d_common_calibration_00000",
+    "ai2d_common_calibration_00001",
+    "ai2d_common_calibration_00002",
+    "ai2d_common_calibration_00003",
+    "ai2d_common_calibration_00004",
+    "ai2d_common_calibration_00005",
+    "ai2d_common_calibration_00006",
+    "ai2d_common_calibration_00007",
+    "ai2d_common_calibration_00008",
+    "ai2d_common_calibration_00009",
+    "ai2d_common_calibration_00010",
+    "ai2d_common_calibration_00011",
+    "ai2d_common_calibration_00012",
+    "ai2d_common_calibration_00013",
+    "ai2d_common_calibration_00014",
+    "ai2d_common_calibration_00015",
+    "ai2d_common_calibration_00016",
+    "ai2d_common_calibration_00017",
+    "ai2d_common_calibration_00018",
+    "ai2d_common_calibration_00019",
+    "ai2d_common_calibration_00020",
+    "ai2d_common_calibration_00021",
+    "ai2d_common_calibration_00022",
+    "ai2d_common_calibration_00023",
+    "ai2d_common_calibration_00024",
+    "ai2d_common_calibration_00025",
+    "ai2d_common_calibration_00026",
+    "ai2d_common_calibration_00027",
+    "ai2d_common_calibration_00028",
+    "ai2d_common_calibration_00029",
+    "ai2d_common_calibration_00030",
+    "ai2d_common_calibration_00031",
+    "ai2d_common_calibration_00032",
+    "ai2d_common_calibration_00033",
+    "ai2d_common_calibration_00034",
+    "ai2d_common_calibration_00035",
+    "ai2d_common_calibration_00036",
+    "ai2d_common_calibration_00037",
+    "ai2d_common_calibration_00038",
+    "ai2d_common_calibration_00039",
+    "chartqa_common_calibration_00000",
+    "chartqa_common_calibration_00001",
+    "chartqa_common_calibration_00002",
+    "chartqa_common_calibration_00003",
+    "chartqa_common_calibration_00004",
+    "chartqa_common_calibration_00005",
+    "chartqa_common_calibration_00006",
+    "chartqa_common_calibration_00007",
+    "chartqa_common_calibration_00008",
+    "chartqa_common_calibration_00009",
+    "chartqa_common_calibration_00010",
+    "chartqa_common_calibration_00011",
+    "chartqa_common_calibration_00012",
+    "chartqa_common_calibration_00013",
+    "chartqa_common_calibration_00014",
+    "chartqa_common_calibration_00015",
+    "chartqa_common_calibration_00016",
+    "chartqa_common_calibration_00017",
+    "chartqa_common_calibration_00018",
+    "chartqa_common_calibration_00019",
+    "chartqa_common_calibration_00020",
+    "chartqa_common_calibration_00021",
+    "chartqa_common_calibration_00022",
+    "chartqa_common_calibration_00023",
+    "chartqa_common_calibration_00024",
+    "chartqa_common_calibration_00025",
+    "chartqa_common_calibration_00026",
+    "chartqa_common_calibration_00027",
+    "chartqa_common_calibration_00028",
+    "chartqa_common_calibration_00029",
+    "chartqa_common_calibration_00030",
+    "chartqa_common_calibration_00031",
+    "chartqa_common_calibration_00032",
+    "chartqa_common_calibration_00033",
+    "chartqa_common_calibration_00034",
+    "chartqa_common_calibration_00035",
+    "chartqa_common_calibration_00036",
+    "chartqa_common_calibration_00037",
+    "chartqa_common_calibration_00038",
+    "chartqa_common_calibration_00039"
+  ],
+  "layers": {
+    "model.language_model.layers.0.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.343811401166022e-05,
+        0.0027541061863303185
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 1.5990196466445923
+    },
+    "model.language_model.layers.0.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.000188967605936341,
+        0.002183808945119381
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 1.5990196466445923
+    },
+    "model.language_model.layers.0.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00022596698545385152,
+        0.0012915219413116574
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 1.5990196466445923
+    },
+    "model.language_model.layers.0.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.892806439078413e-05,
+        0.0009570512338541448
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 3.067009925842285
+    },
+    "model.language_model.layers.0.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.336777732940391e-05,
+        0.002843671478331089
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.012181411497294903
+    },
+    "model.language_model.layers.0.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00016567479178775102,
+        0.004489955026656389
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.012181411497294903
+    },
+    "model.language_model.layers.0.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        4.5534685341408476e-05,
+        0.0014917763182893395
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.004909071139991283
+    },
+    "model.language_model.layers.1.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        8.316856110468507e-05,
+        0.0026159866247326136
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.04964567720890045
+    },
+    "model.language_model.layers.1.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00023363393847830594,
+        0.004614479839801788
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.04964567720890045
+    },
+    "model.language_model.layers.1.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00036546398769132793,
+        0.002274939324706793
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.04964567720890045
+    },
+    "model.language_model.layers.1.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.839378329459578e-05,
+        0.0027841466944664717
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.021068353205919266
+    },
+    "model.language_model.layers.1.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00016531675646547228,
+        0.0023190926294773817
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.01935216225683689
+    },
+    "model.language_model.layers.1.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00019544306269381195,
+        0.0035371140111237764
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.01935216225683689
+    },
+    "model.language_model.layers.1.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.429340282920748e-05,
+        0.0015222096117213368
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.002176245441660285
+    },
+    "model.language_model.layers.2.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.926296530058607e-05,
+        0.002046183915808797
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.12260100245475769
+    },
+    "model.language_model.layers.2.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001873593428172171,
+        0.002196635352447629
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.12260100245475769
+    },
+    "model.language_model.layers.2.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001592193148098886,
+        0.002122567966580391
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.12260100245475769
+    },
+    "model.language_model.layers.2.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.247540295589715e-05,
+        0.0012690176954492927
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.05430186167359352
+    },
+    "model.language_model.layers.2.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00015334806812461466,
+        0.0021086300257593393
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.025368545204401016
+    },
+    "model.language_model.layers.2.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001587648002896458,
+        0.0032774992287158966
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.025368545204401016
+    },
+    "model.language_model.layers.2.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        4.1298284486401826e-05,
+        0.001755898236297071
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.007095346227288246
+    },
+    "model.language_model.layers.3.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00011727152741514146,
+        0.0017214214894920588
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.10615764558315277
+    },
+    "model.language_model.layers.3.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00031340689747594297,
+        0.0039062215946614742
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.10615764558315277
+    },
+    "model.language_model.layers.3.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00027920937282033265,
+        0.0018609346589073539
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.10615764558315277
+    },
+    "model.language_model.layers.3.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        9.751241304911673e-05,
+        0.004612586461007595
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.03847575560212135
+    },
+    "model.language_model.layers.3.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00010124697291757911,
+        0.002060585655272007
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.042819876223802567
+    },
+    "model.language_model.layers.3.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00011611909576458856,
+        0.0018620857736095786
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.042819876223802567
+    },
+    "model.language_model.layers.3.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00010895477316807956,
+        0.0017986869206652045
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.010554485023021698
+    },
+    "model.language_model.layers.4.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        4.010806151200086e-05,
+        0.0018851833883672953
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.10426817834377289
+    },
+    "model.language_model.layers.4.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00018504947365727276,
+        0.002968156011775136
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.10426817834377289
+    },
+    "model.language_model.layers.4.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0002675391442608088,
+        0.001528710126876831
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.10426817834377289
+    },
+    "model.language_model.layers.4.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.273615144891664e-05,
+        0.0012643920490518212
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.039673566818237305
+    },
+    "model.language_model.layers.4.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00010674517398001626,
+        0.0033524835016578436
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.010929509997367859
+    },
+    "model.language_model.layers.4.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00013991168816573918,
+        0.0030284018721431494
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.010929509997367859
+    },
+    "model.language_model.layers.4.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.0030463171424344e-05,
+        0.001615288550965488
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.001153280958533287
+    },
+    "model.language_model.layers.5.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.064347351435572e-05,
+        0.0013840514002367854
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.018037093803286552
+    },
+    "model.language_model.layers.5.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0002450970059726387,
+        0.005781533662229776
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.018037093803286552
+    },
+    "model.language_model.layers.5.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0003894619585480541,
+        0.0030450294725596905
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.018037093803286552
+    },
+    "model.language_model.layers.5.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        4.689368142862804e-05,
+        0.0024899181444197893
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006832459010183811
+    },
+    "model.language_model.layers.5.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001252826623385772,
+        0.003840881632640958
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.011303524486720562
+    },
+    "model.language_model.layers.5.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001241957797901705,
+        0.002844957634806633
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.011303524486720562
+    },
+    "model.language_model.layers.5.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        2.9932883990113623e-05,
+        0.001322637777775526
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0012387735769152641
+    },
+    "model.language_model.layers.6.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        9.835395030677319e-05,
+        0.002260810462757945
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.016030868515372276
+    },
+    "model.language_model.layers.6.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00018414636724628508,
+        0.0034600940998643637
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.016030868515372276
+    },
+    "model.language_model.layers.6.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00034794845851138234,
+        0.0033218504395335913
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.016030868515372276
+    },
+    "model.language_model.layers.6.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.358742055250332e-05,
+        0.0018616224406287074
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006228129845112562
+    },
+    "model.language_model.layers.6.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00010215268412139267,
+        0.00355446501635015
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.009731683880090714
+    },
+    "model.language_model.layers.6.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00012473377864807844,
+        0.00396764138713479
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.009731683880090714
+    },
+    "model.language_model.layers.6.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        8.996107499115169e-05,
+        0.0019843662157654762
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.000713238725438714
+    },
+    "model.language_model.layers.7.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00012776063522323966,
+        0.0038576829247176647
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.03737261891365051
+    },
+    "model.language_model.layers.7.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00013249368930701166,
+        0.0018300843657925725
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.03737261891365051
+    },
+    "model.language_model.layers.7.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00024579945602454245,
+        0.001554322661831975
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.03737261891365051
+    },
+    "model.language_model.layers.7.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        9.947351645678282e-05,
+        0.0031062953639775515
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.005731797311455011
+    },
+    "model.language_model.layers.7.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001527441490907222,
+        0.0031680224929004908
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0054226103238761425
+    },
+    "model.language_model.layers.7.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00016330377548001707,
+        0.0034600880462676287
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0054226103238761425
+    },
+    "model.language_model.layers.7.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.702712900936604e-05,
+        0.002060279715806246
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.00043077318696305156
+    },
+    "model.language_model.layers.8.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00012873479863628745,
+        0.0020940047688782215
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.019564960151910782
+    },
+    "model.language_model.layers.8.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00019298998813610524,
+        0.002167764585465193
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.019564960151910782
+    },
+    "model.language_model.layers.8.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0002825084957294166,
+        0.0010922139044851065
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.019564960151910782
+    },
+    "model.language_model.layers.8.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.4547166655538604e-05,
+        0.0022769456263631582
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.00412024836987257
+    },
+    "model.language_model.layers.8.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00015298524522222579,
+        0.0033201943151652813
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.00465460866689682
+    },
+    "model.language_model.layers.8.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00017781896167434752,
+        0.003752744058147073
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.00465460866689682
+    },
+    "model.language_model.layers.8.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        2.369984213146381e-05,
+        0.002463017124682665
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0004162691766396165
+    },
+    "model.language_model.layers.9.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        9.374105866299942e-05,
+        0.0015226006507873535
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.13300150632858276
+    },
+    "model.language_model.layers.9.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00016044179210439324,
+        0.0024581728503108025
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.13300150632858276
+    },
+    "model.language_model.layers.9.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0002982180449180305,
+        0.0023531948681920767
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.13300150632858276
+    },
+    "model.language_model.layers.9.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.36159350303933e-05,
+        0.0015389603795483708
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.007968402467668056
+    },
+    "model.language_model.layers.9.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.000130020736833103,
+        0.004336094483733177
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0027184297796338797
+    },
+    "model.language_model.layers.9.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00017582051805220544,
+        0.004214286804199219
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0027184297796338797
+    },
+    "model.language_model.layers.9.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        4.564505070447922e-05,
+        0.002352427691221237
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0013548048445954919
+    },
+    "model.language_model.layers.10.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00011872685718117282,
+        0.0026914370246231556
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.010107604786753654
+    },
+    "model.language_model.layers.10.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00017010662122629583,
+        0.0023697458673268557
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.010107604786753654
+    },
+    "model.language_model.layers.10.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00025186690618284047,
+        0.0015455831307917833
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.010107604786753654
+    },
+    "model.language_model.layers.10.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        3.65725536539685e-05,
+        0.0020304739009588957
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.00175028620287776
+    },
+    "model.language_model.layers.10.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00012697544298134744,
+        0.004736595321446657
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006453866139054298
+    },
+    "model.language_model.layers.10.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        8.54249665280804e-05,
+        0.006151537876576185
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006453866139054298
+    },
+    "model.language_model.layers.10.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.578841592068784e-05,
+        0.0024915249086916447
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.008123759180307388
+    },
+    "model.language_model.layers.11.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.687917968723923e-05,
+        0.0014071818441152573
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.08406709134578705
+    },
+    "model.language_model.layers.11.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001716419792501256,
+        0.005136404652148485
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.08406709134578705
+    },
+    "model.language_model.layers.11.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00035143381683155894,
+        0.0022453302517533302
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.08406709134578705
+    },
+    "model.language_model.layers.11.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.199158815434203e-05,
+        0.00424497714266181
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.055125024169683456
+    },
+    "model.language_model.layers.11.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001347259822068736,
+        0.004433671478182077
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.028695492073893547
+    },
+    "model.language_model.layers.11.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.789819210302085e-05,
+        0.003675146959722042
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.028695492073893547
+    },
+    "model.language_model.layers.11.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        1.609757418918889e-05,
+        0.0011835636105388403
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.6877351403236389
+    },
+    "model.language_model.layers.12.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.632817530771717e-05,
+        0.0015326677821576595
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.06415042281150818
+    },
+    "model.language_model.layers.12.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00015192753926385194,
+        0.002429872052744031
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.06415042281150818
+    },
+    "model.language_model.layers.12.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00035756512079387903,
+        0.0029681348241865635
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.06415042281150818
+    },
+    "model.language_model.layers.12.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00010233966895611957,
+        0.0025842073373496532
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0046922448091208935
+    },
+    "model.language_model.layers.12.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00014053141057956964,
+        0.004428904503583908
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.001600557821802795
+    },
+    "model.language_model.layers.12.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00017713801935315132,
+        0.004704207181930542
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.001600557821802795
+    },
+    "model.language_model.layers.12.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        9.239001519745216e-05,
+        0.003044949611648917
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 6.134071009000763e-05
+    },
+    "model.language_model.layers.13.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.975196836516261e-05,
+        0.0013443923089653254
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.021014515310525894
+    },
+    "model.language_model.layers.13.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00023814983433112502,
+        0.004213607404381037
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.021014515310525894
+    },
+    "model.language_model.layers.13.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.000316921214107424,
+        0.003029072657227516
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.021014515310525894
+    },
+    "model.language_model.layers.13.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        2.1389801986515522e-05,
+        0.003186285961419344
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.002747673075646162
+    },
+    "model.language_model.layers.13.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00013535853940993547,
+        0.00424317829310894
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0018319911323487759
+    },
+    "model.language_model.layers.13.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00017117653624154627,
+        0.005782858934253454
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0018319911323487759
+    },
+    "model.language_model.layers.13.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.282785372808576e-05,
+        0.002371171722188592
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 7.225256558740512e-05
+    },
+    "model.language_model.layers.14.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        8.794829773250967e-05,
+        0.0015064729377627373
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.007729706820100546
+    },
+    "model.language_model.layers.14.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00019625034474302083,
+        0.00306080374866724
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.007729706820100546
+    },
+    "model.language_model.layers.14.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00043985623051412404,
+        0.0022283708676695824
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.007729706820100546
+    },
+    "model.language_model.layers.14.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        3.643499076133594e-05,
+        0.0016306915786117315
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.00378799787722528
+    },
+    "model.language_model.layers.14.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001229213085025549,
+        0.005351712461560965
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0013818544102832675
+    },
+    "model.language_model.layers.14.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00022024684585630894,
+        0.005013569258153439
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0013818544102832675
+    },
+    "model.language_model.layers.14.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        3.317183654871769e-05,
+        0.0018217922188341618
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.00018532185640651733
+    },
+    "model.language_model.layers.15.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.797722355462611e-05,
+        0.0010833118576556444
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.007972952909767628
+    },
+    "model.language_model.layers.15.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00023385904205497354,
+        0.0034289448522031307
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.007972952909767628
+    },
+    "model.language_model.layers.15.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0004805917851626873,
+        0.003137303050607443
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.007972952909767628
+    },
+    "model.language_model.layers.15.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        4.55740446341224e-05,
+        0.0022457411978393793
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0028012495022267103
+    },
+    "model.language_model.layers.15.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00013134870096109807,
+        0.005906653590500355
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0039060504641383886
+    },
+    "model.language_model.layers.15.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00019840661843772978,
+        0.002566559473052621
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0039060504641383886
+    },
+    "model.language_model.layers.15.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        4.491816434892826e-05,
+        0.0017687175422906876
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0002687387459445745
+    },
+    "model.language_model.layers.16.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        3.612650107243098e-05,
+        0.0015623546205461025
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.01724601909518242
+    },
+    "model.language_model.layers.16.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00020308018429204822,
+        0.0021684279199689627
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.01724601909518242
+    },
+    "model.language_model.layers.16.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0003518268349580467,
+        0.001484411652199924
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.01724601909518242
+    },
+    "model.language_model.layers.16.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        3.085038042627275e-05,
+        0.0013605516869574785
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.004166715778410435
+    },
+    "model.language_model.layers.16.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00011873340554302558,
+        0.004702423699200153
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0031678308732807636
+    },
+    "model.language_model.layers.16.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00010608434968162328,
+        0.005322171375155449
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0031678308732807636
+    },
+    "model.language_model.layers.16.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.010015931678936e-05,
+        0.003029770450666547
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0005396702326834202
+    },
+    "model.language_model.layers.17.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        9.057624265551567e-05,
+        0.002613325137645006
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006737530697137117
+    },
+    "model.language_model.layers.17.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        9.4121482106857e-05,
+        0.0019992836751043797
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006737530697137117
+    },
+    "model.language_model.layers.17.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00020352672436274588,
+        0.0014300132170319557
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006737530697137117
+    },
+    "model.language_model.layers.17.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        4.241179340169765e-05,
+        0.0037870516534894705
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0005855773342773318
+    },
+    "model.language_model.layers.17.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00014237704453989863,
+        0.0041854968294501305
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0030480017885565758
+    },
+    "model.language_model.layers.17.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00016621887334622443,
+        0.0047049978747963905
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0030480017885565758
+    },
+    "model.language_model.layers.17.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.570463640149683e-05,
+        0.002077002776786685
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0002727830142248422
+    },
+    "model.language_model.layers.18.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.058569852029905e-05,
+        0.002029604744166136
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.09466961771249771
+    },
+    "model.language_model.layers.18.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00016228346794378012,
+        0.0025681392289698124
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.09466961771249771
+    },
+    "model.language_model.layers.18.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0003415924438741058,
+        0.001878647948615253
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.09466961771249771
+    },
+    "model.language_model.layers.18.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.0554564697667956e-05,
+        0.00243063410744071
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.00511948112398386
+    },
+    "model.language_model.layers.18.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00011293906572973356,
+        0.005199786741286516
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.003257204545661807
+    },
+    "model.language_model.layers.18.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001962469978025183,
+        0.004647117108106613
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.003257204545661807
+    },
+    "model.language_model.layers.18.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.890987035352737e-05,
+        0.0019010384567081928
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0001801342295948416
+    },
+    "model.language_model.layers.19.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.87246210873127e-05,
+        0.002612779149785638
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.022851446643471718
+    },
+    "model.language_model.layers.19.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00014653225662186742,
+        0.0032614446245133877
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.022851446643471718
+    },
+    "model.language_model.layers.19.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00030807513394393027,
+        0.001638076500967145
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.022851446643471718
+    },
+    "model.language_model.layers.19.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        3.932812614948489e-05,
+        0.002456917893141508
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.001950436970219016
+    },
+    "model.language_model.layers.19.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00017497634689789265,
+        0.006339536048471928
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0029507752042263746
+    },
+    "model.language_model.layers.19.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00014118815306574106,
+        0.0034613506868481636
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0029507752042263746
+    },
+    "model.language_model.layers.19.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.778092236141674e-05,
+        0.0017841726075857878
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.00014361563080456108
+    },
+    "model.language_model.layers.20.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        8.70093354023993e-05,
+        0.0014533299254253507
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.035872746258974075
+    },
+    "model.language_model.layers.20.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00024739259970374405,
+        0.002952755894511938
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.035872746258974075
+    },
+    "model.language_model.layers.20.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0004011333512607962,
+        0.0019837201107293367
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.035872746258974075
+    },
+    "model.language_model.layers.20.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.0784441555151716e-05,
+        0.0026916414499282837
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.007475318852812052
+    },
+    "model.language_model.layers.20.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00014473168994300067,
+        0.005409393925219774
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.003577041206881404
+    },
+    "model.language_model.layers.20.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001354375563096255,
+        0.0043677375651896
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.003577041206881404
+    },
+    "model.language_model.layers.20.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.938334263395518e-05,
+        0.00203020591288805
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.000269398296950385
+    },
+    "model.language_model.layers.21.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        4.300812361179851e-05,
+        0.00157633563503623
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.04736477881669998
+    },
+    "model.language_model.layers.21.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001629896432859823,
+        0.0031680609099566936
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.04736477881669998
+    },
+    "model.language_model.layers.21.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0003529454115778208,
+        0.0021820899564772844
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.04736477881669998
+    },
+    "model.language_model.layers.21.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.640891999471933e-05,
+        0.0031674918718636036
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0039177462458610535
+    },
+    "model.language_model.layers.21.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00013498934276867658,
+        0.005591381806880236
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.004431167617440224
+    },
+    "model.language_model.layers.21.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001767132489476353,
+        0.004399772267788649
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.004431167617440224
+    },
+    "model.language_model.layers.21.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.790643237764016e-05,
+        0.0019608228467404842
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.00025263684801757336
+    },
+    "model.language_model.layers.22.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.67098286410328e-05,
+        0.0018371324986219406
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.03672298416495323
+    },
+    "model.language_model.layers.22.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00010168454173253849,
+        0.002629703376442194
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.03672298416495323
+    },
+    "model.language_model.layers.22.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0002953859802801162,
+        0.0018138737650588155
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.03672298416495323
+    },
+    "model.language_model.layers.22.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        3.97397561755497e-05,
+        0.002493375213816762
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006225105375051498
+    },
+    "model.language_model.layers.22.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001601934345671907,
+        0.004153701011091471
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.005426273215562105
+    },
+    "model.language_model.layers.22.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00011888688459293917,
+        0.004269199445843697
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.005426273215562105
+    },
+    "model.language_model.layers.22.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.515866698464379e-05,
+        0.002276872517541051
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0003868543717544526
+    },
+    "model.language_model.layers.23.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        3.0399742172448896e-05,
+        0.0011375050526112318
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.012848659418523312
+    },
+    "model.language_model.layers.23.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00014001596719026566,
+        0.004151391796767712
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.012848659418523312
+    },
+    "model.language_model.layers.23.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0003864151076413691,
+        0.0025688842870295048
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.012848659418523312
+    },
+    "model.language_model.layers.23.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00011204023758182302,
+        0.0022106217220425606
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0027248996775597334
+    },
+    "model.language_model.layers.23.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00015639197954442352,
+        0.004304997157305479
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.007962877862155437
+    },
+    "model.language_model.layers.23.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00017370688146911561,
+        0.003029650542885065
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.007962877862155437
+    },
+    "model.language_model.layers.23.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.481696618720889e-05,
+        0.0023066927678883076
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.000572992314118892
+    },
+    "model.language_model.layers.24.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00011081142292823642,
+        0.0023242677561938763
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.05035971477627754
+    },
+    "model.language_model.layers.24.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001655678206589073,
+        0.002275083912536502
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.05035971477627754
+    },
+    "model.language_model.layers.24.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0002809564466588199,
+        0.001983164343982935
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.05035971477627754
+    },
+    "model.language_model.layers.24.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.589241093024611e-05,
+        0.003383189206942916
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.004023231565952301
+    },
+    "model.language_model.layers.24.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001869561820058152,
+        0.006244302727282047
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006930651143193245
+    },
+    "model.language_model.layers.24.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00017987878527492285,
+        0.00430610217154026
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006930651143193245
+    },
+    "model.language_model.layers.24.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.13829909323249e-05,
+        0.0014455459313467145
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0006212987354956567
+    },
+    "model.language_model.layers.25.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.60947514208965e-05,
+        0.0013610564637929201
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.07071305066347122
+    },
+    "model.language_model.layers.25.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00014818445197306573,
+        0.004705880768597126
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.07071305066347122
+    },
+    "model.language_model.layers.25.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0004556128988042474,
+        0.0031380625441670418
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.07071305066347122
+    },
+    "model.language_model.layers.25.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00011488622112665325,
+        0.001206468790769577
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.016301963478326797
+    },
+    "model.language_model.layers.25.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00017554909572936594,
+        0.0033680221531540155
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006840721238404512
+    },
+    "model.language_model.layers.25.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00012391587370075285,
+        0.006120768841356039
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006840721238404512
+    },
+    "model.language_model.layers.25.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        4.998154327040538e-05,
+        0.0015518220607191324
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0006745613063685596
+    },
+    "model.language_model.layers.26.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00012280288501642644,
+        0.0021530722733587027
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.02580190822482109
+    },
+    "model.language_model.layers.26.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00010140486847376451,
+        0.0017760882619768381
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.02580190822482109
+    },
+    "model.language_model.layers.26.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00024321890668943524,
+        0.0014381703222170472
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.02580190822482109
+    },
+    "model.language_model.layers.26.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.68014433560893e-05,
+        0.0018772956682369113
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0007569101871922612
+    },
+    "model.language_model.layers.26.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00017902218678500503,
+        0.004367279354482889
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006446213461458683
+    },
+    "model.language_model.layers.26.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00016666056762915105,
+        0.004336262121796608
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006446213461458683
+    },
+    "model.language_model.layers.26.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.810085349367e-05,
+        0.0011765874223783612
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0006200004718266428
+    },
+    "model.language_model.layers.27.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        8.072040509432554e-05,
+        0.002200620947405696
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.03344947099685669
+    },
+    "model.language_model.layers.27.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        4.784070188179612e-05,
+        0.0023062615655362606
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.03344947099685669
+    },
+    "model.language_model.layers.27.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0002233752456959337,
+        0.0012000439455732703
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.03344947099685669
+    },
+    "model.language_model.layers.27.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        3.9006648876238614e-05,
+        0.002201895462349057
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0032488780561834574
+    },
+    "model.language_model.layers.27.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0002035221114056185,
+        0.004889857955276966
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006220653653144836
+    },
+    "model.language_model.layers.27.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001674503437243402,
+        0.003077347530052066
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.006220653653144836
+    },
+    "model.language_model.layers.27.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.335312355076894e-05,
+        0.002014708938077092
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0005358990747481585
+    },
+    "model.language_model.layers.28.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001110131197492592,
+        0.00215248204767704
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.039164911955595016
+    },
+    "model.language_model.layers.28.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001177215890493244,
+        0.00239911419339478
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.039164911955595016
+    },
+    "model.language_model.layers.28.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0002514990628696978,
+        0.0017306365771219134
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.039164911955595016
+    },
+    "model.language_model.layers.28.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        2.500619666534476e-05,
+        0.0019794940017163754
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.001853004447184503
+    },
+    "model.language_model.layers.28.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00019444533973000944,
+        0.0062408740632236
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0036939119454473257
+    },
+    "model.language_model.layers.28.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00017917167861014605,
+        0.0034436695277690887
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0036939119454473257
+    },
+    "model.language_model.layers.28.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        3.903121978510171e-05,
+        0.002291519893333316
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.000246087001869455
+    },
+    "model.language_model.layers.29.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.701870734104887e-05,
+        0.0020006587728857994
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.008264151401817799
+    },
+    "model.language_model.layers.29.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.824402953498065e-05,
+        0.002491452731192112
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.008264151401817799
+    },
+    "model.language_model.layers.29.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00023201340809464455,
+        0.001899162889458239
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.008264151401817799
+    },
+    "model.language_model.layers.29.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.729623030172661e-05,
+        0.001932100160047412
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0003291328903287649
+    },
+    "model.language_model.layers.29.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00018654386803973466,
+        0.005687556695193052
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.001803649473004043
+    },
+    "model.language_model.layers.29.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00023382779909297824,
+        0.0034924293868243694
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.001803649473004043
+    },
+    "model.language_model.layers.29.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        9.887768828775734e-05,
+        0.002390159759670496
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.00010174775525229052
+    },
+    "model.language_model.layers.30.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.4036321671446785e-05,
+        0.0015846998430788517
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.014271153137087822
+    },
+    "model.language_model.layers.30.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0002139348944183439,
+        0.0032897205092012882
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.014271153137087822
+    },
+    "model.language_model.layers.30.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0003302308905404061,
+        0.002414797432720661
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.014271153137087822
+    },
+    "model.language_model.layers.30.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00018008290498983115,
+        0.0023952550254762173
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0008692753035575151
+    },
+    "model.language_model.layers.30.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00020965348812751472,
+        0.0038770847022533417
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0038539995439350605
+    },
+    "model.language_model.layers.30.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00020591334032360464,
+        0.005135324317961931
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0038539995439350605
+    },
+    "model.language_model.layers.30.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        9.473590762354434e-05,
+        0.001929636811837554
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.00048242806224152446
+    },
+    "model.language_model.layers.31.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.178458326961845e-05,
+        0.002075688913464546
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.10757580399513245
+    },
+    "model.language_model.layers.31.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00017485003627371043,
+        0.007444306742399931
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.10757580399513245
+    },
+    "model.language_model.layers.31.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00034798256820067763,
+        0.002629282185807824
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.10757580399513245
+    },
+    "model.language_model.layers.31.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00011095722584286705,
+        0.0022404093760997057
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.029489511623978615
+    },
+    "model.language_model.layers.31.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00017183447198476642,
+        0.006303807720541954
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.01019380521029234
+    },
+    "model.language_model.layers.31.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0001754975237417966,
+        0.002966338535770774
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.01019380521029234
+    },
+    "model.language_model.layers.31.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00011344441008986905,
+        0.0030607038643211126
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0020266100764274597
+    },
+    "model.language_model.layers.32.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        7.036614260869101e-05,
+        0.002830950077623129
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.019871514290571213
+    },
+    "model.language_model.layers.32.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.838647484779358e-05,
+        0.003521632868796587
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.019871514290571213
+    },
+    "model.language_model.layers.32.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00020494834461715072,
+        0.0020911497995257378
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.019871514290571213
+    },
+    "model.language_model.layers.32.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        4.203937714919448e-05,
+        0.0015384298749268055
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0052565280348062515
+    },
+    "model.language_model.layers.32.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00016632236656732857,
+        0.0037865445483475924
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.008829242549836636
+    },
+    "model.language_model.layers.32.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.000165915786055848,
+        0.005323063116520643
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.008829242549836636
+    },
+    "model.language_model.layers.32.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        4.4404387153917924e-05,
+        0.0012919538421556354
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.0022760657593607903
+    },
+    "model.language_model.layers.33.self_attn.q_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2048,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00011482546688057482,
+        0.0026294137351214886
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.06413741409778595
+    },
+    "model.language_model.layers.33.self_attn.k_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00010560810915194452,
+        0.001783262938261032
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.06413741409778595
+    },
+    "model.language_model.layers.33.self_attn.v_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        1024,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.0002047321031568572,
+        0.001691476791165769
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.06413741409778595
+    },
+    "model.language_model.layers.33.self_attn.o_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        2048
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        5.5653985327808186e-05,
+        0.0017710141837596893
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.004563864320516586
+    },
+    "model.language_model.layers.33.mlp.gate_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00014232020475901663,
+        0.004150901455432177
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.016380267217755318
+    },
+    "model.language_model.layers.33.mlp.up_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        10240,
+        2560
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        0.00013182165275793523,
+        0.003814829047769308
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.016380267217755318
+    },
+    "model.language_model.layers.33.mlp.down_proj": {
+      "group": 128,
+      "bits": 8,
+      "shape": [
+        2560,
+        10240
+      ],
+      "codes_range": [
+        1,
+        255
+      ],
+      "zero_range": [
+        128,
+        128
+      ],
+      "scale_range": [
+        6.398667756002396e-05,
+        0.002522093243896961
+      ],
+      "integer_roundtrip_exact": true,
+      "bias_exact": true,
+      "activation_scaling": false,
+      "solver": "cuda",
+      "damping": 0.003974610008299351
+    }
+  },
+  "shapes": {
+    "(2048, 2560, False)": {
+      "synthetic": {
+        "shape": [
+          33,
+          2560
+        ],
+        "max_abs_error": 0.0
+      },
+      "real_decoder_input": {
+        "shape": [
+          2,
+          2560
+        ],
+        "max_abs_error": 0.0
+      }
+    },
+    "(1024, 2560, False)": {
+      "synthetic": {
+        "shape": [
+          33,
+          2560
+        ],
+        "max_abs_error": 0.0
+      },
+      "real_decoder_input": {
+        "shape": [
+          2,
+          2560
+        ],
+        "max_abs_error": 0.0
+      }
+    },
+    "(2560, 2048, False)": {
+      "synthetic": {
+        "shape": [
+          33,
+          2048
+        ],
+        "max_abs_error": 0.0
+      },
+      "real_decoder_input": {
+        "shape": [
+          2,
+          2048
+        ],
+        "max_abs_error": 0.0
+      }
+    },
+    "(10240, 2560, False)": {
+      "synthetic": {
+        "shape": [
+          33,
+          2560
+        ],
+        "max_abs_error": 0.0
+      },
+      "real_decoder_input": {
+        "shape": [
+          2,
+          2560
+        ],
+        "max_abs_error": 0.0
+      }
+    },
+    "(2560, 10240, False)": {
+      "synthetic": {
+        "shape": [
+          33,
+          10240
+        ],
+        "max_abs_error": 0.0
+      },
+      "real_decoder_input": {
+        "shape": [
+          2,
+          10240
+        ],
+        "max_abs_error": 0.0
+      }
+    }
+  },
+  "calibration_seconds": 144.99130830354989,
+  "peak_gpu_bytes": 11304666624
+}
